@@ -19,7 +19,7 @@ export const ControleBiometriaPage: React.FC = () => {
         label: 'Veja todos os detalhes sobre Controle de Acesso',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para controle de acesso por biometria',
+        title: 'Solicite um orçamento para controle de acesso por biometria',
         text: 'Avaliamos o local e apresentamos a solução de biometria mais adequada para a sua empresa ou condomínio.',
         buttonText: 'Falar no WhatsApp agora',
       }}

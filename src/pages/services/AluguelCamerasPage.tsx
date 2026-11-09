@@ -60,7 +60,7 @@ Seu projeto começa em até 5 dias após a assinatura do contrato. O prazo exato
       tiposAplicacao={[
         {
           title: 'A Partir de R$ 249/mês por Ponto de Câmera IP',
-          description: 'Valor final definido conforme o prazo do contrato e a infraestrutura do imóvel após a visita técnica.',
+          description: 'Valor final definido conforme o prazo do contrato e a infraestrutura do imóvel após o diagnóstico gratuito pelo WhatsApp e a solicitação de orçamento.',
         },
         {
           title: 'Prazos Contratuais de 6, 12, 24 ou 36 Meses',

@@ -93,7 +93,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     ],
     ctaFinal: {
       title: 'Ainda com dúvidas sobre qual sistema escolher?',
-      text: 'Fale com a Intelsecsul e receba uma orientação gratuita para o seu caso.',
+      text: 'Fale com a Intelsecsul pelo WhatsApp e comece pelo diagnóstico gratuito.',
       buttonText: 'Falar no WhatsApp agora',
     },
   },
@@ -133,7 +133,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     ],
     ctaFinal: {
       title: 'Precisa de um projeto de segurança para o seu condomínio?',
-      text: 'Avaliamos o condomínio e apresentamos um projeto completo, sem compromisso.',
+      text: 'Comece pelo diagnóstico gratuito pelo WhatsApp e solicite um projeto personalizado para o seu condomínio.',
       buttonText: 'Falar no WhatsApp agora',
     },
   },
@@ -356,7 +356,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
       {
         h2: 'Como a Intelsecsul pode ajudar',
         content:
-          'Fazemos instalação de cerca elétrica residencial, comercial e para condomínios em Curitiba e Região Metropolitana, seguindo as normas técnicas de segurança e sinalização. Se o seu caso pede uma combinação com concertina, avaliamos isso na visita técnica gratuita.',
+          'Fazemos instalação de cerca elétrica residencial, comercial e para condomínios em Curitiba e Região Metropolitana, seguindo as normas técnicas de segurança e sinalização. Se o seu caso pede uma combinação com concertina, avaliamos isso no diagnóstico pelo WhatsApp. Se for necessário ir até o local, consulte a taxa de visita.',
       },
     ],
     relatedQuestions: [
@@ -379,7 +379,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     whatsappMessage: 'Solicitar orçamento de cerca elétrica',
     ctaFinal: {
       title: 'Proteja o perímetro do seu imóvel com segurança',
-      text: 'Entre em contato com a Intelsecsul para uma avaliação técnica gratuita e orçamento de cerca elétrica.',
+      text: 'Comece pelo diagnóstico gratuito pelo WhatsApp e solicite um orçamento de cerca elétrica.',
       buttonText: 'Falar no WhatsApp agora',
     },
   },
@@ -449,7 +449,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
       {
         question: 'Quantas câmeras eu preciso para minha casa?',
         answer:
-          'Depende do tamanho do imóvel e dos pontos de entrada — fazemos essa avaliação gratuitamente na visita técnica.',
+          'Depende do tamanho do imóvel e dos pontos de entrada — fazemos essa avaliação a partir do diagnóstico gratuito pelo WhatsApp.',
       },
     ],
     internalLink: {
@@ -460,7 +460,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     whatsappMessage: 'Solicitar orçamento de câmeras de segurança',
     ctaFinal: {
       title: 'Precisa de câmeras de segurança para o seu imóvel?',
-      text: 'A Intelsecsul faz visita técnica gratuita para planejar o posicionamento ideal das câmeras.',
+      text: 'Comece pelo diagnóstico gratuito pelo WhatsApp e solicite um orçamento para o posicionamento ideal das câmeras.',
       buttonText: 'Falar no WhatsApp agora',
     },
   },
@@ -1505,7 +1505,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
           <div className="space-y-4">
             <p>Duas casas do mesmo tamanho podem precisar de números completamente diferentes, dependendo de quantos acessos e ângulos cegos cada uma tem.</p>
             <p>Pense como um instalador: o objetivo é não deixar nenhum acesso sem cobertura e nenhum canto cego onde alguém possa se aproximar sem aparecer. O número de câmeras é simplesmente a soma desses pontos, depois de eliminar sobreposições desnecessárias.</p>
-            <p>Este guia ajuda você a calcular o número certo para o seu caso — seja para compra de um sistema CFTV ou para aluguel de câmeras — sem gastar demais nem ficar desprotegido. Se você mora em Curitiba ou Região Metropolitana, a Intelsecsul faz essa avaliação gratuitamente na visita técnica.</p>
+            <p>Este guia ajuda você a calcular o número certo para o seu caso — seja para compra de um sistema CFTV ou para aluguel de câmeras — sem gastar demais nem ficar desprotegido. Se você mora em Curitiba ou Região Metropolitana, a Intelsecsul ajuda a definir essa quantidade a partir do diagnóstico gratuito pelo WhatsApp.</p>
           </div>
         ),
       },
@@ -1647,7 +1647,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
               <li><strong className="text-white">Acesso remoto seguro</strong> — senha forte e rede segura para evitar invasões ao sistema.</li>
               <li><strong className="text-white">Integração com outros sistemas</strong> — alarme, portão eletrônico, controle de acesso.</li>
             </ul>
-            <p>A Intelsecsul realiza projetos de CFTV residencial em Curitiba e Região Metropolitana, com avaliação gratuita no local. Se depois de instalado o sistema apresentar problemas, vale conferir também as <Link to="/blog/camera-fora-do-ar-causas-solucoes" className="text-white underline hover:text-slate-300">causas mais comuns de câmera fora do ar</Link>.</p>
+            <p>A Intelsecsul realiza projetos de CFTV residencial em Curitiba e Região Metropolitana, começando pelo diagnóstico gratuito pelo WhatsApp. Se depois de instalado o sistema apresentar problemas, vale conferir também as <Link to="/blog/camera-fora-do-ar-causas-solucoes" className="text-white underline hover:text-slate-300">causas mais comuns de câmera fora do ar</Link>.</p>
           </div>
         ),
       },
@@ -1686,7 +1686,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     whatsappMessage: 'Vim do blog e quero saber quantas câmeras preciso',
     ctaFinal: {
       title: 'Quer saber exatamente quantas câmeras sua casa precisa?',
-      text: 'A Intelsecsul faz a avaliação gratuitamente em Curitiba e Região Metropolitana. Na visita, mapeamos os pontos de vulnerabilidade, definimos a quantidade ideal de câmeras e apresentamos as opções de compra e aluguel.',
+      text: 'Comece pelo diagnóstico gratuito pelo WhatsApp. Mapeamos os pontos de vulnerabilidade, definimos a quantidade ideal de câmeras e apresentamos as opções de compra e aluguel para o seu caso.',
       buttonText: 'Falar no WhatsApp agora',
     },
   },
@@ -2219,7 +2219,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
             <p>A compra exige desembolso imediato de todo o valor do sistema. Para uma residência com 4 câmeras, um kit CFTV completo (DVR + câmeras + HD + cabos + fonte) custa entre R$ 1.200 e R$ 2.500. A isso soma-se a mão de obra de instalação, que em Curitiba varia entre R$ 180 e R$ 450 por ponto — ou seja, mais R$ 720 a R$ 1.800 para 4 câmeras.</p>
             <p>O investimento total para um sistema residencial de 4 câmeras fica, portanto, entre R$ 1.920 e R$ 4.300. Para sistemas comerciais maiores (8 a 16 câmeras), o valor pode ultrapassar R$ 10.000 antes da primeira imagem gravada. Se você ainda não sabe quantas câmeras precisa, vale conferir nosso <Link to="/blog/quantas-cameras-de-seguranca-preciso-para-minha-casa" className="text-white underline hover:text-slate-300">guia de cálculo de câmeras por imóvel</Link> antes de fechar qualquer orçamento.</p>
             <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Aluguel</h3>
-            <p>O aluguel elimina o investimento inicial (CAPEX). Na Intelsecsul, a mensalidade para câmeras de segurança IP começa em R$ 249 por mês por ponto de câmera IP, sem taxa de instalação. O valor final depende do prazo do contrato (6, 12, 24 ou 36 meses) e da infraestrutura necessária para o imóvel. O valor exato é definido na visita técnica gratuita.</p>
+            <p>O aluguel elimina o investimento inicial (CAPEX). Na Intelsecsul, a mensalidade para câmeras de segurança IP começa em R$ 249 por mês por ponto de câmera IP, sem taxa de instalação. O valor final depende do prazo do contrato (6, 12, 24 ou 36 meses) e da infraestrutura necessária para o imóvel. O valor exato é definido após o diagnóstico gratuito pelo WhatsApp e a solicitação de orçamento.</p>
             <p>Essa mensalidade inclui todos os equipamentos do sistema (câmeras, NVR, HD e switch PoE), instalação profissional, manutenção preventiva, manutenção corretiva, troca de HD e acesso pelo celular e pelo computador.</p>
             <p><strong className="text-white">Vantagem no aluguel:</strong> zero investimento inicial. O sistema entra em funcionamento sem descapitalizar o seu caixa, com mensalidade previsível.</p>
           </div>
@@ -2329,14 +2329,14 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
         h2: 'Como a Intelsecsul pode ajudar',
         content: (
           <div className="space-y-4">
-            <p>A Intelsecsul trabalha com venda e aluguel de câmeras de segurança em Curitiba e Região Metropolitana. O aluguel começa em R$ 249 por mês por ponto de câmera IP, com instalação e manutenção incluídas, e o valor final depende do prazo do contrato (6, 12, 24 ou 36 meses). Na visita técnica gratuita, avaliamos o seu imóvel, calculamos a quantidade ideal de câmeras e apresentamos as duas opções com simulação de custo total para o seu cenário.</p>
+            <p>A Intelsecsul trabalha com venda e aluguel de câmeras de segurança em Curitiba e Região Metropolitana. O aluguel começa em R$ 249 por mês por ponto de câmera IP, com instalação e manutenção incluídas, e o valor final depende do prazo do contrato (6, 12, 24 ou 36 meses). A partir do diagnóstico gratuito pelo WhatsApp, avaliamos sua necessidade, calculamos a quantidade ideal de câmeras e apresentamos as duas opções com simulação de custo total para o seu cenário.</p>
             <p>Se você está avaliando compra ou aluguel, nossa equipe explica as condições comerciais de forma transparente, prazos de contrato e o que está coberto na mensalidade. Sem letras miúdas.</p>
           </div>
         ),
       },
       {
         h2: 'Conclusão',
-        content: 'Comprar ou alugar câmeras de segurança? A resposta depende do tempo de permanência no imóvel, do capital disponível e da preferência em relação à manutenção. O aluguel começa a partir de R$ 249 por mês por ponto de câmera IP, elimina o investimento inicial e inclui todos os equipamentos do sistema (câmeras, NVR, HD e switch PoE), manutenção preventiva, corretiva e troca de HD, em contratos de 6, 12, 24 ou 36 meses. A compra faz sentido para quem planeja utilizar o sistema por muitos anos no mesmo imóvel e quer o equipamento como patrimônio. Na visita técnica gratuita, a Intelsecsul simula ambos os modelos para o seu caso específico.',
+        content: 'Comprar ou alugar câmeras de segurança? A resposta depende do tempo de permanência no imóvel, do capital disponível e da preferência em relação à manutenção. O aluguel começa a partir de R$ 249 por mês por ponto de câmera IP, elimina o investimento inicial e inclui todos os equipamentos do sistema (câmeras, NVR, HD e switch PoE), manutenção preventiva, corretiva e troca de HD, em contratos de 6, 12, 24 ou 36 meses. A compra faz sentido para quem planeja utilizar o sistema por muitos anos no mesmo imóvel e quer o equipamento como patrimônio. No diagnóstico gratuito pelo WhatsApp, a Intelsecsul simula ambos os modelos para o seu caso específico.',
       },
     ],
     relatedQuestions: [
@@ -2354,11 +2354,11 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
       },
       {
         question: 'Alugar câmeras é mais vantajoso que comprar?',
-        answer: 'A escolha entre comprar e alugar depende do tempo de uso, do capital disponível e do custo com manutenção. O aluguel não exige investimento inicial e inclui manutenção e troca de HD na mensalidade; a compra requer desembolso inicial e gera patrimônio. A Intelsecsul faz a simulação completa para o seu imóvel na visita técnica gratuita.',
+        answer: 'A escolha entre comprar e alugar depende do tempo de uso, do capital disponível e do custo com manutenção. O aluguel não exige investimento inicial e inclui manutenção e troca de HD na mensalidade; a compra requer desembolso inicial e gera patrimônio. A Intelsecsul faz a simulação completa para o seu imóvel a partir do diagnóstico gratuito pelo WhatsApp.',
       },
       {
         question: 'Quanto custa o aluguel de câmeras de segurança na Intelsecsul?',
-        answer: 'O aluguel começa a partir de R$ 249 por mês por ponto de câmera IP. O valor final depende do prazo do contrato e da infraestrutura necessária, definido na visita técnica gratuita.',
+        answer: 'O aluguel começa a partir de R$ 249 por mês por ponto de câmera IP. O valor final depende do prazo do contrato e da infraestrutura necessária, definido após o diagnóstico gratuito pelo WhatsApp e a solicitação de orçamento.',
       },
     ],
     internalLink: {
@@ -2369,7 +2369,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     whatsappMessage: 'Vim do blog e quero comparar compra e aluguel de câmeras',
     ctaFinal: {
       title: 'Quer comparar compra e aluguel para o seu imóvel?',
-      text: 'A Intelsecsul faz essa comparação gratuitamente na visita técnica, com simulação de custo total para o seu cenário em Curitiba e Região Metropolitana.',
+      text: 'A Intelsecsul faz essa comparação a partir do diagnóstico gratuito pelo WhatsApp, com simulação de custo total para o seu cenário em Curitiba e Região Metropolitana.',
       buttonText: 'Falar no WhatsApp agora',
     },
   },

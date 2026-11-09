@@ -19,7 +19,7 @@ export const AlarmeEmpresarialPage: React.FC = () => {
         label: 'Veja todos os detalhes sobre Instalação e Manutenção de Alarmes',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para alarme empresarial',
+        title: 'Solicite um orçamento para alarme empresarial',
         text: 'Avaliamos o seu comércio ou empresa e apresentamos a solução de alarme ideal.',
         buttonText: 'Falar no WhatsApp agora',
       }}

@@ -45,7 +45,7 @@ export const ColomboPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em Colombo',
+        title: 'Solicite um orçamento em Colombo',
         text: 'Avaliamos o imóvel e apresentamos o projeto de segurança ideal para sua casa, comércio ou condomínio.',
         buttonText: 'Falar no WhatsApp agora',
       }}

@@ -45,7 +45,7 @@ export const QuatroBarrasPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em Quatro Barras',
+        title: 'Solicite um orçamento em Quatro Barras',
         text: 'Avaliamos o imóvel ou a empresa e apresentamos o projeto de segurança ideal.',
         buttonText: 'Falar no WhatsApp agora',
       }}

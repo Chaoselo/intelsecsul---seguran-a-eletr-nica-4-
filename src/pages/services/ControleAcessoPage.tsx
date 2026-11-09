@@ -124,7 +124,7 @@ export const ControleAcessoPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para controle de acesso',
+        title: 'Solicite um orçamento para controle de acesso',
         text: 'Avaliamos o local e apresentamos a solução de controle de acesso mais adequada.',
         buttonText: 'Falar no WhatsApp agora',
       }}

@@ -131,7 +131,7 @@ export const PortaoAutomaticoPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para portão automático',
+        title: 'Solicite um orçamento para portão automático',
         text: 'Avaliamos o portão e indicamos a melhor solução de automação ou manutenção.',
         buttonText: 'Falar no WhatsApp agora',
       }}

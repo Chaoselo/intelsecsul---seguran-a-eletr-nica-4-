@@ -19,7 +19,7 @@ export const CercaResidencialPage: React.FC = () => {
         label: 'Veja todos os detalhes sobre Cerca Elétrica',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para cerca elétrica residencial',
+        title: 'Solicite um orçamento para cerca elétrica residencial',
         text: 'Avaliamos o seu muro e apresentamos a solução de cerca elétrica mais adequada para a sua residência.',
         buttonText: 'Falar no WhatsApp agora',
       }}

@@ -104,7 +104,7 @@ export const CancelasCatracasPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para cancelas e catracas',
+        title: 'Solicite um orçamento para cancelas e catracas',
         text: 'Avaliamos o local e apresentamos a solução ideal para controlar o fluxo de veículos ou pessoas.',
         buttonText: 'Falar no WhatsApp agora',
       }}

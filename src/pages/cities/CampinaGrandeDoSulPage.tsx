@@ -45,7 +45,7 @@ export const CampinaGrandeDoSulPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em Campina Grande do Sul',
+        title: 'Solicite um orçamento em Campina Grande do Sul',
         text: 'Avaliamos o imóvel ou a empresa e apresentamos o projeto de segurança ideal.',
         buttonText: 'Falar no WhatsApp agora',
       }}

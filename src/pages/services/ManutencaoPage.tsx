@@ -38,7 +38,7 @@ export const ManutencaoPage: React.FC = () => {
         },
         {
           titulo: "Falta de manutenção preventiva gerando falhas em momentos críticos de assalto",
-          descricao: "Contrato de manutenção periódica (mensal ou trimestral) com check-list completo de funcionamento.",
+          descricao: "Contrato de manutenção periódica (trimestral ou conforme a necessidade do cliente) com check-list completo de funcionamento.",
         },
         {
           titulo: "Imagens do CFTV borradas por sujeira nas lentes e poeira acumulada",
@@ -97,7 +97,7 @@ export const ManutencaoPage: React.FC = () => {
         },
         {
           question: 'Com que frequência devo fazer a manutenção preventiva?',
-          answer: 'Recomendamos uma revisão periódica ao menos uma vez ao ano, mas isso pode variar conforme o tipo de equipamento e o ambiente de instalação.',
+          answer: 'Em geral, a revisão preventiva é trimestral, ou conforme a necessidade do cliente, o tipo de equipamento e o ambiente de instalação. No contrato de manutenção, as visitas preventivas são trimestrais, com relatório e checklist.',
         },
         {
           question: 'Quanto tempo leva para resolver uma manutenção corretiva?',
@@ -110,7 +110,7 @@ export const ManutencaoPage: React.FC = () => {
         ...MAINTENANCE_COMMON_FAQ,
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para manutenção',
+        title: 'Solicite um orçamento para manutenção',
         text: 'Avaliamos o sistema atual e apresentamos o diagnóstico e a solução necessária.',
         buttonText: 'Falar no WhatsApp agora',
       }}

@@ -161,7 +161,7 @@ export const CitiesHub: React.FC = () => {
                 Sua cidade está na nossa área de cobertura?
               </h3>
               <p className="text-slate-300 text-sm leading-relaxed mb-6">
-                Realizamos visitas técnicas para avaliação de imóveis residenciais, condomínios e estabelecimentos comerciais sem taxa de deslocamento em toda a RMC.
+                Atendemos Curitiba e toda a Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita.
               </p>
               <div className="space-y-2 text-xs text-slate-300 mb-6">
                 <div className="flex items-center gap-2">

@@ -19,7 +19,7 @@ export const CamerasResidencialPage: React.FC = () => {
         label: 'Veja todos os detalhes sobre Câmeras de Segurança',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para câmeras residenciais',
+        title: 'Solicite um orçamento para câmeras residenciais',
         text: 'Avaliamos o seu imóvel e apresentamos o projeto de câmeras de segurança ideal para a sua casa.',
         buttonText: 'Falar no WhatsApp agora',
       }}

@@ -48,8 +48,8 @@ export const FaqPage: React.FC = () => {
           answer: 'Toda a instalação e manutenção é feita por equipe técnica própria da Intelsecsul, sem terceirização.',
         },
         {
-          question: 'A visita técnica e o orçamento têm algum custo?',
-          answer: 'Não, a visita técnica e o orçamento são gratuitos e sem compromisso.',
+          question: 'O diagnóstico e a visita técnica têm algum custo?',
+          answer: 'O diagnóstico pelo WhatsApp é gratuito. Se for necessário ir até o local, consulte a taxa de visita. O orçamento é feito sob solicitação, caso a caso.',
         },
       ],
     },

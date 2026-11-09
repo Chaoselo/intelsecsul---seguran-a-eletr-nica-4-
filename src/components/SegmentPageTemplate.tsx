@@ -184,7 +184,7 @@ export const SegmentPageTemplate: React.FC<SegmentPageTemplateProps> = ({
           <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-b from-[#121826] to-[#0E131F] border border-slate-800 shadow-2xl relative">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0091FF]/10 text-[#00C5FF] text-xs font-semibold mb-6 border border-[#0091FF]/30">
               <Shield className="w-3.5 h-3.5 text-[#00C5FF]" />
-              <span>Orçamento Sem Compromisso</span>
+              <span>Diagnóstico gratuito pelo WhatsApp</span>
             </div>
 
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight mb-4">

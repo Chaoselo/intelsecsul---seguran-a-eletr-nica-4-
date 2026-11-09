@@ -5,7 +5,7 @@ export const PinhaisPage: React.FC = () => {
   return (
     <CityPageTemplate
       title="Segurança Eletrônica em Pinhais PR | Câmeras e Alarme Monitorado | Intelsecsul"
-      metaDescription="Instalação de câmeras, alarme monitorado, cerca elétrica e controle de acesso em Pinhais e região. Atendimento local, orçamento sem custo. Fale no WhatsApp."
+      metaDescription="Câmeras, alarme, cerca elétrica e controle de acesso em Pinhais e região. Diagnóstico gratuito pelo WhatsApp e orçamento sob solicitação."
       h1="Segurança eletrônica em Pinhais"
       introText="A Intelsecsul atende Pinhais com instalação e manutenção de câmeras de segurança, alarme monitorado, cerca elétrica e controle de acesso, cobrindo bairros como Centro, Weissópolis, Emiliano Perneta, Atuba e Vargem Grande. Por ser uma cidade predominantemente residencial e a poucos minutos de Curitiba, atendemos com agilidade tanto casas quanto condomínios da região."
       servicosDestaque={[
@@ -45,7 +45,7 @@ export const PinhaisPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em Pinhais',
+        title: 'Solicite um orçamento em Pinhais',
         text: 'Avaliamos o imóvel e apresentamos o melhor projeto de segurança para sua casa ou condomínio.',
         buttonText: 'Falar no WhatsApp agora',
       }}

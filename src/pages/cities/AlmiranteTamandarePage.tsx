@@ -45,7 +45,7 @@ export const AlmiranteTamandarePage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em Almirante Tamandaré',
+        title: 'Solicite um orçamento em Almirante Tamandaré',
         text: 'Avaliamos o imóvel e apresentamos o projeto de segurança ideal para sua casa ou comércio.',
         buttonText: 'Falar no WhatsApp agora',
       }}

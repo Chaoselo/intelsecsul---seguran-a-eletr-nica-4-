@@ -49,7 +49,7 @@ export const PlaceholderPage: React.FC<Props> = ({ type, title: customTitle, des
       pageSubtitle = 'Confira o que nossos clientes em Curitiba e Região Metropolitana dizem sobre os serviços da Intelsecsul.';
     } else if (location.pathname === '/contato') {
       pageTitle = 'Fale Conosco';
-      pageSubtitle = 'Solicite uma visita técnica sem custo para avaliar o seu imóvel ou tire suas dúvidas com nossa equipe.';
+      pageSubtitle = 'Comece pelo diagnóstico gratuito pelo WhatsApp e solicite um orçamento para o seu imóvel.';
     } else if (location.pathname === '/blog') {
       pageTitle = 'Blog de Segurança Eletrônica';
       pageSubtitle = 'Artigos, recomendações técnicas e notícias sobre câmeras, alarmes e automação de segurança.';
@@ -176,8 +176,8 @@ export const PlaceholderPage: React.FC<Props> = ({ type, title: customTitle, des
           </div>
           <div className="p-5 bg-[#121824] rounded-xl border border-slate-800">
             <CheckCircle2 className="w-6 h-6 text-[#00C5FF] mb-2" />
-            <h3 className="font-semibold text-white text-sm mb-1">Análise Técnica Sem Custo</h3>
-            <p className="text-xs text-slate-300 leading-relaxed">Avaliamos o imóvel e enviamos proposta personalizada.</p>
+            <h3 className="font-semibold text-white text-sm mb-1">Diagnóstico gratuito pelo WhatsApp</h3>
+            <p className="text-xs text-slate-300 leading-relaxed">Descreva sua necessidade e solicite um orçamento personalizado.</p>
           </div>
           <div className="p-5 bg-[#121824] rounded-xl border border-slate-800">
             <CheckCircle2 className="w-6 h-6 text-[#00C5FF] mb-2" />

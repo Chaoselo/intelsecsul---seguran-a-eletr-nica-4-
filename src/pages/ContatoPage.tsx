@@ -20,8 +20,8 @@ import { getWhatsAppUrl } from '../utils/whatsapp';
 
 export const ContatoPage: React.FC = () => {
   useDocumentMeta({
-    title: 'Contato e Orçamento Gratuito | Intelsecsul Segurança Eletrônica em Curitiba',
-    description: 'Solicite um orçamento sem compromisso para câmeras, alarmes, cercas elétricas e controle de acesso em Curitiba e Região Metropolitana. Fale conosco.',
+    title: 'Contato e Orçamento | Intelsecsul Curitiba',
+    description: 'Fale no WhatsApp para um diagnóstico gratuito e solicite um orçamento de câmeras, alarmes, cerca elétrica e controle de acesso em Curitiba e região.',
     jsonLdSchema: LOCAL_BUSINESS_SCHEMA,
   });
 
@@ -118,7 +118,7 @@ ${formData.mensagem ? `- Detalhes: ${formData.mensagem}` : ''}`;
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0091FF]/10 text-[#00C5FF] text-xs font-semibold mb-4 border border-[#0091FF]/30">
               <Sparkles className="w-3.5 h-3.5 text-[#00C5FF]" />
-              <span>Orçamento Sem Compromisso</span>
+              <span>Diagnóstico gratuito pelo WhatsApp</span>
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mb-4 leading-tight">
@@ -126,7 +126,7 @@ ${formData.mensagem ? `- Detalhes: ${formData.mensagem}` : ''}`;
             </h1>
 
             <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
-              Atendimento em Curitiba e toda a Região Metropolitana. Solicite uma visita técnica ou um orçamento personalizado para o seu imóvel.
+              Atendimento em Curitiba e toda a Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp e solicite um orçamento personalizado.
             </p>
           </div>
 
@@ -145,7 +145,7 @@ ${formData.mensagem ? `- Detalhes: ${formData.mensagem}` : ''}`;
               <>
                 <div className="mb-6">
                   <h2 className="text-xl sm:text-2xl font-bold text-white mb-2">
-                    Solicitar Orçamento Gratuito
+                    Solicitar orçamento
                   </h2>
                   <p className="text-xs sm:text-sm text-slate-400">
                     Preencha os dados abaixo e nossa equipe técnica retornará rapidamente.
@@ -426,8 +426,8 @@ ${formData.mensagem ? `- Detalhes: ${formData.mensagem}` : ''}`;
                 <div className="flex items-center gap-3 p-3 rounded-xl bg-[#0A0D14] border border-slate-800/80">
                   <ShieldCheck className="w-5 h-5 text-[#00C5FF] shrink-0" />
                   <div>
-                    <strong className="text-xs text-white block">Visita Técnica Gratuita</strong>
-                    <span className="text-[11px] text-slate-400">Avaliamos seu imóvel sem custo prévio</span>
+                    <strong className="text-xs text-white block">Diagnóstico gratuito</strong>
+                    <span className="text-[11px] text-slate-400">Descreva sua necessidade pelo WhatsApp e receba orientação sem custo</span>
                   </div>
                 </div>
 

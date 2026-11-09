@@ -29,7 +29,7 @@ export const COMPANY_INFO = {
 export const CONFIDENCE_BADGES = [
   'Equipe técnica própria',
   'Atendimento em toda a Região Metropolitana',
-  'Orçamento sem custo',
+  'Diagnóstico gratuito pelo WhatsApp',
   'Suporte após a instalação',
 ];
 
@@ -170,7 +170,7 @@ export const FAQ_LIST: FAQItem[] = [
   {
     id: 'faq-1',
     question: 'Quanto custa instalar um sistema de segurança em Curitiba?',
-    answer: 'O valor depende do tamanho do imóvel, da quantidade de pontos e do nível de proteção desejado. Fazemos uma análise gratuita do local antes de enviar o orçamento.',
+    answer: 'O valor depende do tamanho do imóvel, da quantidade de pontos e do nível de proteção desejado. Fazemos o diagnóstico gratuito pelo WhatsApp e, a partir dele, você solicita o orçamento.',
   },
   {
     id: 'faq-2',

@@ -19,7 +19,7 @@ export const ControleFacialPage: React.FC = () => {
         label: 'Veja todos os detalhes sobre Controle de Acesso',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para reconhecimento facial',
+        title: 'Solicite um orçamento para reconhecimento facial',
         text: 'Avaliamos o ambiente e indicamos os leitores faciais ideais para a sua portaria ou recepção.',
         buttonText: 'Falar no WhatsApp agora',
       }}

@@ -19,7 +19,7 @@ export const InterfoniaCondominioPage: React.FC = () => {
         label: 'Veja todos os detalhes sobre Interfonia',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para interfonia em condomínios',
+        title: 'Solicite um orçamento para interfonia em condomínios',
         text: 'Avaliamos a estrutura do condomínio e indicamos o sistema de interfonia ou vídeo-porteiro ideal.',
         buttonText: 'Falar no WhatsApp agora',
       }}

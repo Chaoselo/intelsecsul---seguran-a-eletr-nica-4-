@@ -45,7 +45,7 @@ export const CampoMagroPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em Campo Magro',
+        title: 'Solicite um orçamento em Campo Magro',
         text: 'Avaliamos o imóvel, seja residência, sítio ou comércio, e apresentamos o projeto de segurança ideal.',
         buttonText: 'Falar no WhatsApp agora',
       }}

@@ -5,7 +5,7 @@ export const CercaEletricaPage: React.FC = () => {
   return (
     <ServicePageTemplate
       title="Cerca Elétrica em Curitiba | Instalação Certificada | Intelsecsul"
-      metaDescription="Instalação de cerca elétrica residencial, comercial e para condomínios em Curitiba e região, conforme normas de segurança. Peça seu orçamento gratuito."
+      metaDescription="Instalação de cerca elétrica residencial, comercial e para condomínios em Curitiba e região, conforme normas. Diagnóstico gratuito pelo WhatsApp."
       h1="Cerca elétrica em Curitiba e Região Metropolitana"
       introText="Instalamos cerca elétrica em muros e perímetros de residências, empresas e condomínios, com sinalização e instalação conforme as normas técnicas de segurança, reforçando a proteção contra invasões."
       whenToHireTitle="Quando instalar cerca elétrica"
@@ -124,7 +124,7 @@ export const CercaEletricaPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para cerca elétrica',
+        title: 'Solicite um orçamento para cerca elétrica',
         text: 'Avaliamos o perímetro do imóvel e apresentamos o projeto ideal, dentro das normas de segurança.',
         buttonText: 'Falar no WhatsApp agora',
       }}

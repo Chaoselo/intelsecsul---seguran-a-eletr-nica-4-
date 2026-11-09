@@ -48,8 +48,8 @@ export const PorQueEscolherPage: React.FC = () => {
     },
     {
       icon: DollarSign,
-      title: 'Orçamento sem custo',
-      description: 'Avaliamos o imóvel e apresentamos o projeto sem cobrar pela visita técnica.',
+      title: 'Diagnóstico gratuito pelo WhatsApp',
+      description: 'Descreva sua necessidade pelo WhatsApp, receba orientação sem custo e solicite o orçamento do projeto.',
     },
     {
       icon: Key,
@@ -111,7 +111,7 @@ export const PorQueEscolherPage: React.FC = () => {
                 to="/contato/"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-white bg-[#0091FF] hover:bg-[#0081E6] active:bg-[#0070CC] transition-all shadow-lg hover:shadow-[#0091FF]/30 text-sm"
               >
-                <span>Solicitar orçamento sem custo</span>
+                <span>Solicitar orçamento</span>
               </Link>
             </div>
           </div>
@@ -188,11 +188,11 @@ export const PorQueEscolherPage: React.FC = () => {
           <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-b from-[#121826] to-[#0E131F] border border-slate-800 shadow-2xl relative">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0091FF]/10 text-[#00C5FF] text-xs font-semibold mb-6 border border-[#0091FF]/30">
               <Shield className="w-3.5 h-3.5 text-[#00C5FF]" />
-              <span>Orçamento Gratuito</span>
+              <span>Diagnóstico gratuito</span>
             </div>
 
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-white tracking-tight mb-4">
-              Peça seu orçamento gratuito
+              Comece pelo diagnóstico gratuito pelo WhatsApp
             </h2>
 
             <p className="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed">

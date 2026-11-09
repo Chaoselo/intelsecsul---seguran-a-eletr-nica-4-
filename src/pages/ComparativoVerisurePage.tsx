@@ -239,7 +239,7 @@ export const ComparativoVerisurePage: React.FC = () => {
             </h2>
 
             <p className="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8 leading-relaxed">
-              Fale com a Intelsecsul e tire suas dúvidas sem compromisso.
+              Fale com a Intelsecsul pelo WhatsApp e comece pelo diagnóstico gratuito.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

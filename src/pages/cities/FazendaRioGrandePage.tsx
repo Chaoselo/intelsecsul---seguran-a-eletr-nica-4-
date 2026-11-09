@@ -45,7 +45,7 @@ export const FazendaRioGrandePage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em Fazenda Rio Grande',
+        title: 'Solicite um orçamento em Fazenda Rio Grande',
         text: 'Avaliamos o imóvel ou o condomínio e apresentamos o projeto de segurança ideal.',
         buttonText: 'Falar no WhatsApp agora',
       }}

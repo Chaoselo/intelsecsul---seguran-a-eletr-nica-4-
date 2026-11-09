@@ -115,7 +115,7 @@ export const InterfoniaPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para interfonia',
+        title: 'Solicite um orçamento para interfonia',
         text: 'Avaliamos o imóvel ou condomínio e indicamos a melhor solução de interfone ou vídeo-porteiro.',
         buttonText: 'Falar no WhatsApp agora',
       }}

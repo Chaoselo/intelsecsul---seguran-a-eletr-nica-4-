@@ -122,7 +122,7 @@ export const CamerasSegurancaPage: React.FC = () => {
       faq={[
         {
           question: 'Quanto custa instalar câmeras de segurança em Curitiba?',
-          answer: 'O valor varia de acordo com a quantidade de câmeras, a resolução escolhida e a complexidade da instalação. Fazemos uma visita técnica gratuita para apresentar um orçamento preciso.',
+          answer: 'O valor varia de acordo com a quantidade de câmeras, a resolução escolhida e a complexidade da instalação. Fazemos o diagnóstico gratuito pelo WhatsApp e, a partir dele, você solicita o orçamento, apresentado caso a caso.',
         },
         {
           question: 'É possível ver as câmeras pelo celular de qualquer lugar?',
@@ -138,7 +138,7 @@ export const CamerasSegurancaPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para câmeras de segurança',
+        title: 'Solicite um orçamento para câmeras de segurança',
         text: 'Nossa equipe avalia o imóvel e apresenta o melhor projeto de câmeras para o seu caso.',
         buttonText: 'Falar no WhatsApp agora',
       }}

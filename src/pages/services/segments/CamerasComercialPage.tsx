@@ -19,7 +19,7 @@ export const CamerasComercialPage: React.FC = () => {
         label: 'Veja todos os detalhes sobre Câmeras de Segurança',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para câmeras comerciais',
+        title: 'Solicite um orçamento para câmeras comerciais',
         text: 'Avaliamos o seu estabelecimento e apresentamos o projeto de CFTV ideal para a sua empresa.',
         buttonText: 'Falar no WhatsApp agora',
       }}

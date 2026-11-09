@@ -30,7 +30,7 @@ export const Home: React.FC = () => {
 
   useDocumentMeta({
     title: 'Empresa de Segurança Eletrônica em Curitiba e Região | Intelsecsul',
-    description: 'Câmeras, alarme monitorado, cerca elétrica e controle de acesso em Curitiba, Pinhais, São José dos Pinhais e região. Equipe própria, orçamento sem custo. Fale no WhatsApp.',
+    description: 'Câmeras, alarme, cerca elétrica e controle de acesso em Curitiba, Pinhais, São José dos Pinhais e região. Equipe própria. Diagnóstico gratuito pelo WhatsApp.',
     jsonLdSchema: LOCAL_BUSINESS_SCHEMA,
   });
 
@@ -234,7 +234,7 @@ export const Home: React.FC = () => {
             </h2>
 
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              Com sede em Curitiba, nossa equipe atende residências, comércios, condomínios e indústrias nas cidades abaixo, com visita técnica sem custo:
+              Com sede em Curitiba, nossa equipe atende residências, comércios, condomínios e indústrias nas cidades abaixo, com diagnóstico gratuito pelo WhatsApp:
             </p>
           </div>
 
@@ -351,11 +351,11 @@ export const Home: React.FC = () => {
           </div>
 
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight mb-4 text-white">
-            Solicite uma avaliação gratuita para o seu imóvel
+            Comece pelo diagnóstico gratuito pelo WhatsApp
           </h2>
 
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-8 max-w-2xl mx-auto">
-            Nossa equipe analisa o local e envia um orçamento sob medida, sem compromisso.
+            Descreva o que você precisa e, a partir do diagnóstico, solicite um orçamento sob medida.
           </p>
 
           <a

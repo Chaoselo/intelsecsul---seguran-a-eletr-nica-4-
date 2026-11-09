@@ -45,7 +45,7 @@ export const CuritibaPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em Curitiba',
+        title: 'Solicite um orçamento em Curitiba',
         text: 'Nossa equipe avalia o imóvel e apresenta o melhor projeto de segurança para o seu caso.',
         buttonText: 'Falar no WhatsApp agora',
       }}

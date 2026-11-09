@@ -45,7 +45,7 @@ export const CampoLargoPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em Campo Largo',
+        title: 'Solicite um orçamento em Campo Largo',
         text: 'Avaliamos o imóvel ou a empresa e apresentamos o projeto de segurança ideal.',
         buttonText: 'Falar no WhatsApp agora',
       }}

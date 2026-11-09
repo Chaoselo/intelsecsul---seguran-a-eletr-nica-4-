@@ -104,7 +104,7 @@ export const FechadurasEletronicasPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para fechaduras eletrônicas',
+        title: 'Solicite um orçamento para fechaduras eletrônicas',
         text: 'Avaliamos o ambiente e indicamos a solução de travamento eletrônico mais adequada.',
         buttonText: 'Falar no WhatsApp agora',
       }}

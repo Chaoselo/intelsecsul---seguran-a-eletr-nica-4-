@@ -45,7 +45,7 @@ export const SaoJoseDosPinhaisPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em São José dos Pinhais',
+        title: 'Solicite um orçamento em São José dos Pinhais',
         text: 'Avaliamos o imóvel ou a empresa e apresentamos o projeto de segurança ideal.',
         buttonText: 'Falar no WhatsApp agora',
       }}

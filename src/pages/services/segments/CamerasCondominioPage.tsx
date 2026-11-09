@@ -19,7 +19,7 @@ export const CamerasCondominioPage: React.FC = () => {
         label: 'Veja todos os detalhes sobre Câmeras de Segurança',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para câmeras em condomínios',
+        title: 'Solicite um orçamento para câmeras em condomínios',
         text: 'Avaliamos o condomínio e apresentamos o projeto de câmeras e CFTV ideal.',
         buttonText: 'Falar no WhatsApp agora',
       }}

@@ -19,7 +19,7 @@ export const AlarmeResidencialPage: React.FC = () => {
         label: 'Veja todos os detalhes sobre Instalação e Manutenção de Alarmes',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para alarme residencial',
+        title: 'Solicite um orçamento para alarme residencial',
         text: 'Avaliamos o seu imóvel e apresentamos a solução de alarme monitorado ideal para a sua residência.',
         buttonText: 'Falar no WhatsApp agora',
       }}

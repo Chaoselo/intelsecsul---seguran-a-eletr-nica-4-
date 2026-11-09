@@ -45,7 +45,7 @@ export const AraucariaPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito em Araucária',
+        title: 'Solicite um orçamento em Araucária',
         text: 'Avaliamos o imóvel ou a empresa e apresentamos o projeto de segurança ideal, incluindo perímetros industriais.',
         buttonText: 'Falar no WhatsApp agora',
       }}

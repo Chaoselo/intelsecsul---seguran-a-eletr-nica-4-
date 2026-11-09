@@ -19,7 +19,7 @@ export const CercaCondominioPage: React.FC = () => {
         label: 'Veja todos os detalhes sobre Cerca Elétrica',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para cerca elétrica em condomínios',
+        title: 'Solicite um orçamento para cerca elétrica em condomínios',
         text: 'Avaliamos o perímetro do condomínio e apresentamos o projeto de cerca elétrica ideal.',
         buttonText: 'Falar no WhatsApp agora',
       }}

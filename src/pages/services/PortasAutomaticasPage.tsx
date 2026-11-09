@@ -5,7 +5,7 @@ export const PortasAutomaticasPage: React.FC = () => {
   return (
     <ServicePageTemplate
       title="Portas Automáticas em Curitiba | Comercial e Industrial | Intelsecsul"
-      metaDescription="Instalação e manutenção de portas automáticas comerciais, industriais e residenciais em Curitiba e região. Portas de vidro, seccionais e de enrolar. Orçamento grátis."
+      metaDescription="Instalação e manutenção de portas automáticas comerciais e industriais em Curitiba e região. Vidro, seccionais e de enrolar. Diagnóstico gratuito pelo WhatsApp."
       h1="Portas Automáticas em Curitiba e Região Metropolitana"
       introText="A Intelsecsul instala e faz manutenção de portas automáticas para uso comercial, industrial e residencial em Curitiba e Região Metropolitana. Atendemos desde portas de vidro automáticas para lojas, clínicas e prédios comerciais até portas seccionais e de enrolar automatizadas para galpões, indústrias e garagens."
       whenToHireTitle="Quando instalar ou automatizar portas automáticas"
@@ -116,7 +116,7 @@ export const PortasAutomaticasPage: React.FC = () => {
         },
         {
           question: 'A Intelsecsul atende toda a Região Metropolitana de Curitiba para esse serviço?',
-          answer: 'Sim, atendemos Curitiba e todos os 11 municípios da Região Metropolitana com técnicos especializados e visita técnica para orçamento sem custo.',
+          answer: 'Sim, atendemos Curitiba e todos os 11 municípios da Região Metropolitana com técnicos especializados e diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita.',
         },
       ]}
       crossLink={{
@@ -125,7 +125,7 @@ export const PortasAutomaticasPage: React.FC = () => {
         url: '/servicos/portao-automatico/',
       }}
       ctaFinal={{
-        title: 'Peça um orçamento gratuito para portas automáticas',
+        title: 'Solicite um orçamento para portas automáticas',
         text: 'Avaliamos o vão e o fluxo do seu imóvel e apresentamos a melhor solução de porta automática ou manutenção técnica.',
         buttonText: 'Falar no WhatsApp agora',
       }}
