@@ -4,7 +4,7 @@ import { SegmentPageTemplate } from '../../../components/SegmentPageTemplate';
 export const CamerasCondominioPage: React.FC = () => {
   return (
     <SegmentPageTemplate
-      title="Câmeras de Segurança para Condomínios em Curitiba | Intelsecsul"
+      title="Câmeras de Segurança para Condomínios em Curitiba"
       metaDescription="Sistemas de CFTV para portaria, garagens e áreas comuns de condomínios em Curitiba e região. Integração e acompanhamento remoto. Peça um orçamento."
       h1="Câmeras de segurança para condomínios em Curitiba e região"
       introText="Projetamos sistemas de CFTV para áreas comuns, portaria, garagens e perímetro de condomínios residenciais e comerciais, com possibilidade de integração ao controle de acesso e acompanhamento remoto pelo síndico ou pela administradora."

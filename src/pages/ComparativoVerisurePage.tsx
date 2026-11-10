@@ -27,7 +27,7 @@ export const ComparativoVerisurePage: React.FC = () => {
   ]);
 
   useDocumentMeta({
-    title: 'Intelsecsul ou Verisure: Diferenças entre os Modelos de Segurança | Intelsecsul',
+    title: 'Intelsecsul x Verisure: Diferenças entre os Modelos',
     description: 'Compare o modelo de segurança eletrônica da Intelsecsul com o da Verisure — abrangência de serviços, contrato e atendimento em Curitiba e região.',
     canonicalUrl: `https://intelsecsul.com.br${currentPath}`,
     jsonLdSchema: breadcrumbSchema,

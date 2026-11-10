@@ -4,8 +4,8 @@ import { CityPageTemplate } from '../../components/CityPageTemplate';
 export const CampoLargoPage: React.FC = () => {
   return (
     <CityPageTemplate
-      title="Segurança Eletrônica em Campo Largo PR | Câmeras e Alarme Monitorado | Intelsecsul"
-      metaDescription="Instalação de câmeras, alarme monitorado, cerca elétrica e controle de acesso em Campo Largo. Atendimento residencial, comercial e industrial. Peça um orçamento."
+      title="Segurança Eletrônica em Campo Largo PR: Câmeras e Alarme"
+      metaDescription="Instalação de câmeras, alarme, cerca elétrica e controle de acesso em Campo Largo. Atendimento residencial, comercial e industrial. Peça um orçamento."
       h1="Segurança eletrônica em Campo Largo"
       introText="A Intelsecsul atende Campo Largo com instalação e manutenção de câmeras de segurança, alarme monitorado, cerca elétrica e controle de acesso, cobrindo bairros como Centro, Rondinha, São Francisco e Vila Bancária. Conhecida como a Capital da Louça pela forte presença de indústrias cerâmicas, Campo Largo também tem uma demanda relevante por controle de acesso e CFTV para empresas e galpões, além dos projetos residenciais."
       servicosDestaque={[

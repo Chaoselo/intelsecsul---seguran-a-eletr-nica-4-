@@ -29,7 +29,7 @@ export const Home: React.FC = () => {
   const whatsappUrl = getWhatsAppUrl('/');
 
   useDocumentMeta({
-    title: 'Empresa de Segurança Eletrônica em Curitiba e Região | Intelsecsul',
+    title: 'Empresa de Segurança Eletrônica em Curitiba | Intelsecsul',
     description: 'Câmeras, alarme, cerca elétrica e controle de acesso em Curitiba, Pinhais, São José dos Pinhais e região. Equipe própria. Diagnóstico gratuito pelo WhatsApp.',
     jsonLdSchema: LOCAL_BUSINESS_SCHEMA,
   });

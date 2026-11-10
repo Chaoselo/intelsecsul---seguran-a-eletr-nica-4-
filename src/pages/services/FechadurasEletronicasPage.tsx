@@ -4,8 +4,8 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const FechadurasEletronicasPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Fechaduras Eletrônicas em Curitiba e Região | Intelsecsul"
-      metaDescription="Instalação de fechaduras eletrônicas para portas em Curitiba e região, integradas ao controle de acesso com biometria ou senha. Peça um orçamento."
+      title="Fechadura Eletrônica em Curitiba: Instalação e Manutenção"
+      metaDescription="Instalação e manutenção de fechadura eletrônica e digital em Curitiba e região: biometria, senha ou cartão. Integra ao controle de acesso. Solicite orçamento."
       h1="Fechaduras eletrônicas em Curitiba e Região Metropolitana"
       introText="Instalamos fechaduras eletrônicas, inclusive fechaduras eletromagnéticas (eletroímã), para travamento seguro de portas em áreas restritas e ambientes corporativos ou residenciais, integradas a sistemas de controle de acesso por biometria, cartão ou senha."
       whenToHireTitle="Quando instalar fechadura eletrônica"
@@ -101,6 +101,10 @@ export const FechadurasEletronicasPage: React.FC = () => {
         {
           question: 'A instalação exige algum tipo de norma de segurança?',
           answer: 'Sim, é necessário prever uma forma de liberação manual em emergências, como uma botoeira, para garantir a saída segura das pessoas.',
+        },
+        {
+          question: 'Vocês fazem manutenção de fechaduras eletrônicas (também chamadas de fechaduras digitais)?',
+          answer: 'Sim. Fazemos manutenção e conserto de fechaduras eletrônicas (também chamadas de fechaduras digitais) de todas as marcas e modelos em Curitiba e Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita. Também oferecemos contrato de manutenção, com visitas preventivas trimestrais ou conforme a necessidade do cliente.',
         },
       ]}
       ctaFinal={{

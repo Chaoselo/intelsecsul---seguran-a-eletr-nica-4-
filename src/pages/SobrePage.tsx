@@ -26,7 +26,7 @@ export const SobrePage: React.FC = () => {
   ]);
 
   useDocumentMeta({
-    title: 'Sobre a Intelsecsul | Empresa de Segurança Eletrônica em Curitiba',
+    title: 'Sobre a Intelsecsul: Segurança Eletrônica em Curitiba',
     description: 'Conheça a Intelsecsul, empresa de segurança eletrônica sediada em Curitiba, com equipe técnica própria e atendimento em toda a Região Metropolitana.',
     canonicalUrl: `https://intelsecsul.com.br${currentPath}`,
     jsonLdSchema: breadcrumbSchema,

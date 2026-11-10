@@ -4,8 +4,8 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const CamerasSegurancaPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Câmeras de Segurança em Curitiba | Instalação e Monitoramento | Intelsecsul"
-      metaDescription="Instalação de câmeras de segurança, CFTV e sistemas com acesso remoto em Curitiba e região. Projeto técnico, equipamentos homologados e suporte. Peça seu orçamento."
+      title="Câmeras de Segurança: Instalação e Manutenção em Curitiba"
+      metaDescription="Instalação e manutenção de câmeras de segurança e CFTV em Curitiba e região: IP, Wi-Fi, dome e bullet, acesso pelo celular. Diagnóstico gratuito pelo WhatsApp."
       h1="Câmeras de segurança em Curitiba e Região Metropolitana"
       introText="Instalamos sistemas de câmeras de segurança e CFTV para residências, comércios, empresas e condomínios, com gravação em nuvem ou local e acesso pelo aplicativo do celular. Cada projeto começa com uma análise do imóvel para definir os melhores pontos de cobertura."
       whenToHireTitle="Quando instalar câmeras de segurança"

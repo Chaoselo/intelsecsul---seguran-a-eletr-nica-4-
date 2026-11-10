@@ -4,7 +4,7 @@ import { SegmentPageTemplate } from '../../../components/SegmentPageTemplate';
 export const InterfoniaCondominioPage: React.FC = () => {
   return (
     <SegmentPageTemplate
-      title="Interfonia e Vídeo-Porteiro para Condomínios em Curitiba | Intelsecsul"
+      title="Interfone e Videoporteiro para Condomínios em Curitiba"
       metaDescription="Instalação e manutenção de interfone e vídeo-porteiro para condomínios em Curitiba e região. Suporte a portaria remota. Peça um orçamento."
       h1="Interfone e vídeo-porteiro para condomínios em Curitiba e região"
       introText="Instalamos sistemas de interfonia integrados à portaria de condomínios, com opção de vídeo-porteiro para identificação visual de visitantes antes da liberação do acesso, incluindo projetos de portaria remota."

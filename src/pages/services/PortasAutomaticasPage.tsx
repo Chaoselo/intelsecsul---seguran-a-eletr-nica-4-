@@ -4,7 +4,7 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const PortasAutomaticasPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Portas Automáticas em Curitiba | Comercial e Industrial | Intelsecsul"
+      title="Portas Automáticas: Instalação e Manutenção em Curitiba"
       metaDescription="Instalação e manutenção de portas automáticas comerciais e industriais em Curitiba e região. Vidro, seccionais e de enrolar. Diagnóstico gratuito pelo WhatsApp."
       h1="Portas Automáticas em Curitiba e Região Metropolitana"
       introText="A Intelsecsul instala e faz manutenção de portas automáticas para uso comercial, industrial e residencial em Curitiba e Região Metropolitana. Atendemos desde portas de vidro automáticas para lojas, clínicas e prédios comerciais até portas seccionais e de enrolar automatizadas para galpões, indústrias e garagens."

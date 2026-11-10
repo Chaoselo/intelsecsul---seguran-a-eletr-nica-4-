@@ -4,8 +4,8 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const AlarmeMonitoradoPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Instalação e Manutenção de Alarmes em Curitiba | Intelsecsul"
-      metaDescription="Instalação, manutenção e projetos de alarmes residenciais e empresariais em Curitiba e região. Sensores de presença, sirenes e notificação no celular. Peça seu orçamento."
+      title="Instalação e Manutenção de Alarmes em Curitiba"
+      metaDescription="Instalação, manutenção e assistência técnica de alarme residencial e empresarial em Curitiba e região. Sensores, sirenes e aviso no celular. Solicite orçamento."
       h1="Instalação e Manutenção de Alarmes em Curitiba e Região Metropolitana"
       introText="Projetamos, instalamos e realizamos a manutenção preventiva e corretiva de sistemas de alarme para residências, comércios e empresas. Proteja seu imóvel com sensores de presença, alertas de abertura e notificação em tempo real diretamente no seu celular."
       whenToHireTitle="Quando instalar ou realizar manutenção no seu alarme"

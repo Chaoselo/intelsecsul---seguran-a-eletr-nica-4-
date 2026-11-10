@@ -5,8 +5,8 @@ import { MAINTENANCE_COMMON_FAQ } from '../../data/maintenanceCommonFaq';
 export const ManutencaoPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Manutenção de Sistemas de Segurança em Curitiba | Intelsecsul"
-      metaDescription="Manutenção preventiva e corretiva de câmeras, alarme, cerca elétrica e demais sistemas de segurança em Curitiba e região, de qualquer marca. Peça um orçamento."
+      title="Manutenção de Sistemas de Segurança em Curitiba"
+      metaDescription="Manutenção preventiva e corretiva de câmeras, alarme, cerca elétrica, portões e controle de acesso em Curitiba e região, de qualquer marca. Solicite orçamento."
       h1="Manutenção de sistemas de segurança em Curitiba e Região Metropolitana"
       introText="Realizamos manutenção preventiva e corretiva de câmeras, alarme monitorado, cerca elétrica, controle de acesso e demais sistemas de segurança eletrônica, independentemente de quem fez a instalação original."
       whenToHireTitle="Quando contratar manutenção"

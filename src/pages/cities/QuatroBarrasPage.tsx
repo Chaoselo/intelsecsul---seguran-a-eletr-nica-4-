@@ -4,7 +4,7 @@ import { CityPageTemplate } from '../../components/CityPageTemplate';
 export const QuatroBarrasPage: React.FC = () => {
   return (
     <CityPageTemplate
-      title="Segurança Eletrônica em Quatro Barras PR | CFTV Industrial e Alarme | Intelsecsul"
+      title="Segurança Eletrônica em Quatro Barras PR: CFTV e Alarme"
       metaDescription="Instalação de câmeras, alarme monitorado, cerca elétrica e controle de acesso em Quatro Barras. Atendimento residencial e industrial. Peça um orçamento."
       h1="Segurança eletrônica em Quatro Barras"
       introText="A Intelsecsul atende Quatro Barras com instalação e manutenção de câmeras de segurança, alarme monitorado, cerca elétrica e controle de acesso, cobrindo desde bairros residenciais como a Colônia Maria José até a área industrial da cidade, próxima à BR-116. Quatro Barras concentra um polo automotivo importante da Região Metropolitana, o que gera uma demanda relevante por controle de acesso e CFTV para empresas, além dos projetos residenciais."

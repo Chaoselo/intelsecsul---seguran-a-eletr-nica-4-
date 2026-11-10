@@ -4,8 +4,8 @@ import { CityPageTemplate } from '../../components/CityPageTemplate';
 export const FazendaRioGrandePage: React.FC = () => {
   return (
     <CityPageTemplate
-      title="Segurança Eletrônica em Fazenda Rio Grande PR | Câmeras e Alarme | Intelsecsul"
-      metaDescription="Instalação de câmeras, alarme monitorado, cerca elétrica e controle de acesso em Fazenda Rio Grande. Atendimento residencial e comercial. Peça um orçamento."
+      title="Segurança Eletrônica em Fazenda Rio Grande PR"
+      metaDescription="Instalação de eletrônica de segurança em Fazenda Rio Grande: câmeras, alarme, cerca elétrica e controle de acesso para casas e comércios. Peça um orçamento."
       h1="Segurança eletrônica em Fazenda Rio Grande"
       introText="A Intelsecsul atende Fazenda Rio Grande com instalação e manutenção de câmeras de segurança, alarme monitorado, cerca elétrica e controle de acesso, cobrindo bairros como Pioneiros, Eucaliptos, Estados, Nações e Iguaçu. Por ser uma cidade jovem e em crescimento acelerado na Região Metropolitana, com forte presença de condomínios fechados, atendemos tanto residências isoladas quanto projetos de controle de acesso para condomínios."
       servicosDestaque={[

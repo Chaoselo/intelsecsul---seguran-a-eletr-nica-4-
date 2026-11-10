@@ -4,8 +4,8 @@ import { CityPageTemplate } from '../../components/CityPageTemplate';
 export const CuritibaPage: React.FC = () => {
   return (
     <CityPageTemplate
-      title="Segurança Eletrônica em Curitiba | Câmeras, Alarme e Controle de Acesso | Intelsecsul"
-      metaDescription="Instalação de câmeras, alarme monitorado, cerca elétrica e controle de acesso em Curitiba. Equipe própria, atendimento na capital e região. Peça um orçamento."
+      title="Segurança Eletrônica em Curitiba: Câmeras, Alarme e Acesso"
+      metaDescription="Câmeras, alarme, cerca elétrica e controle de acesso em Curitiba: Batel, Água Verde, Santa Felicidade e demais bairros. Diagnóstico gratuito pelo WhatsApp."
       h1="Segurança eletrônica em Curitiba"
       introText="A Intelsecsul é sediada em Curitiba e atende toda a cidade, de bairros centrais como Batel, Bigorrilho e Água Verde a regiões como Santa Felicidade, Boqueirão, Portão, Cabral, Cajuru e Sítio Cercado. Atendemos residências, comércios, empresas e condomínios com projetos de câmeras, alarme monitorado, cerca elétrica, controle de acesso e aluguel de câmeras de segurança."
       servicosDestaque={[

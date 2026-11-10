@@ -4,8 +4,8 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const ControleAcessoPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Controle de Acesso em Curitiba | Biometria, Facial e Catracas | Intelsecsul"
-      metaDescription="Instalação de sistemas de controle de acesso com biometria, cartão e reconhecimento facial em Curitiba e região. Para empresas, condomínios e residências. Peça um orçamento."
+      title="Controle de Acesso: Instalação e Manutenção em Curitiba"
+      metaDescription="Controle de acesso por biometria, cartão e reconhecimento facial em Curitiba e região, com instalação e manutenção. Diagnóstico gratuito pelo WhatsApp."
       h1="Controle de acesso em Curitiba e Região Metropolitana"
       introText="Projetamos e instalamos sistemas de controle de acesso para gerenciar quem entra e sai de residências, condomínios, empresas e indústrias, com biometria, cartões de aproximação, senha ou reconhecimento facial, integrados a portas, catracas e portões."
       whenToHireTitle="Quando contratar controle de acesso"
@@ -121,6 +121,10 @@ export const ControleAcessoPage: React.FC = () => {
         {
           question: 'Qual a diferença entre biometria e reconhecimento facial?',
           answer: 'A biometria identifica pela impressão digital, exigindo contato físico; o reconhecimento facial identifica pela câmera, sem contato, o que agiliza o fluxo em horários de pico.',
+        },
+        {
+          question: 'Vocês fazem manutenção de controle de acesso (leitores, biometria, facial e fechaduras)?',
+          answer: 'Sim. Fazemos manutenção e conserto de controle de acesso (leitores, biometria, facial e fechaduras) de todas as marcas e modelos em Curitiba e Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita. Também oferecemos contrato de manutenção, com visitas preventivas trimestrais ou conforme a necessidade do cliente.',
         },
       ]}
       ctaFinal={{

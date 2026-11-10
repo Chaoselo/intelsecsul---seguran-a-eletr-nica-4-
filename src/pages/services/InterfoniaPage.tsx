@@ -4,8 +4,8 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const InterfoniaPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Interfone e Vídeo-Porteiro em Curitiba | Instalação | Intelsecsul"
-      metaDescription="Instalação de interfone e vídeo-porteiro para residências, condomínios e empresas em Curitiba e região. Integração com a portaria. Peça um orçamento."
+      title="Interfone e Videoporteiro em Curitiba: Instalação e Conserto"
+      metaDescription="Instalação, manutenção e conserto de interfone e videoporteiro para casas, condomínios e empresas em Curitiba e região. Diagnóstico gratuito pelo WhatsApp."
       h1="Interfonia em Curitiba e Região Metropolitana"
       introText="Instalamos sistemas de interfone e vídeo-porteiro para residências, condomínios e empresas, integrados à portaria e, quando necessário, ao controle de acesso e às câmeras já existentes no imóvel."
       whenToHireTitle="Quando instalar interfone ou vídeo-porteiro"
@@ -112,6 +112,10 @@ export const InterfoniaPage: React.FC = () => {
         {
           question: 'Vocês integram a interfonia com o controle de acesso?',
           answer: 'Sim, é possível integrar a interfonia ao controle de acesso para liberar portas e portões pelo mesmo sistema.',
+        },
+        {
+          question: 'Vocês fazem manutenção de interfones e videoporteiros?',
+          answer: 'Sim. Fazemos manutenção e conserto de interfones e videoporteiros de todas as marcas e modelos em Curitiba e Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita. Também oferecemos contrato de manutenção, com visitas preventivas trimestrais ou conforme a necessidade do cliente.',
         },
       ]}
       ctaFinal={{

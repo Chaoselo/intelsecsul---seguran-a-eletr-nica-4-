@@ -4,8 +4,8 @@ import { CityPageTemplate } from '../../components/CityPageTemplate';
 export const SaoJoseDosPinhaisPage: React.FC = () => {
   return (
     <CityPageTemplate
-      title="Segurança Eletrônica em São José dos Pinhais | CFTV e Controle de Acesso | Intelsecsul"
-      metaDescription="Instalação de câmeras, controle de acesso, alarme monitorado e cerca elétrica em São José dos Pinhais. Atendimento residencial e empresarial. Peça um orçamento."
+      title="Segurança Eletrônica em São José dos Pinhais PR"
+      metaDescription="Instalação de câmeras, controle de acesso, alarme e cerca elétrica em São José dos Pinhais. Atendimento residencial e empresarial. Peça um orçamento."
       h1="Segurança eletrônica em São José dos Pinhais"
       introText="A Intelsecsul atende São José dos Pinhais, cidade que reúne áreas residenciais como Afonso Pena, Águas Belas e Cidade Jardim e uma forte presença industrial e comercial na região do Aeroporto Internacional Afonso Pena e da Cidade Industrial. Por isso, atendemos tanto residências e condomínios quanto empresas e galpões que precisam de projetos mais robustos de controle de acesso e monitoramento."
       servicosDestaque={[

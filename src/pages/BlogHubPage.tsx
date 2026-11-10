@@ -21,7 +21,7 @@ export const BlogHubPage: React.FC = () => {
   ]);
 
   useDocumentMeta({
-    title: 'Blog Intelsecsul | Dicas de Segurança Eletrônica',
+    title: 'Blog Intelsecsul: Dicas de Segurança Eletrônica',
     description: 'Conteúdo sobre câmeras, alarme, controle de acesso e segurança eletrônica para residências, condomínios e empresas em Curitiba e região.',
     canonicalUrl: 'https://intelsecsul.com.br/blog/',
     jsonLdSchema: breadcrumbSchema,

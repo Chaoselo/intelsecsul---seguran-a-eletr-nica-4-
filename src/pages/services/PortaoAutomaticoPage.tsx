@@ -4,8 +4,8 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const PortaoAutomaticoPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Portão Automático em Curitiba e Região | Intelsecsul"
-      metaDescription="Instalação, automação e manutenção de portões automáticos residenciais e comerciais em Curitiba e região. Motores de alta durabilidade. Peça um orçamento."
+      title="Portão Automático: Instalação e Manutenção em Curitiba"
+      metaDescription="Instalação e manutenção de portão automático (eletrônico) em Curitiba e região: basculante, deslizante, pivotante. Diagnóstico gratuito pelo WhatsApp."
       h1="Portão automático em Curitiba e Região Metropolitana"
       introText="Instalamos, automatizamos e fazemos manutenção em portões automáticos (também chamados de portões eletrônicos) residenciais e comerciais, com motores adequados ao peso e ao uso de cada portão, seja deslizante, basculante ou de duas folhas."
       whenToHireTitle="Quando instalar ou trocar o motor do portão automático"

@@ -4,8 +4,8 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const CancelasCatracasPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Cancelas e Catracas em Curitiba | Controle de Fluxo | Intelsecsul"
-      metaDescription="Instalação de cancelas e catracas para condomínios, empresas e estacionamentos em Curitiba e região. Controle de fluxo de veículos e pessoas. Peça um orçamento."
+      title="Cancelas e Catracas: Instalação e Manutenção em Curitiba"
+      metaDescription="Instalação e manutenção de cancelas e catracas para condomínios, empresas e estacionamentos em Curitiba e região. Diagnóstico gratuito pelo WhatsApp."
       h1="Cancelas e catracas em Curitiba e Região Metropolitana"
       introText="Instalamos cancelas para controle de veículos e catracas para controle de pessoas em condomínios, empresas e estacionamentos, integradas a sistemas de controle de acesso, identificação por tag ou cartão."
       whenToHireTitle="Quando instalar cancelas ou catracas"
@@ -101,6 +101,10 @@ export const CancelasCatracasPage: React.FC = () => {
         {
           question: 'É possível registrar quem passou pela catraca?',
           answer: 'Sim, sistemas integrados geram relatórios de acesso com data e horário de cada passagem.',
+        },
+        {
+          question: 'Vocês fazem manutenção de cancelas e catracas?',
+          answer: 'Sim. Fazemos manutenção e conserto de cancelas e catracas de todas as marcas e modelos em Curitiba e Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita. Também oferecemos contrato de manutenção, com visitas preventivas trimestrais ou conforme a necessidade do cliente.',
         },
       ]}
       ctaFinal={{

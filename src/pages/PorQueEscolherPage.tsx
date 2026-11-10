@@ -28,7 +28,7 @@ export const PorQueEscolherPage: React.FC = () => {
 
   useDocumentMeta({
     title: 'Por Que Escolher a Intelsecsul | Diferenciais',
-    description: 'Equipe técnica própria, atendimento em toda a Região Metropolitana de Curitiba e aluguel de câmeras de segurança sem investimento inicial. Conheça os diferenciais da Intelsecsul.',
+    description: 'Equipe técnica própria, atendimento em toda a Região Metropolitana de Curitiba e aluguel de câmeras IP sem investimento inicial. Veja os diferenciais.',
     canonicalUrl: `https://intelsecsul.com.br${currentPath}`,
     jsonLdSchema: breadcrumbSchema,
   });

@@ -12,7 +12,7 @@ const CITIES_HUB_BREADCRUMB = buildBreadcrumbSchema([
 
 export const CitiesHub: React.FC = () => {
   useDocumentMeta({
-    title: 'Atendemos toda a Região Metropolitana de Curitiba | Intelsecsul',
+    title: 'Atendimento em Curitiba e Região Metropolitana',
     description: 'Instalação e manutenção de câmeras, alarmes, cerca elétrica e portão automático em Curitiba e mais 10 cidades da região. Veja a sua cidade e peça orçamento.',
     canonicalUrl: '/cidades/',
     jsonLdSchema: CITIES_HUB_BREADCRUMB,

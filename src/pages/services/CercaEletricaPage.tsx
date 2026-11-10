@@ -4,8 +4,8 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const CercaEletricaPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Cerca Elétrica em Curitiba | Instalação Certificada | Intelsecsul"
-      metaDescription="Instalação de cerca elétrica residencial, comercial e para condomínios em Curitiba e região, conforme normas. Diagnóstico gratuito pelo WhatsApp."
+      title="Cerca Elétrica: Instalação e Manutenção em Curitiba"
+      metaDescription="Instalação e manutenção de cerca elétrica residencial, comercial e para condomínios em Curitiba e região, conforme normas. Diagnóstico gratuito pelo WhatsApp."
       h1="Cerca elétrica em Curitiba e Região Metropolitana"
       introText="Instalamos cerca elétrica em muros e perímetros de residências, empresas e condomínios, com sinalização e instalação conforme as normas técnicas de segurança, reforçando a proteção contra invasões."
       whenToHireTitle="Quando instalar cerca elétrica"
@@ -121,6 +121,10 @@ export const CercaEletricaPage: React.FC = () => {
         {
           question: 'É possível instalar cerca elétrica em muros baixos?',
           answer: 'Sim, o projeto é adaptado à altura do muro e ao perímetro do imóvel para garantir a eficácia da instalação.',
+        },
+        {
+          question: 'Vocês fazem manutenção de cerca elétrica?',
+          answer: 'Sim. Fazemos manutenção e conserto de cerca elétrica de todas as marcas e modelos em Curitiba e Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita. Também oferecemos contrato de manutenção, com visitas preventivas trimestrais ou conforme a necessidade do cliente.',
         },
       ]}
       ctaFinal={{
