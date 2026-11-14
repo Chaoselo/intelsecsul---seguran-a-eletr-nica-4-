@@ -8,6 +8,7 @@ import {
   ChevronRight,
   MapPin,
   ArrowRight,
+  Wrench,
 } from 'lucide-react';
 import { WhatsAppIcon } from '../components/WhatsAppIcon';
 import {
@@ -30,7 +31,7 @@ export const Home: React.FC = () => {
 
   useDocumentMeta({
     title: 'Empresa de Segurança Eletrônica em Curitiba | Intelsecsul',
-    description: 'Câmeras, alarme, cerca elétrica e controle de acesso em Curitiba, Pinhais, São José dos Pinhais e região. Equipe própria. Diagnóstico gratuito pelo WhatsApp.',
+    description: 'Câmeras, alarme, portão eletrônico, cerca elétrica e controle de acesso em Curitiba, Pinhais, São José dos Pinhais e região. Diagnóstico gratuito pelo WhatsApp.',
     jsonLdSchema: LOCAL_BUSINESS_SCHEMA,
   });
 
@@ -57,7 +58,7 @@ export const Home: React.FC = () => {
             
             {/* Top Tagline Badge - mantido no código para SEO */}
             <div className="sr-only">
-              <span>Curitiba e Região Metropolitana</span>
+               <span>Curitiba e Região Metropolitana</span>
             </div>
 
             {/* H1 Title */}
@@ -67,7 +68,7 @@ export const Home: React.FC = () => {
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-normal mb-8 max-w-2xl">
-              Câmeras, alarme monitorado, cerca elétrica, controle de acesso e portão automático — projeto, instalação e manutenção com equipe própria. Atendimento em Curitiba, Pinhais, São José dos Pinhais, Araucária, Almirante Tamandaré e toda a região.
+              Câmeras, alarme, portão eletrônico, cerca elétrica, controle de acesso e muito mais — projeto, instalação e manutenção com equipe própria. Atendimento em Curitiba, Pinhais, São José dos Pinhais, Araucária, Almirante Tamandaré e toda a região.
             </p>
 
             {/* Buttons */}
@@ -176,6 +177,87 @@ export const Home: React.FC = () => {
       </section>
 
 
+      {/* ================= MANUTENÇÃO E CONSERTO ================= */}
+      <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-800/80">
+        <div className="text-center max-w-3xl mx-auto mb-12">
+          <span className="text-[#00C5FF] text-xs font-bold uppercase tracking-wider block mb-2">
+            Manutenção e conserto
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-4">
+            Manutenção e conserto de sistemas de segurança
+          </h2>
+          <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Portão eletrônico, câmeras, cerca elétrica, alarme e interfone com defeito? Descreva o problema pelo WhatsApp e receba um diagnóstico gratuito.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {[
+            {
+              title: 'Conserto de portão eletrônico',
+              to: '/servicos/portao-automatico/manutencao/',
+              description: 'Motor, placa, controle e sensor.',
+            },
+            {
+              title: 'Manutenção de câmeras e CFTV',
+              to: '/servicos/cameras-de-seguranca/manutencao/',
+              description: 'Câmera sem imagem, DVR e NVR.',
+            },
+            {
+              title: 'Manutenção de cerca elétrica',
+              to: '/servicos/cerca-eletrica/manutencao/',
+              description: 'Central, sirene, bateria e fios.',
+            },
+            {
+              title: 'Manutenção de alarme',
+              to: '/servicos/instalacao-de-alarmes/manutencao/',
+              description: 'Sensores, sirene e bateria.',
+            },
+            {
+              title: 'Conserto de interfone',
+              to: '/servicos/interfonia/manutencao/',
+              description: 'Sem áudio, não toca ou não abre o portão.',
+            },
+          ].map((item) => (
+            <Link
+              key={item.to}
+              to={item.to}
+              className="bg-[#121824] rounded-xl p-6 border border-slate-800/90 shadow-lg hover:border-[#0091FF] hover:shadow-[#0091FF]/10 transition-all duration-300 group flex flex-col justify-between"
+            >
+              <div>
+                <div className="w-10 h-10 rounded-lg bg-[#0A0D14] border border-slate-700/80 flex items-center justify-center text-[#00C5FF] mb-4">
+                  <Wrench className="w-5 h-5" />
+                </div>
+
+                <h3 className="text-lg font-bold text-white group-hover:text-[#00C5FF] transition-colors mb-2">
+                  {item.title}
+                </h3>
+
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                  {item.description}
+                </p>
+              </div>
+
+              <div className="pt-4 mt-5 border-t border-slate-800/80 flex items-center justify-between text-xs font-bold text-[#00C5FF] group-hover:text-[#0091FF]">
+                <span>Ver detalhes e diagnóstico</span>
+                <ChevronRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+              </div>
+            </Link>
+          ))}
+        </div>
+
+        <div className="text-center mt-10">
+          <Link
+            to="/servicos/manutencao/"
+            className="inline-flex items-center gap-2 text-sm font-bold text-[#00C5FF] hover:text-white transition-colors"
+          >
+            <span>Ver todos os serviços de manutenção</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
+      </section>
+
+
       {/* ================= COMO TRABALHAMOS (5 passos) ================= */}
       <section className="bg-[#05070A] text-white py-16 sm:py-20 border-y border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -235,6 +317,9 @@ export const Home: React.FC = () => {
 
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
               Com sede em Curitiba, nossa equipe atende residências, comércios, condomínios e indústrias nas cidades abaixo, com diagnóstico gratuito pelo WhatsApp:
+            </p>
+            <p className="text-slate-200 text-sm font-semibold mt-3">
+              Atendemos todos os bairros de Curitiba e as cidades abaixo.
             </p>
           </div>
 

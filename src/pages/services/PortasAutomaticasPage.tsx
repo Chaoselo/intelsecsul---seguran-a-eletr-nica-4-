@@ -64,17 +64,24 @@ export const PortasAutomaticasPage: React.FC = () => {
         },
         {
           title: 'Porta de enrolar automática',
-          description: 'Lâminas de aço articuladas de alta resistência com motorização rápida e nobreak, comum em comércios de rua e depósitos.',
+          description: 'Lâminas de aço articuladas de alta resistência com motorização rápida e nobreak, comum em comércios de rua e depósitos. Veja a página de porta de enrolar automática.',
         },
         {
           title: 'Porta basculante automatizada',
           description: 'Elevação articulada para garagens amplas e galpões comerciais, com sistema de balanceamento seguro e motores robustos.',
         },
       ]}
+      segmentLinks={[
+        {
+          title: 'Porta de enrolar automática',
+          description: 'Automação, instalação e conserto de motor para portas de enrolar comerciais e industriais.',
+          url: '/servicos/portas-automaticas/porta-de-enrolar/',
+        },
+      ]}
       diferenciais={[
         {
           title: 'Equipe técnica própria e especializada',
-          description: 'Instalação, parametrização e manutenção realizadas por técnicos próprios e certificados, sem terceirização.',
+          description: 'Instalação, parametrização e manutenção realizadas por técnicos próprios, sem terceirização.',
         },
         {
           title: 'Atendimento comercial, industrial e residencial',
@@ -118,12 +125,26 @@ export const PortasAutomaticasPage: React.FC = () => {
           question: 'A Intelsecsul atende toda a Região Metropolitana de Curitiba para esse serviço?',
           answer: 'Sim, atendemos Curitiba e todos os 11 municípios da Região Metropolitana com técnicos especializados e diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita.',
         },
+        {
+          question: 'Qual a diferença entre porta de vidro de correr e porta giratória?',
+          answer: 'A porta de correr desliza lateralmente e atende o fluxo comum de lojas e prédios; a giratória gira continuamente e controla o fluxo de pedestres, comum em agências e hotéis. Indicamos conforme o local.',
+        },
+        {
+          question: 'Vocês automatizam porta de enrolar?',
+          answer: 'Sim. Veja a página de porta de enrolar automática.',
+        },
       ]}
       crossLink={{
-        text: 'Procurando automação de portão de casa com motor deslizante ou basculante? Veja nossa página de Portão Automático.',
-        linkText: 'Ver Portão Automático',
+        text: 'Procurando automação de portão de casa com motor deslizante ou basculante? Veja nossa página de portão eletrônico.',
+        linkText: 'Ver portão eletrônico',
         url: '/servicos/portao-automatico/',
       }}
+      relatedLinks={[
+        {
+          label: 'Porta de enrolar automática',
+          url: '/servicos/portas-automaticas/porta-de-enrolar/',
+        },
+      ]}
       ctaFinal={{
         title: 'Solicite um orçamento para portas automáticas',
         text: 'Avaliamos o vão e o fluxo do seu imóvel e apresentamos a melhor solução de porta automática ou manutenção técnica.',

@@ -7,7 +7,7 @@ export const CamerasSegurancaPage: React.FC = () => {
       title="Câmeras de Segurança: Instalação e Manutenção em Curitiba"
       metaDescription="Instalação e manutenção de câmeras de segurança e CFTV em Curitiba e região: IP, Wi-Fi, dome e bullet, acesso pelo celular. Diagnóstico gratuito pelo WhatsApp."
       h1="Câmeras de segurança em Curitiba e Região Metropolitana"
-      introText="Instalamos sistemas de câmeras de segurança e CFTV para residências, comércios, empresas e condomínios, com gravação em nuvem ou local e acesso pelo aplicativo do celular. Cada projeto começa com uma análise do imóvel para definir os melhores pontos de cobertura."
+      introText="Instalação e manutenção de câmeras de segurança e CFTV para residências, comércios e condomínios em Curitiba e região. Trabalhamos com câmeras IP, Wi-Fi, dome e bullet, além de instalação e manutenção de produtos Intelbras, Hikvision e outras marcas, com gravação local ou em nuvem e acesso pelo aplicativo do celular. Somos uma empresa de câmeras de segurança em Curitiba, com instalação, manutenção e aluguel."
       whenToHireTitle="Quando instalar câmeras de segurança"
       whenToHireText="Câmeras de segurança fazem sentido em praticamente qualquer imóvel, mas alguns sinais indicam que a instalação não deve esperar: se a região já registrou furtos ou tentativas de invasão, se você precisa controlar entrada e saída de veículos ou visitantes, se o negócio lida com estoque, dinheiro ou equipamentos de valor, ou se o condomínio quer reduzir conflitos e ocorrências nas áreas comuns. Também é comum famílias instalarem câmeras para acompanhar a casa durante viagens ou monitorar crianças e idosos à distância. Em todos esses casos, o primeiro passo é uma visita técnica: avaliamos os pontos cegos do imóvel, o tipo de iluminação disponível e a necessidade real de cobertura antes de sugerir qualquer equipamento."
       bairrosCuritiba={true}
@@ -76,19 +76,36 @@ export const CamerasSegurancaPage: React.FC = () => {
           description: 'Formato alongado, ideal para áreas externas, muros e entradas, com alcance de visão maior.',
         },
         {
-          title: 'Câmera Wi-Fi (interna/discreta)',
-          description: 'Formato compacto e discreto, indicada para ambientes internos como recepções, corredores e lojas.',
+          title: 'Câmera Wi-Fi',
+          description: 'Instalação simples e flexível, indicada quando o sinal de Wi-Fi é bom no ponto da câmera.',
+        },
+        {
+          title: 'Câmera IP com cabo',
+          description: 'Sinal mais estável, indicada para áreas externas e sistemas com muitas câmeras.',
+        },
+        {
+          title: 'Câmeras com acesso pelo celular',
+          description: 'Imagens ao vivo e gravadas no aplicativo, de qualquer lugar com internet. Veja a página de câmeras com acesso pelo celular.',
         },
         {
           title: 'Câmera com visão noturna',
-          description: 'Capta imagens mesmo em ambientes escuros, essencial para monitoramento 24 horas.',
+          description: 'Capta imagens mesmo em ambientes escuros, essencial para gravação contínua e acesso às imagens pelo celular.',
         },
         {
           title: 'Câmera com detecção de movimento por IA',
           description: 'Envia alertas automáticos ao identificar movimento ou pessoas na área monitorada.',
         },
+        {
+          title: 'Câmeras Intelbras, Hikvision e outras marcas',
+          description: 'Instalação e manutenção de produtos de diversas marcas.',
+        },
       ]}
       segmentLinks={[
+        {
+          title: 'Câmeras com acesso pelo celular',
+          description: 'Câmeras Wi-Fi ou cabeadas para acompanhar ao vivo e nas gravações pelo aplicativo.',
+          url: '/servicos/cameras-de-seguranca/monitoramento/',
+        },
         {
           title: 'Câmeras Residencial',
           description: 'Proteção para casas e apartamentos com foco em pontos de entrada, garagem e quintal.',
@@ -103,6 +120,16 @@ export const CamerasSegurancaPage: React.FC = () => {
           title: 'Câmeras para Condomínios',
           description: 'Sistemas de CFTV para portaria, garagens e perímetro de condomínios.',
           url: '/servicos/cameras-de-seguranca/condominio/',
+        },
+        {
+          title: 'Manutenção de Câmeras',
+          description: 'Conserto de câmera sem imagem, que não grava ou offline no celular.',
+          url: '/servicos/cameras-de-seguranca/manutencao/',
+        },
+        {
+          title: 'Aluguel de Câmeras',
+          description: 'Câmeras IP em comodato com instalação e manutenção preventiva e corretiva inclusas.',
+          url: '/servicos/aluguel-de-cameras-de-seguranca/',
         },
       ]}
       diferenciais={[
@@ -129,12 +156,24 @@ export const CamerasSegurancaPage: React.FC = () => {
           answer: 'Sim, em sistemas com acesso remoto você acompanha as câmeras pelo aplicativo, de qualquer lugar com internet.',
         },
         {
-          question: 'Qual a diferença entre câmera com fio e câmera Wi-Fi?',
-          answer: 'Câmeras com fio costumam ter conexão mais estável e são recomendadas para instalações permanentes; câmeras Wi-Fi facilitam a instalação em locais onde passar cabos é mais difícil.',
+          question: 'Câmera Wi-Fi ou câmera com cabo: qual escolher?',
+          answer: 'A câmera Wi-Fi tem instalação mais simples e flexível, mas depende da qualidade do sinal. A câmera cabeada (IP com PoE ou analógica HD) tem sinal mais estável e é indicada para áreas externas e para muitas câmeras. Avaliamos o local e indicamos a melhor opção.',
+        },
+        {
+          question: 'Vocês instalam câmeras Intelbras, Hikvision e de outras marcas?',
+          answer: 'Fazemos a instalação e a manutenção de câmeras de diversas marcas, como Intelbras e Hikvision. Informe a marca ou peça uma indicação pelo WhatsApp.',
+        },
+        {
+          question: 'A câmera continua gravando se a internet cair?',
+          answer: 'Sim, se houver gravador (DVR/NVR) ou cartão de memória, a gravação continua. O acesso pelo celular é que depende de conexão com a internet.',
         },
         {
           question: 'As câmeras funcionam bem à noite?',
           answer: 'Sim, modelos com visão noturna infravermelha mantêm a qualidade de imagem mesmo sem iluminação no ambiente.',
+        },
+        {
+          question: 'Qual a diferença entre câmera IP e câmera analógica HD?',
+          answer: 'A câmera IP envia imagem digital pela rede e costuma ter mais resolução e recursos; a analógica HD usa cabo coaxial e permite reaproveitar a fiação de sistemas antigos. Indicamos a melhor opção para o seu caso.',
         },
       ]}
       ctaFinal={{
@@ -146,6 +185,10 @@ export const CamerasSegurancaPage: React.FC = () => {
         {
           label: 'Manutenção e conserto de câmeras e CFTV',
           url: '/servicos/cameras-de-seguranca/manutencao/',
+        },
+        {
+          label: 'Produtos Intelbras: instalação e manutenção',
+          url: '/marcas/intelbras/',
         },
       ]}
       serviceSlug="cameras-de-seguranca"

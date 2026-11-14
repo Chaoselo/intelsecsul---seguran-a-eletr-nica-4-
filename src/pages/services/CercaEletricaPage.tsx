@@ -5,9 +5,9 @@ export const CercaEletricaPage: React.FC = () => {
   return (
     <ServicePageTemplate
       title="Cerca Elétrica: Instalação e Manutenção em Curitiba"
-      metaDescription="Instalação e manutenção de cerca elétrica residencial, comercial e para condomínios em Curitiba e região, conforme normas. Diagnóstico gratuito pelo WhatsApp."
+      metaDescription="Instalação e manutenção de cerca elétrica e concertina em Curitiba e região: residencial, comercial e condomínios. Diagnóstico gratuito pelo WhatsApp."
       h1="Cerca elétrica em Curitiba e Região Metropolitana"
-      introText="Instalamos cerca elétrica em muros e perímetros de residências, empresas e condomínios, com sinalização e instalação conforme as normas técnicas de segurança, reforçando a proteção contra invasões."
+      introText="Instalamos cerca elétrica em muros e perímetros de residências, empresas e condomínios, com sinalização e instalação conforme as normas técnicas de segurança, reforçando a proteção contra invasões. A cerca elétrica, também chamada de cerca eletrônica, pode ser combinada com concertina, que também instalamos."
       whenToHireTitle="Quando instalar cerca elétrica"
       whenToHireText="A cerca elétrica é indicada para reforçar o perímetro de imóveis com muros baixos, terrenos grandes, áreas de fundo desprotegidas ou histórico de tentativas de invasão. É uma solução comum tanto para residências quanto para condomínios e empresas que precisam de uma barreira adicional além de portões e muros convencionais. A instalação deve seguir a sinalização e as distâncias mínimas exigidas pelas normas de segurança, e por isso é importante contar com uma equipe técnica que conheça esses requisitos."
       sintomasFrequentes={[
@@ -76,10 +76,15 @@ export const CercaEletricaPage: React.FC = () => {
         },
         {
           title: 'Concertina (alternativa/complemento)',
-          description: 'Reforço adicional em situações que exigem barreira física mais robusta.',
+          description: 'Instalamos concertina em muros e cercas, isolada ou combinada com a cerca elétrica, para reforçar a barreira física.',
         },
       ]}
       segmentLinks={[
+        {
+          title: 'Manutenção de cerca elétrica',
+          description: 'Conserto, revisão de central, bateria, sirene, fios e isoladores.',
+          url: '/servicos/cerca-eletrica/manutencao/',
+        },
         {
           title: 'Cerca Elétrica Residencial',
           description: 'Proteção perimetral sobre muros de casas com central de choque e bateria reserva.',
@@ -125,6 +130,32 @@ export const CercaEletricaPage: React.FC = () => {
         {
           question: 'Vocês fazem manutenção de cerca elétrica?',
           answer: 'Sim. Fazemos manutenção e conserto de cerca elétrica de todas as marcas e modelos em Curitiba e Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita. Também oferecemos contrato de manutenção, com visitas preventivas trimestrais ou conforme a necessidade do cliente.',
+        },
+        {
+          question: 'Cerca elétrica e cerca eletrônica são a mesma coisa?',
+          answer: 'No uso comum, sim: são dois nomes para o mesmo tipo de sistema, que emite pulsos de alta tensão e baixa corrente nos fios instalados sobre o muro.',
+        },
+        {
+          question: 'Vocês instalam concertina?',
+          answer: 'Sim. Instalamos concertina em muros e cercas, isolada ou combinada com a cerca elétrica.',
+        },
+        {
+          question: 'Qual a diferença entre cerca elétrica e concertina?',
+          answer: 'A cerca elétrica dissuade e avisa a tentativa de invasão; a concertina é uma barreira física de lâmina. Muitos imóveis combinam as duas. Avaliamos o muro e indicamos a melhor opção.',
+        },
+        {
+          question: 'Vocês instalam cerca elétrica industrial e comercial?',
+          answer: 'Sim. Reforçamos perímetros de galpões, terrenos e áreas externas de empresas, além de residências e condomínios.',
+        },
+      ]}
+      relatedLinks={[
+        {
+          label: 'Cerca elétrica x concertina: diferenças, proteção e quando usar',
+          url: '/blog/cerca-eletrica-x-concertina-diferenca/',
+        },
+        {
+          label: 'Cerca elétrica dispara depois da chuva: isoladores ou fuga de corrente',
+          url: '/blog/cerca-eletrica-dispara-depois-da-chuva-isoladores-fuga-corrente-instalacao/',
         },
       ]}
       ctaFinal={{

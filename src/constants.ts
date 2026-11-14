@@ -37,7 +37,7 @@ export const SERVICES_LIST: ServiceItem[] = [
   {
     slug: 'cameras-de-seguranca',
     title: 'Câmeras de Segurança',
-    description: 'Monitoramento por imagem com câmeras HD, CFTV e acesso pelo celular, para residências, comércios e empresas.',
+    description: 'Câmeras de segurança HD e CFTV com acesso pelo celular, para residências, comércios e empresas.',
     iconName: 'Camera',
     imageUrl: camerasSegurancaImg,
     imageAlt: 'Câmera de segurança CFTV instalada em fachada residencial e comercial',
@@ -61,7 +61,7 @@ export const SERVICES_LIST: ServiceItem[] = [
   {
     slug: 'cerca-eletrica',
     title: 'Cerca Elétrica',
-    description: 'Reforço de perímetro com instalação técnica certificada e sinalização conforme as normas de segurança.',
+    description: 'Reforço de perímetro com cerca elétrica (cerca eletrônica) e concertina, com instalação técnica e sinalização conforme as normas de segurança.',
     iconName: 'Zap',
     imageUrl: cercaEletricaImg,
     imageAlt: 'Cerca elétrica de proteção perimetral para muros residenciais e comerciais',
@@ -76,11 +76,11 @@ export const SERVICES_LIST: ServiceItem[] = [
   },
   {
     slug: 'portao-automatico',
-    title: 'Portão Automático',
-    description: 'Instalação, automação e manutenção de portões residenciais e comerciais, com motores de alta durabilidade.',
+    title: 'Portão Eletrônico',
+    description: 'Instalação, automação e conserto de portão eletrônico (automático) residencial e comercial: basculante, deslizante, pivotante e seccionado.',
     iconName: 'DoorClosed',
     imageUrl: portaoEletronicoImg,
-    imageAlt: 'Portão automático residencial automatizado com motor de alta performance',
+    imageAlt: 'Portão eletrônico residencial automatizado com motor de alta performance',
   },
   {
     slug: 'portas-automaticas',
@@ -93,7 +93,7 @@ export const SERVICES_LIST: ServiceItem[] = [
   {
     slug: 'interfonia',
     title: 'Interfonia',
-    description: 'Sistemas de interfone e vídeo-porteiro para residências, condomínios e empresas, com integração à portaria.',
+    description: 'Interfone, videoporteiro e porteiro eletrônico para residências, condomínios e empresas, com integração à portaria.',
     iconName: 'PhoneCall',
     imageUrl: interfoniaImg,
     imageAlt: 'Vídeo porteiro e interfone eletrônico instalado para acesso residencial',
@@ -191,6 +191,16 @@ export const FAQ_LIST: FAQItem[] = [
     id: 'faq-5',
     question: 'Quanto tempo leva para receber um orçamento?',
     answer: 'Após o contato, nossa equipe agenda uma visita técnica e envia o orçamento personalizado o mais rápido possível.',
+  },
+  {
+    id: 'faq-6',
+    question: 'Vocês fazem conserto de portão eletrônico em Curitiba?',
+    answer: 'Sim. Fazemos conserto e manutenção de motor, placa, controle e sensores de portão eletrônico em Curitiba e Região Metropolitana. Descreva o problema pelo WhatsApp para um diagnóstico gratuito.',
+  },
+  {
+    id: 'faq-7',
+    question: 'Quais serviços a Intelsecsul oferece?',
+    answer: 'Instalação e manutenção de câmeras de segurança, alarme, portão eletrônico, cerca elétrica e concertina, controle de acesso, interfone e videoporteiro, fechaduras eletrônicas, portas automáticas, cancelas e catracas, além de aluguel de câmeras de segurança.',
   },
 ];
 

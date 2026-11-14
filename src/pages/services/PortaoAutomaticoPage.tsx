@@ -4,12 +4,12 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const PortaoAutomaticoPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Portão Automático: Instalação e Manutenção em Curitiba"
-      metaDescription="Instalação e manutenção de portão automático (eletrônico) em Curitiba e região: basculante, deslizante, pivotante. Diagnóstico gratuito pelo WhatsApp."
-      h1="Portão automático em Curitiba e Região Metropolitana"
-      introText="Instalamos, automatizamos e fazemos manutenção em portões automáticos (também chamados de portões eletrônicos) residenciais e comerciais, com motores adequados ao peso e ao uso de cada portão, seja deslizante, basculante ou de duas folhas."
-      whenToHireTitle="Quando instalar ou trocar o motor do portão automático"
-      whenToHireText="A automação do portão automático costuma ser uma das primeiras melhorias de segurança e praticidade que as famílias e empresas buscam, principalmente para evitar abrir o portão manualmente à noite ou em dias de chuva. Também é comum a troca do motor quando o portão começa a apresentar lentidão, ruído excessivo ou parar de funcionar, sinais de que o motor está no fim da vida útil ou é inadequado para o peso do portão. Empresas com fluxo intenso de veículos também se beneficiam de motores de uso mais robusto, dimensionados para ciclos frequentes de abertura e fechamento."
+      title="Portão Eletrônico: Instalação e Manutenção em Curitiba"
+      metaDescription="Instalação, automação e manutenção de portão eletrônico em Curitiba: basculante, deslizante, pivotante e seccionado. Diagnóstico gratuito pelo WhatsApp."
+      h1="Portão eletrônico (automático) em Curitiba e Região Metropolitana"
+      introText="Instalamos, automatizamos e fazemos a manutenção de portão eletrônico (também chamado de portão automático) em residências, condomínios e empresas de Curitiba e Região Metropolitana. Fazemos a instalação e a manutenção de produtos de diversas marcas, como Intelbras, PPA, Garen e Positivo, em portões basculantes, deslizantes, pivotantes e seccionados. Já tem um portão manual? Também automatizamos."
+      whenToHireTitle="Quando instalar ou trocar o motor do portão eletrônico"
+      whenToHireText="A automação do portão eletrônico costuma ser uma das primeiras melhorias de segurança e praticidade que as famílias e empresas buscam, principalmente para evitar abrir o portão manualmente à noite ou em dias de chuva. Também é comum a troca do motor quando o portão começa a apresentar lentidão, ruído excessivo ou parar de funcionar, sinais de que o motor está no fim da vida útil ou é inadequado para o peso do portão. Empresas com fluxo intenso de veículos também se beneficiam de motores de uso mais robusto, dimensionados para ciclos frequentes de abertura e fechamento."
       sintomasFrequentes={[
         {
           titulo: "Portão correndo devagar ou parando no meio do caminho",
@@ -52,7 +52,7 @@ export const PortaoAutomaticoPage: React.FC = () => {
           descricao: "Regulagem da embreagem eletrônica anti-esmagamento e ajuste de sensibilidade de rampa de parada.",
         },
         {
-          titulo: "Portão automático sem energia totalmente parado",
+          titulo: "Portão eletrônico sem energia totalmente parado",
           descricao: "Instalação de No-break dedicado para portões com bateria de alta amperagem.",
         },
         {
@@ -72,7 +72,7 @@ export const PortaoAutomaticoPage: React.FC = () => {
         },
         {
           title: 'Portão basculante',
-          description: 'Abre para dentro do terreno, indicado para garagens com pouco espaço lateral.',
+          description: 'Automação de portão basculante para garagens residenciais e comerciais, com motor e central dimensionados para o peso do portão.',
         },
         {
           title: 'Portão de duas folhas (pivotante)',
@@ -114,6 +114,22 @@ export const PortaoAutomaticoPage: React.FC = () => {
           question: 'O que fazer se o portão parar de funcionar durante uma queda de energia?',
           answer: 'Motores com sistema de bateria reserva continuam funcionando por um período mesmo sem energia elétrica; também é possível destravar o motor manualmente.',
         },
+        {
+          question: 'Qual a diferença entre portão eletrônico e portão automático?',
+          answer: 'Nenhuma: são dois nomes populares para o mesmo equipamento, um portão que abre e fecha por meio de motor, acionado por controle remoto, aplicativo, botoeira ou outro dispositivo.',
+        },
+        {
+          question: 'É possível automatizar um portão manual que já tenho?',
+          answer: 'Na maioria dos casos, sim. Avaliamos o tipo, o peso e o estado do portão e das guias para indicar o motor adequado. Envie fotos pelo WhatsApp para um diagnóstico gratuito.',
+        },
+        {
+          question: 'Vocês instalam motor de qualquer marca?',
+          answer: 'Fazemos a instalação e a manutenção de produtos de diversas marcas, como Intelbras, PPA, Garen e Positivo. Se você já tem uma marca em mente, informe pelo WhatsApp.',
+        },
+        {
+          question: 'Quais tipos de portão podem ser automatizados?',
+          answer: 'Portões basculantes, deslizantes, pivotantes e seccionados, em residências, condomínios e empresas. Também automatizamos portas de enrolar.',
+        },
       ]}
       crossLink={{
         text: 'Precisa automatizar uma porta comercial de vidro, seccional ou de galpão?',
@@ -122,16 +138,20 @@ export const PortaoAutomaticoPage: React.FC = () => {
       }}
       relatedLinks={[
         {
-          label: 'Manutenção e conserto de portão automático',
+          label: 'Motor para portão eletrônico',
+          url: '/servicos/portao-automatico/motor/',
+        },
+        {
+          label: 'Conserto e manutenção de portão eletrônico',
           url: '/servicos/portao-automatico/manutencao/',
         },
         {
-          label: 'Controle remoto para portão automático: cópia e programação',
+          label: 'Controle remoto para portão eletrônico',
           url: '/servicos/controle-remoto-para-portao/',
         },
       ]}
       ctaFinal={{
-        title: 'Solicite um orçamento para portão automático',
+        title: 'Solicite um orçamento para portão eletrônico',
         text: 'Avaliamos o portão e indicamos a melhor solução de automação ou manutenção.',
         buttonText: 'Falar no WhatsApp agora',
       }}

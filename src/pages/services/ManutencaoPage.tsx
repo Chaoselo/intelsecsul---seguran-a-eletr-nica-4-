@@ -8,7 +8,7 @@ export const ManutencaoPage: React.FC = () => {
       title="Manutenção de Sistemas de Segurança em Curitiba"
       metaDescription="Manutenção preventiva e corretiva de câmeras, alarme, cerca elétrica, portões e controle de acesso em Curitiba e região, de qualquer marca. Solicite orçamento."
       h1="Manutenção de sistemas de segurança em Curitiba e Região Metropolitana"
-      introText="Realizamos manutenção preventiva e corretiva de câmeras, alarme monitorado, cerca elétrica, controle de acesso e demais sistemas de segurança eletrônica, independentemente de quem fez a instalação original."
+      introText="Realizamos manutenção preventiva e corretiva de câmeras, alarme, cerca elétrica, portão eletrônico, controle de acesso e demais sistemas de segurança eletrônica, independentemente de quem fez a instalação original."
       whenToHireTitle="Quando contratar manutenção"
       whenToHireText="A manutenção preventiva é indicada para evitar falhas antes que aconteçam, com revisões periódicas de cabos, conexões, baterias e configurações do sistema. Já a manutenção corretiva é necessária quando algum equipamento já apresenta falha, como câmeras sem imagem, alarme disparando sem motivo ou cerca elétrica sem tensão adequada. Também atendemos quem quer atualizar um sistema antigo, adicionar novos pontos de câmera ou substituir equipamentos ultrapassados por versões mais atuais."
       sintomasFrequentes={[
@@ -76,6 +76,38 @@ export const ManutencaoPage: React.FC = () => {
           description: 'Adição de novos pontos de câmera, sensores ou controle de acesso.',
         },
       ]}
+      segmentLinks={[
+        {
+          title: 'Manutenção e conserto de portão eletrônico',
+          description: 'Motor, placa, controle e sensor de portão eletrônico.',
+          url: '/servicos/portao-automatico/manutencao/',
+        },
+        {
+          title: 'Manutenção e conserto de câmeras e CFTV',
+          description: 'Conserto de câmeras sem imagem, DVR, NVR, HD e acesso pelo celular.',
+          url: '/servicos/cameras-de-seguranca/manutencao/',
+        },
+        {
+          title: 'Manutenção de cerca elétrica',
+          description: 'Revisão e conserto de central, bateria, sirene, fios e isoladores.',
+          url: '/servicos/cerca-eletrica/manutencao/',
+        },
+        {
+          title: 'Manutenção e conserto de alarme',
+          description: 'Diagnóstico e reparo de central, sensores, sirene, controle e bateria.',
+          url: '/servicos/instalacao-de-alarmes/manutencao/',
+        },
+        {
+          title: 'Manutenção e conserto de interfone',
+          description: 'Reparo de interfone sem áudio, que não toca ou não abre o portão.',
+          url: '/servicos/interfonia/manutencao/',
+        },
+        {
+          title: 'Contrato de manutenção',
+          description: 'Visitas preventivas trimestrais e atendimento técnico contínuo para o imóvel.',
+          url: '/servicos/contrato-de-manutencao/',
+        },
+      ]}
       diferenciais={[
         {
           title: 'Atendemos sistemas de qualquer marca',
@@ -107,6 +139,10 @@ export const ManutencaoPage: React.FC = () => {
           question: 'Vocês também atualizam sistemas antigos?',
           answer: 'Sim, podemos avaliar o sistema atual e propor atualizações ou substituição de equipamentos ultrapassados.',
         },
+        {
+          question: 'Vocês fazem manutenção de portão eletrônico em Curitiba?',
+          answer: 'Sim. Fazemos conserto e manutenção de motor, placa, controle e sensores. Veja a página de manutenção de portão eletrônico.',
+        },
         ...MAINTENANCE_COMMON_FAQ,
       ]}
       ctaFinal={{
@@ -116,12 +152,28 @@ export const ManutencaoPage: React.FC = () => {
       }}
       relatedLinks={[
         {
+          label: 'Manutenção e conserto de portão eletrônico',
+          url: '/servicos/portao-automatico/manutencao/',
+        },
+        {
           label: 'Manutenção e conserto de câmeras e CFTV',
           url: '/servicos/cameras-de-seguranca/manutencao/',
         },
         {
-          label: 'Manutenção e conserto de portão automático',
-          url: '/servicos/portao-automatico/manutencao/',
+          label: 'Manutenção de cerca elétrica',
+          url: '/servicos/cerca-eletrica/manutencao/',
+        },
+        {
+          label: 'Manutenção e conserto de alarme',
+          url: '/servicos/instalacao-de-alarmes/manutencao/',
+        },
+        {
+          label: 'Manutenção e conserto de interfone',
+          url: '/servicos/interfonia/manutencao/',
+        },
+        {
+          label: 'Contrato de manutenção',
+          url: '/servicos/contrato-de-manutencao/',
         },
       ]}
       serviceSlug="manutencao"

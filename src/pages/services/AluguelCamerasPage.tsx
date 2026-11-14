@@ -9,7 +9,7 @@ export const AluguelCamerasPage: React.FC = () => {
       h1="Aluguel de Câmeras de Segurança e CFTV em Curitiba sem Investimento Inicial"
       introText="Oferecemos o aluguel de câmeras de segurança (CFTV) IP com zero investimento inicial e zero taxa de instalação. No aluguel da Intelsecsul, você conta com mensalidade a partir de R$ 249 por mês por ponto de câmera IP, com instalação, manutenção preventiva, manutenção corretiva, troca de HD e acesso pelo celular e computador inclusos."
       whenToHireTitle="Quando optar pelo aluguel de câmeras de segurança"
-      whenToHireText={`O aluguel de câmeras de segurança IP é a opção ideal para condomínios, empresas, comércios, indústrias, obras e residências que buscam monitoramento profissional sem imobilizar capital em compra de equipamentos.
+      whenToHireText={`O aluguel de câmeras de segurança IP é a opção ideal para condomínios, empresas, comércios, indústrias, obras e residências que buscam segurança com gravação e acesso às imagens em tempo real sem imobilizar capital em compra de equipamentos.
 
 Quanto custa:
 A partir de R$ 249 por mês por ponto de câmera IP. O valor final depende do prazo do contrato e do tipo de projeto. Projetos comerciais e industriais podem ter valor maior, conforme a infraestrutura. O valor exato é definido na visita técnica.
@@ -40,7 +40,7 @@ Seu projeto começa em até 5 dias após a assinatura do contrato. O prazo exato
           descricao: "Atendimento contínuo com equipe técnica própria durante toda a vigência do contrato.",
         },
         {
-          titulo: "Necessidade de monitoramento temporário para obras e canteiros",
+          titulo: "Necessidade de câmeras temporárias para obras e canteiros",
           descricao: "Contratos de 6 a 12 meses sob medida para canteiros de obras e projetos temporários.",
         },
         {

@@ -13,7 +13,7 @@ const CITIES_HUB_BREADCRUMB = buildBreadcrumbSchema([
 export const CitiesHub: React.FC = () => {
   useDocumentMeta({
     title: 'Atendimento em Curitiba e Região Metropolitana',
-    description: 'Instalação e manutenção de câmeras, alarmes, cerca elétrica e portão automático em Curitiba e mais 10 cidades da região. Veja a sua cidade e peça orçamento.',
+    description: 'Instalação e manutenção de câmeras, alarmes, cerca elétrica e portão eletrônico em Curitiba e mais 10 cidades da região. Veja a sua cidade e peça orçamento.',
     canonicalUrl: '/cidades/',
     jsonLdSchema: CITIES_HUB_BREADCRUMB,
   });

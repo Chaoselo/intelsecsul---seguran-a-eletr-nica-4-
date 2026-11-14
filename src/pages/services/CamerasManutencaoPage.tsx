@@ -5,8 +5,8 @@ import { MAINTENANCE_COMMON_FAQ } from '../../data/maintenanceCommonFaq';
 export const CamerasManutencaoPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Conserto e Manutenção de Câmeras e CFTV em Curitiba"
-      metaDescription="Manutenção e conserto de câmeras de segurança e CFTV em Curitiba: IP, Wi-Fi, dome, bullet e analógicas, DVR e NVR. Diagnóstico gratuito pelo WhatsApp."
+      title="Manutenção de Câmeras de Segurança em Curitiba"
+      metaDescription="Manutenção e conserto de câmeras de segurança, DVR e NVR em Curitiba: câmera sem imagem, que não grava ou offline. Diagnóstico gratuito pelo WhatsApp."
       h1="Manutenção e conserto de câmeras de segurança e CFTV em Curitiba e Região Metropolitana"
       introText="Fazemos manutenção preventiva e conserto de câmeras de segurança e de sistemas de CFTV em residências, condomínios, comércios e empresas. Atendemos todos os tipos de câmera, como IP, Wi-Fi, dome, bullet e analógica, e gravadores DVR e NVR de todas as marcas, mesmo quando a instalação foi feita por outra empresa. Descreva o problema pelo WhatsApp e receba um diagnóstico gratuito."
       whenToHireTitle="Quando chamar a manutenção do CFTV"
@@ -14,24 +14,36 @@ export const CamerasManutencaoPage: React.FC = () => {
       sintomasFrequentesTitle="Defeitos e problemas comuns em câmeras e CFTV"
       sintomasFrequentes={[
         {
+          titulo: 'Câmera sem imagem ou aparecendo sem sinal',
+          descricao: 'Teste da fonte, do cabo, dos conectores e da câmera para identificar onde o sinal se perde.',
+        },
+        {
+          titulo: 'Câmera que não grava ou DVR que não reconhece o HD',
+          descricao: 'Troca de HD do DVR/NVR, formatação técnica e verificação dos canais de gravação.',
+        },
+        {
+          titulo: 'Câmera offline ou sem acesso pelo celular',
+          descricao: 'Reconfiguração de rede, IP, DDNS, P2P e aplicativo do smartphone após troca de roteador ou queda de energia.',
+        },
+        {
+          titulo: 'Troca de HD do DVR/NVR',
+          descricao: 'Substituição de disco rígido danificado por modelos específicos para vigilância contínua (CFTV).',
+        },
+        {
+          titulo: 'Troca de fonte e conectores oxidados',
+          descricao: 'Substituição de fontes colmeia ou individuais e troca de conectores BNC e baluns com mau contato.',
+        },
+        {
+          titulo: 'Reconfiguração de acesso remoto e aplicativo',
+          descricao: 'Restauração do acesso às imagens no celular ou computador com nova senha e configuração segura.',
+        },
+        {
           titulo: 'DVR apitando sem parar',
           descricao: 'Leitura do aviso na tela e verificação do HD, do disco cheio, da perda de vídeo e das fontes, para tirar a causa do alarme sonoro.',
         },
         {
-          titulo: 'DVR não reconhece o HD ou não grava',
-          descricao: 'Teste do disco, dos cabos e do gravador, formatação quando necessário e troca do HD ou do equipamento defeituoso.',
-        },
-        {
-          titulo: "Câmera sem imagem ou aparecendo 'sem sinal'",
-          descricao: 'Teste da fonte, do cabo, dos conectores e da câmera para achar em qual ponto a imagem se perde.',
-        },
-        {
           titulo: 'Imagem escura, preta ou sem visão noturna',
           descricao: 'Verificação da fonte, do infravermelho e da configuração, e troca da câmera quando o infravermelho está queimado.',
-        },
-        {
-          titulo: 'Câmera IP offline ou NVR que não encontra a câmera',
-          descricao: 'Revisão de rede, switch, cabo, endereço IP e configuração depois de troca de roteador ou de queda de energia.',
         },
         {
           titulo: 'Câmera Wi-Fi que cai ou desconecta toda hora',
@@ -85,8 +97,16 @@ export const CamerasManutencaoPage: React.FC = () => {
           description: 'Modelos de parede, externos, para fachadas e perímetro.',
         },
         {
-          title: 'DVR, NVR e HD',
-          description: 'Gravadores de todas as marcas, discos e fontes.',
+          title: 'DVR e NVR',
+          description: 'Diagnóstico, reparo, configuração de acesso remoto e troca de gravadores de todas as marcas.',
+        },
+        {
+          title: 'HD do gravador',
+          description: 'Substituição, formatação técnica e configuração de gravação em discos específicos para CFTV.',
+        },
+        {
+          title: 'Fontes, cabos e conectores',
+          description: 'Troca de fontes, conectores BNC e baluns oxidados, e correção de cabeamento.',
         },
       ]}
       diferenciais={[
@@ -116,8 +136,18 @@ export const CamerasManutencaoPage: React.FC = () => {
         { label: 'Câmeras de segurança: instalação e manutenção', url: '/servicos/cameras-de-seguranca/' },
         { label: 'Aluguel de câmeras de segurança (manutenção incluída)', url: '/servicos/aluguel-de-cameras-de-seguranca/' },
         { label: 'Contrato de manutenção de segurança eletrônica', url: '/servicos/contrato-de-manutencao/' },
+        { label: 'DVR mostra imagem ao vivo mas não grava: o que verificar', url: '/blog/dvr-mostra-imagem-ao-vivo-mas-nao-grava/' },
+        { label: 'HD do DVR não é reconhecido: disco, cabo ou gravador?', url: '/blog/hd-do-dvr-nao-e-reconhecido-defeito-disco-cabo-ou-gravador/' },
+        { label: 'DVR apitando sem parar: o que significa', url: '/blog/dvr-apitando-sem-parar-o-que-significa/' },
+        { label: 'NVR não reconhece câmeras IP depois de trocar roteador', url: '/blog/nvr-nao-reconhece-camera-ip-depois-de-trocar-roteador/' },
+        { label: 'Câmera fora do ar: causas e soluções', url: '/blog/camera-fora-do-ar-causas-solucoes/' },
+        { label: 'Câmeras queimaram depois de um raio: como evitar', url: '/blog/cameras-queimaram-depois-de-um-raio-como-evitar-nova-perda/' },
       ]}
       faq={[
+        {
+          question: 'Minha câmera está sem imagem, o que pode ser?',
+          answer: 'As causas mais comuns são falta de energia, fonte ou conectores com defeito, cabo danificado ou problema no gravador. Descreva o que acontece pelo WhatsApp para um diagnóstico gratuito.',
+        },
         {
           question: 'Quanto custa o conserto ou a manutenção das câmeras?',
           answer: 'O valor depende do defeito, do tipo de câmera, do gravador e das peças necessárias. Faça o diagnóstico gratuito pelo WhatsApp e solicite o orçamento: ele é feito caso a caso.',

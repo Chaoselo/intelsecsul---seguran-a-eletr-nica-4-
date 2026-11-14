@@ -44,7 +44,7 @@ const COLLECTION_PAGE_SCHEMA = {
 
 const MAINTENANCE_SOLUTIONS = [
   {
-    title: 'Manutenção e conserto de portão automático',
+    title: 'Manutenção e conserto de portão eletrônico',
     url: '/servicos/portao-automatico/manutencao/',
     description: 'Diagnóstico rápido pelo WhatsApp, atendimento de emergência em até 12 horas mediante taxa e disponibilidade técnica, e garantia de 3 meses em todas as marcas de motores.',
     badge: 'Portões e Motores',

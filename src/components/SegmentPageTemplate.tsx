@@ -1,15 +1,18 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { 
   Shield, 
   CheckCircle2, 
   ArrowRight,
   FileText,
-  ArrowLeft
+  ArrowLeft,
+  ChevronDown,
+  HelpCircle
 } from 'lucide-react';
 import { COMPANY_INFO, SERVICES_LIST } from '../constants';
 import { WhatsAppIcon } from './WhatsAppIcon';
-import { useDocumentMeta, buildBreadcrumbSchema } from '../hooks/useDocumentMeta';
+import { useDocumentMeta, buildBreadcrumbSchema, buildServiceSchema } from '../hooks/useDocumentMeta';
+import { siteConfig } from '../config/siteConfig';
 import { getWhatsAppUrl } from '../utils/whatsapp';
 
 export interface SegmentPageTemplateProps {
@@ -29,6 +32,18 @@ export interface SegmentPageTemplateProps {
   };
   segmentBadge?: string;
   ogImage?: string;
+  secoes?: Array<{
+    title: string;
+    text: string;
+  }>;
+  faq?: Array<{
+    question: string;
+    answer: string;
+  }>;
+  relatedLinks?: Array<{
+    label: string;
+    url: string;
+  }>;
 }
 
 export const SegmentPageTemplate: React.FC<SegmentPageTemplateProps> = ({
@@ -41,6 +56,9 @@ export const SegmentPageTemplate: React.FC<SegmentPageTemplateProps> = ({
   ctaFinal,
   segmentBadge = 'Atendimento por Segmento',
   ogImage,
+  secoes,
+  faq,
+  relatedLinks,
 }) => {
   const location = useLocation();
   const rawPath = location.pathname;
@@ -59,13 +77,43 @@ export const SegmentPageTemplate: React.FC<SegmentPageTemplateProps> = ({
     { name: h1, url: currentPath }
   ]);
 
+  const serviceSchema = buildServiceSchema({
+    name: h1,
+    description: metaDescription,
+    url: `${siteConfig.domain}${currentPath}`,
+    serviceType: matchingService?.title,
+  });
+
+  const faqSchema = faq && faq.length > 0 ? {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faq.map(item => ({
+      "@type": "Question",
+      "name": item.question,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": item.answer
+      }
+    }))
+  } : null;
+
+  const jsonLdSchema = faqSchema
+    ? [serviceSchema, breadcrumbSchema, faqSchema]
+    : [serviceSchema, breadcrumbSchema];
+
   useDocumentMeta({
     title,
     description: metaDescription,
     ogImage: pageOgImage,
     canonicalUrl: `https://intelsecsul.com.br${currentPath}`,
-    jsonLdSchema: breadcrumbSchema,
+    jsonLdSchema,
   });
+
+  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
+
+  const toggleFaq = (index: number) => {
+    setOpenFaqIndex(openFaqIndex === index ? null : index);
+  };
 
   const whatsappUrl = getWhatsAppUrl(currentPath);
 
@@ -177,6 +225,111 @@ export const SegmentPageTemplate: React.FC<SegmentPageTemplateProps> = ({
           </div>
         </div>
       </section>
+
+      {/* ================= SEÇÕES ADICIONAIS ================= */}
+      {secoes && secoes.length > 0 && (
+        <section className="py-12 sm:py-16 bg-[#0A0D14] border-b border-slate-800">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl">
+              {secoes.map((sec, idx) => (
+                <div
+                  key={idx}
+                  className="bg-[#141A29] rounded-2xl p-6 sm:p-8 border border-slate-800/80 shadow-md"
+                >
+                  <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight mb-3">
+                    {sec.title}
+                  </h2>
+                  <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
+                    {sec.text}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ================= FAQ ACCORDION ================= */}
+      {faq && faq.length > 0 && (
+        <section className="py-12 sm:py-16 bg-[#0E131F] border-b border-slate-800">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center mb-10">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0091FF]/10 text-[#00C5FF] text-xs font-semibold mb-3 border border-[#0091FF]/30">
+                <HelpCircle className="w-3.5 h-3.5 text-[#00C5FF]" />
+                <span>Dúvidas Frequentes</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                Perguntas Frequentes sobre {h1.split(' em ')[0] || h1}
+              </h2>
+            </div>
+
+            <div className="space-y-4">
+              {faq.map((item, idx) => {
+                const isOpen = openFaqIndex === idx;
+                const buttonId = `segment-faq-btn-${idx}`;
+                const panelId = `segment-faq-panel-${idx}`;
+
+                return (
+                  <div
+                    key={idx}
+                    className="bg-[#141A29] rounded-xl border border-slate-800 shadow-xs overflow-hidden transition-all duration-200"
+                  >
+                    <button
+                      id={buttonId}
+                      type="button"
+                      onClick={() => toggleFaq(idx)}
+                      aria-expanded={isOpen}
+                      aria-controls={panelId}
+                      className="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-white text-sm sm:text-base hover:text-[#00C5FF] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0091FF] focus-visible:ring-offset-2 focus-visible:ring-offset-[#141A29] transition-colors"
+                    >
+                      <span>{item.question}</span>
+                      <ChevronDown
+                        className={`w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200 ${
+                          isOpen ? 'rotate-180 text-[#00C5FF]' : ''
+                        }`}
+                      />
+                    </button>
+
+                    {isOpen && (
+                      <div
+                        id={panelId}
+                        role="region"
+                        aria-labelledby={buttonId}
+                        className="px-6 pb-5 text-slate-300 text-xs sm:text-sm leading-relaxed border-t border-slate-800 pt-3"
+                      >
+                        {item.answer}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ================= LEIA TAMBÉM (LINKS RELACIONADOS) ================= */}
+      {relatedLinks && relatedLinks.length > 0 && (
+        <section className="py-6 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+          <div className="bg-[#121824] rounded-2xl p-6 border border-slate-800 shadow-md">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-[#00C5FF] mb-3">
+              Leia também
+            </h3>
+            <div className="flex flex-wrap gap-4">
+              {relatedLinks.map((item, idx) => (
+                <Link
+                  key={idx}
+                  to={item.url}
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-200 hover:text-[#00C5FF] underline decoration-slate-600 hover:decoration-[#00C5FF] transition-colors"
+                >
+                  <span>{item.label}</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ================= FINAL CTA SECTION ================= */}
       <section className="py-16 sm:py-20 bg-[#0A0D14] relative overflow-hidden">

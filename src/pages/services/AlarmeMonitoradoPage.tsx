@@ -4,10 +4,10 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const AlarmeMonitoradoPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Instalação e Manutenção de Alarmes em Curitiba"
-      metaDescription="Instalação, manutenção e assistência técnica de alarme residencial e empresarial em Curitiba e região. Sensores, sirenes e aviso no celular. Solicite orçamento."
-      h1="Instalação e Manutenção de Alarmes em Curitiba e Região Metropolitana"
-      introText="Projetamos, instalamos e realizamos a manutenção preventiva e corretiva de sistemas de alarme para residências, comércios e empresas. Proteja seu imóvel com sensores de presença, alertas de abertura e notificação em tempo real diretamente no seu celular."
+      title="Instalação de Alarme em Curitiba: Residencial e Empresa"
+      metaDescription="Instalação e manutenção de alarme residencial e empresarial em Curitiba e região: sensores, sirene e aviso no celular. Solicite orçamento."
+      h1="Instalação e manutenção de alarme em Curitiba e Região Metropolitana"
+      introText="Projetamos, instalamos e realizamos a manutenção preventiva e corretiva de sistemas de alarme para residências, comércios e empresas, com ou sem fio. Sensores de presença e de abertura, sirene e aviso no celular pelo aplicativo protegem o seu imóvel mesmo quando você não está."
       whenToHireTitle="Quando instalar ou realizar manutenção no seu alarme"
       whenToHireText="Um sistema de alarme bem projetado é essencial para prevenir invasões em residências, condomínios e estabelecimentos comerciais. Se você passa longos períodos fora do imóvel, deseja ser notificado instantaneamente pelo smartphone ao sinal de qualquer disparo, ou possui um sistema antigo que necessita de manutenção técnica e troca de baterias, a Intelsecsul oferece a solução ideal. Atuamos com venda, instalação profissional sem fiação exposta e assistência técnica especializada com equipe própria em toda a Região Metropolitana de Curitiba."
       sintomasFrequentes={[
@@ -81,6 +81,11 @@ export const AlarmeMonitoradoPage: React.FC = () => {
       ]}
       segmentLinks={[
         {
+          title: 'Manutenção e conserto de alarme',
+          description: 'Conserto e revisão de central, sensores, sirene, controles e bateria de alarmes.',
+          url: '/servicos/instalacao-de-alarmes/manutencao/',
+        },
+        {
           title: 'Alarme Residencial',
           description: 'Sensores de presença e abertura para casas e apartamentos com alerta no celular.',
           url: '/servicos/instalacao-de-alarmes/residencial/',
@@ -107,16 +112,24 @@ export const AlarmeMonitoradoPage: React.FC = () => {
       ]}
       faq={[
         {
+          question: 'Qual a diferença entre alarme com fio e sem fio?',
+          answer: 'No alarme com fio, os sensores se ligam à central por cabos; no sem fio, os sensores usam bateria e comunicação por rádio. Avaliamos o imóvel e indicamos o mais adequado.',
+        },
+        {
+          question: 'Vocês oferecem monitoramento 24 horas do alarme?',
+          answer: 'Não. Nosso trabalho é a instalação, a manutenção e a assistência técnica dos equipamentos. O alarme dispara a sirene no local e, nos sistemas com aplicativo, avisa você pelo celular.',
+        },
+        {
+          question: 'Vocês fazem manutenção em alarme já instalado, de outra empresa?',
+          answer: 'Sim. Fazemos troca de bateria, sensor e sirene, reprogramação e diagnóstico de falhas em sistemas de diversas marcas, como Intelbras. Descreva o problema pelo WhatsApp.',
+        },
+        {
+          question: 'O alarme avisa no meu celular?',
+          answer: 'Sim, nos sistemas com conectividade o aplicativo envia notificação de disparo e permite armar e desarmar o alarme à distância.',
+        },
+        {
           question: 'O alarme funciona mesmo se acabar a energia elétrica?',
           answer: 'Sim, instalamos centrais com bateria de nobreak integrada que mantêm o alarme operando normalmente durante quedas de energia.',
-        },
-        {
-          question: 'Consigo controlar o alarme e receber avisos pelo celular?',
-          answer: 'Sim, com as centrais inteligentes Intelbras e JFL configuradas pela nossa equipe, você recebe notificações instantâneas de disparo e pode armar/desarmar remotamente.',
-        },
-        {
-          question: 'Vocês realizam manutenção em sistemas de alarme já existentes?',
-          answer: 'Sim! Realizamos manutenção preventiva e corretiva, troca de baterias, substituição de sensores defeituosos e reconfiguração de centrais.',
         },
         {
           question: 'Vocês cobram mensalidade pelo uso do alarme?',
@@ -124,7 +137,7 @@ export const AlarmeMonitoradoPage: React.FC = () => {
         },
       ]}
       ctaFinal={{
-        title: 'Solicite seu orçamento para instalação ou manutenção de alarmes',
+        title: 'Solicite um orçamento para o seu alarme',
         text: 'Nossa equipe técnica avalia suas necessidades e oferece o projeto ideal para seu imóvel em Curitiba e Região.',
         buttonText: 'Falar no WhatsApp agora',
       }}

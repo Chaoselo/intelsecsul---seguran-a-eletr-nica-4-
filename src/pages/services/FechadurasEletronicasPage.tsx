@@ -4,10 +4,10 @@ import { ServicePageTemplate } from '../../components/ServicePageTemplate';
 export const FechadurasEletronicasPage: React.FC = () => {
   return (
     <ServicePageTemplate
-      title="Fechadura Eletrônica em Curitiba: Instalação e Manutenção"
-      metaDescription="Instalação e manutenção de fechadura eletrônica e digital em Curitiba e região: biometria, senha ou cartão. Integra ao controle de acesso. Solicite orçamento."
+      title="Fechadura Eletrônica e Digital: Instalação em Curitiba"
+      metaDescription="Instalação e manutenção de fechadura eletrônica e digital em Curitiba: biometria, senha, cartão e eletroímã. Integra ao controle de acesso. Solicite orçamento."
       h1="Fechaduras eletrônicas em Curitiba e Região Metropolitana"
-      introText="Instalamos fechaduras eletrônicas, inclusive fechaduras eletromagnéticas (eletroímã), para travamento seguro de portas em áreas restritas e ambientes corporativos ou residenciais, integradas a sistemas de controle de acesso por biometria, cartão ou senha."
+      introText="Instalamos fechadura eletrônica e digital, com abertura por biometria, senha, cartão ou tag, além de fechadura eletroímã (trava magnética), integradas ao controle de acesso para residências, condomínios e empresas em Curitiba e região. Realizamos instalação e manutenção de produtos de marcas como Intelbras e outros fabricantes renomados."
       whenToHireTitle="Quando instalar fechadura eletrônica"
       whenToHireText="As fechaduras eletrônicas são indicadas para portas de áreas que precisam de controle rígido de acesso, como salas de servidores, almoxarifados, salas de reunião, consultórios, laboratórios ou áreas restritas de condomínios e empresas. O sistema pode utilizar modelos com eletroímã (travamento magnético por força de atração), fechaduras de embutir solenoide ou fechaduras digitais por biometria e senha. Diferente de uma fechadura convencional, elas são liberadas eletronicamente, o que permite integrar o travamento a um sistema de controle de acesso e manter um registro confiável de quem entrou em cada ambiente."
       sintomasFrequentes={[
@@ -55,16 +55,28 @@ export const FechadurasEletronicasPage: React.FC = () => {
       tiposAplicacaoTitle="Tipos e aplicações"
       tiposAplicacao={[
         {
+          title: 'Fechadura eletroímã',
+          description: 'Trava magnética para portas de entrada de empresas, condomínios e salas restritas, liberada por botoeira, cartão, biometria ou interfone, e integrada ao controle de acesso.',
+        },
+        {
+          title: 'Fechadura digital com biometria',
+          description: 'Liberação por impressão digital de alta precisão, ideal para residências, escritórios e salas de diretoria.',
+        },
+        {
+          title: 'Fechadura digital com senha',
+          description: 'Teclado touch screen com senhas personalizadas para moradores, funcionários e visitantes.',
+        },
+        {
+          title: 'Fechadura com cartão ou tag RFID',
+          description: 'Abertura rápida por aproximação de chaveiro ou cartão, muito prática para fluxo de funcionários e moradores.',
+        },
+        {
           title: 'Fechadura eletrônica de sobrepor',
           description: 'Instalada na parte superior da porta, com alta força de travamento.',
         },
         {
           title: 'Fechadura eletrônica de embutir',
           description: 'Instalação mais discreta, indicada para portas onde a estética é importante.',
-        },
-        {
-          title: 'Integração com biometria ou cartão',
-          description: 'Libera a porta apenas para usuários autorizados.',
         },
         {
           title: 'Botoeira de emergência',
@@ -86,6 +98,18 @@ export const FechadurasEletronicasPage: React.FC = () => {
         },
       ]}
       faq={[
+        {
+          question: 'Qual a diferença entre fechadura eletrônica e fechadura digital?',
+          answer: 'No dia a dia, os dois nomes são usados para o mesmo tipo de produto: uma fechadura que abre por biometria, senha, cartão ou aplicativo, sem depender só da chave. Avaliamos a sua porta e indicamos o modelo.',
+        },
+        {
+          question: 'O que é uma fechadura eletroímã?',
+          answer: 'É uma trava magnética: a porta fica travada enquanto o eletroímã recebe energia e é liberada por botoeira, cartão, biometria ou interfone. É muito usada em empresas e condomínios.',
+        },
+        {
+          question: 'A fechadura digital funciona sem energia?',
+          answer: 'Modelos com bateria ou pilhas continuam funcionando em caso de queda de energia, e a maioria tem abertura de emergência. Confirmamos o modelo mais adequado durante o diagnóstico.',
+        },
         {
           question: 'A fechadura eletrônica é segura em caso de falta de energia?',
           answer: 'Sim, projetos bem dimensionados incluem botoeira de emergência e, quando necessário, bateria reserva para evitar o travamento indevido da porta.',
@@ -112,6 +136,12 @@ export const FechadurasEletronicasPage: React.FC = () => {
         text: 'Avaliamos o ambiente e indicamos a solução de travamento eletrônico mais adequada.',
         buttonText: 'Falar no WhatsApp agora',
       }}
+      relatedLinks={[
+        {
+          label: 'Produtos Intelbras: instalação e manutenção',
+          url: '/marcas/intelbras/',
+        },
+      ]}
       serviceSlug="fechaduras-eletronicas"
     />
   );

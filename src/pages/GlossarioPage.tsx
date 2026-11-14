@@ -44,7 +44,7 @@ export const GlossarioPage: React.FC = () => {
     },
     {
       term: 'Central de alarme',
-      definition: 'Equipamento que recebe o sinal dos sensores e aciona o alarme e, quando monitorado, a central de monitoramento.',
+      definition: 'Equipamento que recebe o sinal dos sensores e aciona a sirene e os avisos do sistema de alarme.',
     },
     {
       term: 'CFTV',
@@ -56,7 +56,11 @@ export const GlossarioPage: React.FC = () => {
     },
     {
       term: 'Comodato',
-      definition: 'Modelo em que o equipamento pertence à empresa fornecedora durante o contrato, sendo devolvido ao final dele; usado por algumas empresas do setor de alarme monitorado.',
+      definition: 'Modelo em que o equipamento pertence à empresa fornecedora durante o contrato, sendo devolvido ao final dele; usado por algumas empresas do setor de segurança eletrônica.',
+    },
+    {
+      term: 'Concertina',
+      definition: 'Cerco de lâmina cortante em espiral de aço, instalado sobre muros e cercas como barreira física de proteção.',
     },
     {
       term: 'Câmera IP',
@@ -67,24 +71,40 @@ export const GlossarioPage: React.FC = () => {
       definition: 'Gravador digital de vídeo, usado com câmeras analógicas ou HD tradicionais.',
     },
     {
+      term: 'Eletroímã',
+      definition: 'Trava magnética que mantém a porta travada enquanto recebe energia elétrica; é liberada por botoeira, cartão, biometria ou interfone.',
+    },
+    {
       term: 'Fechadura eletrônica',
       definition: 'Dispositivo de travamento controlado eletronicamente para portas e portões, podendo utilizar eletroímã (fechadura magnética por atração), solenoide de embutir no batente ou acionamento digital por biometria, cartão de aproximação (RFID) e senha.',
     },
     {
+      term: 'Fim de curso',
+      definition: 'Dispositivo que informa ao motor do portão onde parar na abertura e no fechamento.',
+    },
+    {
+      term: 'Fotocélula',
+      definition: 'Sensor de infravermelho instalado no portão que detecta obstáculo na passagem e faz o motor parar ou reverter, evitando acidentes.',
+    },
+    {
       term: 'Monitoramento 24 horas',
-      definition: 'Serviço em que uma central acompanha o sistema continuamente, pronta para agir em caso de disparo.',
+      definition: 'Serviço de terceiros em que uma central acompanha os sinais do alarme ou das câmeras e aciona os procedimentos necessários. A Intelsecsul não oferece esse serviço: atua na instalação, manutenção e aluguel de equipamentos.',
     },
     {
       term: 'NVR',
       definition: 'Gravador de vídeo em rede, usado com câmeras IP conectadas à internet.',
     },
     {
-      term: 'Portão automático',
-      definition: 'Portão com sistema motorizado de abertura e fechamento acionado por controle remoto, aplicativo de celular ou botoeira, disponível em modelos deslizante, basculante ou pivotante.',
+      term: 'Portão eletrônico',
+      definition: 'Também chamado de portão automático: portão que abre e fecha por meio de motor, acionado por controle remoto, aplicativo, botoeira ou outro dispositivo.',
     },
     {
       term: 'Reconhecimento facial',
       definition: 'Tecnologia que identifica pessoas pela análise da imagem do rosto, usada em portarias e controle de acesso.',
+    },
+    {
+      term: 'Rolling code',
+      definition: 'Tecnologia de controle remoto em que o código muda a cada acionamento, dificultando a clonagem do controle.',
     },
     {
       term: 'Sensor de presença/movimento',

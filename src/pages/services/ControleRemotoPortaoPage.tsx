@@ -67,15 +67,15 @@ export const ControleRemotoPortaoPage: React.FC = () => {
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Início', url: '/' },
     { name: 'Serviços', url: '/servicos/' },
-    { name: 'Portão automático', url: '/servicos/portao-automatico/' },
+    { name: 'Portão eletrônico', url: '/servicos/portao-automatico/' },
     { name: 'Controle remoto para portão', url: '/servicos/controle-remoto-para-portao/' },
   ]);
 
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Controle remoto para portão automático",
-    "serviceType": "Cópia, programação e fornecimento de controle remoto para portão automático",
+    "name": "Controle remoto para portão eletrônico",
+    "serviceType": "Cópia, programação e fornecimento de controle remoto para portão eletrônico",
     "provider": {
       "@type": "HomeAndConstructionBusiness",
       "name": "Intelsecsul",
@@ -99,8 +99,8 @@ export const ControleRemotoPortaoPage: React.FC = () => {
   };
 
   useDocumentMeta({
-    title: 'Controle de Portão Automático em Curitiba | Intelsecsul',
-    description: 'Controle remoto para portão automático em Curitiba: cópia, programação e controle novo de todas as marcas. Peça orçamento no WhatsApp.',
+    title: 'Controle de Portão Eletrônico em Curitiba | Intelsecsul',
+    description: 'Controle remoto para portão eletrônico em Curitiba: cópia, programação e controle novo de todas as marcas. Peça orçamento no WhatsApp.',
     canonicalUrl: '/servicos/controle-remoto-para-portao/',
     ogImage: HERO_IMAGE,
     jsonLdSchema: [breadcrumbSchema, serviceSchema, faqSchema],
@@ -119,7 +119,7 @@ export const ControleRemotoPortaoPage: React.FC = () => {
             <span>/</span>
             <Link to="/servicos/" className="hover:text-[#00C5FF] transition-colors">Serviços</Link>
             <span>/</span>
-            <Link to="/servicos/portao-automatico/" className="hover:text-[#00C5FF] transition-colors">Portão automático</Link>
+            <Link to="/servicos/portao-automatico/" className="hover:text-[#00C5FF] transition-colors">Portão eletrônico</Link>
             <span>/</span>
             <span className="text-slate-200 font-medium truncate">Controle remoto para portão</span>
           </nav>
@@ -129,15 +129,15 @@ export const ControleRemotoPortaoPage: React.FC = () => {
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0091FF]/10 text-[#00C5FF] text-xs font-semibold mb-4 border border-[#0091FF]/30">
                 <Shield className="w-3.5 h-3.5 text-[#00C5FF]" />
-                <span>Portão automático</span>
+                <span>Portão eletrônico</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white mb-6 leading-tight">
-                Controle de portão automático em Curitiba e Região Metropolitana
+                Controle de portão eletrônico em Curitiba e Região Metropolitana
               </h1>
 
               <p className="text-slate-300 text-base sm:text-lg leading-relaxed mb-8">
-                Fazemos cópia, programação e fornecimento de controle remoto para portão automático de casas, condomínios e empresas. Você nos diz a marca do motor, indicamos o controle certo e deixamos tudo funcionando. Entregamos e programamos controles de todas as marcas, como PPA, Garen, Rossi, Peccinin, Intelbras e outras.
+                Fazemos cópia, programação e fornecimento de controle remoto para portão eletrônico de casas, condomínios e empresas. Você nos diz a marca do motor, indicamos o controle certo e deixamos tudo funcionando. Entregamos e programamos controles de todas as marcas, como PPA, Garen, Rossi, Peccinin, Intelbras e outras.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -165,7 +165,7 @@ export const ControleRemotoPortaoPage: React.FC = () => {
             <div className="w-full">
               <img
                 src={HERO_IMAGE}
-                alt="Mão segurando controle remoto para abrir portão automático"
+                alt="Mão segurando controle remoto para abrir portão eletrônico"
                 width={1200}
                 height={600}
                 loading="eager"
@@ -263,7 +263,7 @@ export const ControleRemotoPortaoPage: React.FC = () => {
               Código fixo ou rolling code: qual é o do seu portão?
             </h2>
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-              O tipo de código utilizado pelo motor define como o sinal é transmitido e determina a facilidade de cópia e o nível de segurança do seu portão automático.
+              O tipo de código utilizado pelo motor define como o sinal é transmitido e determina a facilidade de cópia e o nível de segurança do seu portão eletrônico.
             </p>
           </div>
 
@@ -449,7 +449,7 @@ export const ControleRemotoPortaoPage: React.FC = () => {
               <span>Tire Suas Dúvidas</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
-              Perguntas frequentes sobre controle de portão automático
+              Perguntas frequentes sobre controle de portão eletrônico
             </h2>
           </div>
 
@@ -519,7 +519,7 @@ export const ControleRemotoPortaoPage: React.FC = () => {
               <div>
                 <span className="text-xs text-[#00C5FF] font-semibold block mb-1">Serviço Principal</span>
                 <h3 className="text-sm font-bold text-white group-hover:text-[#00C5FF] transition-colors">
-                  Portão automático: instalação e manutenção
+                  Portão eletrônico: instalação e manutenção
                 </h3>
               </div>
               <div className="mt-4 flex items-center gap-1 text-xs font-bold text-[#00C5FF]">
@@ -535,7 +535,7 @@ export const ControleRemotoPortaoPage: React.FC = () => {
               <div>
                 <span className="text-xs text-[#00C5FF] font-semibold block mb-1">Assistência Técnica</span>
                 <h3 className="text-sm font-bold text-white group-hover:text-[#00C5FF] transition-colors">
-                  Manutenção e conserto de portão automático
+                  Manutenção e conserto de portão eletrônico
                 </h3>
               </div>
               <div className="mt-4 flex items-center gap-1 text-xs font-bold text-[#00C5FF]">

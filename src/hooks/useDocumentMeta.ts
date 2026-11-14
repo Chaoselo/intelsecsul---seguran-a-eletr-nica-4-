@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { siteConfig } from '../config/siteConfig';
-export { buildBreadcrumbSchema } from '../utils/schema';
+export { buildBreadcrumbSchema, buildServiceSchema } from '../utils/schema';
 
 export interface SEOOptions {
   title: string;
@@ -67,9 +67,10 @@ export const LOCAL_BUSINESS_SCHEMA = {
   "url": "https://intelsecsul.com.br",
   "telephone": siteConfig.phoneSchema,
   "email": siteConfig.email,
-  "image": "https://intelsecsul.com.br/favicon.jpg",
+  "image": "https://intelsecsul.com.br/og-image.jpg",
   "priceRange": "$$",
-  "description": "Empresa especializada em instalação e manutenção de câmeras de segurança, alarme, cerca elétrica, controle de acesso e aluguel de câmeras de segurança em Curitiba e Região Metropolitana.",
+  "description": "Empresa especializada em instalação e manutenção de câmeras de segurança, alarme, portão eletrônico, cerca elétrica e concertina, controle de acesso, interfone e aluguel de câmeras de segurança em Curitiba e Região Metropolitana.",
+  "sameAs": siteConfig.sameAs,
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Curitiba",
@@ -86,12 +87,6 @@ export const LOCAL_BUSINESS_SCHEMA = {
     "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
     "opens": "08:00",
     "closes": "18:00"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": siteConfig.googleRating,
-    "reviewCount": siteConfig.googleReviewCount,
-    "bestRating": "5"
   },
   "areaServed": [
     { "@type": "City", "name": "Curitiba" },
@@ -145,12 +140,19 @@ export const LOCAL_BUSINESS_SCHEMA = {
     "@type": "OfferCatalog",
     "name": "Serviços de Segurança Eletrônica",
     "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalação de Câmeras de Segurança e CFTV" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aluguel de Câmeras de Segurança" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalação e Manutenção de Alarmes" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalação de Cerca Elétrica e Concertina" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção e Automação de Portão Automático" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas de Controle de Acesso Biométrico e Facial" } }
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Câmeras de Segurança e CFTV: Instalação e Manutenção", "url": `${siteConfig.domain}/servicos/cameras-de-seguranca/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Aluguel de Câmeras de Segurança", "url": `${siteConfig.domain}/servicos/aluguel-de-cameras-de-seguranca/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalação e Manutenção de Alarmes", "url": `${siteConfig.domain}/servicos/instalacao-de-alarmes/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cerca Elétrica e Concertina: Instalação e Manutenção", "url": `${siteConfig.domain}/servicos/cerca-eletrica/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Portão Eletrônico: Instalação, Automação e Manutenção", "url": `${siteConfig.domain}/servicos/portao-automatico/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Porta de Enrolar Automática", "url": `${siteConfig.domain}/servicos/portas-automaticas/porta-de-enrolar/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Portas Automáticas", "url": `${siteConfig.domain}/servicos/portas-automaticas/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Controle de Acesso: Biometria e Reconhecimento Facial", "url": `${siteConfig.domain}/servicos/controle-de-acesso/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cancelas e Catracas", "url": `${siteConfig.domain}/servicos/cancelas-e-catracas/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Interfone e Videoporteiro", "url": `${siteConfig.domain}/servicos/interfonia/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Fechaduras Eletrônicas e Digitais", "url": `${siteConfig.domain}/servicos/fechaduras-eletronicas/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção de Sistemas de Segurança", "url": `${siteConfig.domain}/servicos/manutencao/` } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Contrato de Manutenção", "url": `${siteConfig.domain}/servicos/contrato-de-manutencao/` } }
     ]
   }
 };

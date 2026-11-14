@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { 
   Shield, 
@@ -15,6 +15,21 @@ import { WhatsAppIcon } from '../components/WhatsAppIcon';
 import { useDocumentMeta, buildBreadcrumbSchema } from '../hooks/useDocumentMeta';
 
 export const BlogHubPage: React.FC = () => {
+  const [selectedCategory, setSelectedCategory] = useState<string>('Todos');
+
+  const categories = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const article of BLOG_ARTICLES) {
+      counts.set(article.category, (counts.get(article.category) ?? 0) + 1);
+    }
+    return Array.from(counts.entries()).map(([name, count]) => ({ name, count }));
+  }, []);
+
+  const filteredArticles = useMemo(() => {
+    if (selectedCategory === 'Todos') return BLOG_ARTICLES;
+    return BLOG_ARTICLES.filter((article) => article.category === selectedCategory);
+  }, [selectedCategory]);
+
   const breadcrumbSchema = buildBreadcrumbSchema([
     { name: 'Início', url: '/' },
     { name: 'Blog', url: '/blog/' }
@@ -65,7 +80,7 @@ export const BlogHubPage: React.FC = () => {
       <section className="py-12 sm:py-16 bg-[#0E131F] border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-10">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-6">
             <div>
               <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
                 Artigos Recentes
@@ -76,13 +91,54 @@ export const BlogHubPage: React.FC = () => {
             </div>
             
             <span className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-[#141A29] text-slate-300 border border-slate-800">
-              {BLOG_ARTICLES.length} artigos publicados
+              {selectedCategory === 'Todos'
+                ? `${BLOG_ARTICLES.length} artigos publicados`
+                : `${filteredArticles.length} de ${BLOG_ARTICLES.length} artigos`}
             </span>
+          </div>
+
+          {/* Filtros por categoria */}
+          <div
+            role="group"
+            aria-label="Filtrar artigos por categoria"
+            className="flex items-center gap-2 overflow-x-auto pb-2 mb-8 sm:flex-wrap"
+          >
+            <button
+              type="button"
+              onClick={() => setSelectedCategory('Todos')}
+              aria-pressed={selectedCategory === 'Todos'}
+              className={`shrink-0 whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
+                selectedCategory === 'Todos'
+                  ? 'bg-[#0091FF] text-white border-[#0091FF]'
+                  : 'bg-[#0091FF]/10 text-[#00C5FF] border-[#0091FF]/30 hover:bg-[#0091FF]/20'
+              }`}
+            >
+              Todos
+            </button>
+
+            {categories.map((cat) => {
+              const isSelected = selectedCategory === cat.name;
+              return (
+                <button
+                  key={cat.name}
+                  type="button"
+                  onClick={() => setSelectedCategory(cat.name)}
+                  aria-pressed={isSelected}
+                  className={`shrink-0 whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs font-semibold border transition-colors ${
+                    isSelected
+                      ? 'bg-[#0091FF] text-white border-[#0091FF]'
+                      : 'bg-[#0091FF]/10 text-[#00C5FF] border-[#0091FF]/30 hover:bg-[#0091FF]/20'
+                  }`}
+                >
+                  {cat.name} ({cat.count})
+                </button>
+              );
+            })}
           </div>
 
           {/* Grid Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-            {BLOG_ARTICLES.map((article) => (
+            {filteredArticles.map((article) => (
               <article
                 key={article.id}
                 className="group p-6 sm:p-8 rounded-2xl bg-[#121824] border border-slate-800 hover:border-[#0091FF]/50 transition-all duration-300 flex flex-col justify-between shadow-lg hover:shadow-xl hover:shadow-[#0091FF]/5"

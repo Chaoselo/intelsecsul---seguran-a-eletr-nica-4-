@@ -140,6 +140,11 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/marcas/intelbras/" className="hover:text-[#00C5FF] transition-colors">
+                  Produtos Intelbras
+                </Link>
+              </li>
+              <li>
                 <Link to="/contato/" className="hover:text-[#00C5FF] transition-colors">
                   Fale Conosco
                 </Link>

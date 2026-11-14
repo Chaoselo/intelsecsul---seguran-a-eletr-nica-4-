@@ -7,12 +7,12 @@ export const CampinaGrandeDoSulPage: React.FC = () => {
       title="Segurança Eletrônica em Campina Grande do Sul PR"
       metaDescription="Instalação de câmeras, alarme, cerca elétrica e controle de acesso em Campina Grande do Sul. Atendimento residencial, comercial e industrial. Peça um orçamento."
       h1="Segurança eletrônica em Campina Grande do Sul"
-      introText="A Intelsecsul atende Campina Grande do Sul com instalação e manutenção de câmeras de segurança, alarme monitorado, cerca elétrica e controle de acesso, cobrindo bairros como Centro, Distrito Industrial, Jardim Paulista, Jardim Santa Rosa e Terra Boa. A cidade reúne tanto áreas residenciais tranquilas quanto uma região industrial em expansão, o que amplia a demanda por projetos de câmeras e controle de acesso para empresas, além dos sistemas residenciais."
+      introText="A Intelsecsul atende Campina Grande do Sul com instalação e manutenção de câmeras de segurança, alarme, cerca elétrica e controle de acesso, cobrindo bairros como Centro, Distrito Industrial, Jardim Paulista, Jardim Santa Rosa e Terra Boa. A cidade reúne tanto áreas residenciais tranquilas quanto uma região industrial em expansão, o que amplia a demanda por projetos de câmeras e controle de acesso para empresas, além dos sistemas residenciais."
       servicosDestaque={[
         {
           name: 'Câmeras de Segurança',
           slug: 'cameras-de-seguranca',
-          description: 'CFTV de alta resolução com monitoramento via aplicativo para residências, lojas e indústrias.',
+          description: 'CFTV de alta resolução com acesso via aplicativo para residências, lojas e indústrias.',
         },
         {
           name: 'Instalação de Alarmes',

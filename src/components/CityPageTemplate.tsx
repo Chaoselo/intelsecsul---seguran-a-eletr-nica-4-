@@ -12,7 +12,8 @@ import {
 } from 'lucide-react';
 import { COMPANY_INFO, CITIES_LIST, SERVICES_LIST } from '../constants';
 import { WhatsAppIcon } from './WhatsAppIcon';
-import { useDocumentMeta, LOCAL_BUSINESS_SCHEMA, buildBreadcrumbSchema } from '../hooks/useDocumentMeta';
+import { useDocumentMeta, LOCAL_BUSINESS_SCHEMA, buildBreadcrumbSchema, buildServiceSchema } from '../hooks/useDocumentMeta';
+import { siteConfig } from '../config/siteConfig';
 import { getWhatsAppUrl } from '../utils/whatsapp';
 
 import { BairrosCuritibaCard } from './BairrosCuritibaCard';
@@ -83,7 +84,14 @@ export const CityPageTemplate: React.FC<CityPageTemplateProps> = ({
     }))
   } : null;
 
-  const schemas: Array<Record<string, any>> = [LOCAL_BUSINESS_SCHEMA, breadcrumbSchema];
+  const cityServiceSchema = buildServiceSchema({
+    name: `Segurança eletrônica em ${cityName}`,
+    description: metaDescription,
+    url: `${siteConfig.domain}${currentPath}`,
+    areaServed: [{ "@type": "City", "name": cityName }],
+  });
+
+  const schemas: Array<Record<string, any>> = [LOCAL_BUSINESS_SCHEMA, cityServiceSchema, breadcrumbSchema];
   if (faqSchema) {
     schemas.push(faqSchema);
   }

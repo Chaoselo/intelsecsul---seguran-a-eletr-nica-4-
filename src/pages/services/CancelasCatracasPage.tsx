@@ -7,7 +7,7 @@ export const CancelasCatracasPage: React.FC = () => {
       title="Cancelas e Catracas: Instalação e Manutenção em Curitiba"
       metaDescription="Instalação e manutenção de cancelas e catracas para condomínios, empresas e estacionamentos em Curitiba e região. Diagnóstico gratuito pelo WhatsApp."
       h1="Cancelas e catracas em Curitiba e Região Metropolitana"
-      introText="Instalamos cancelas para controle de veículos e catracas para controle de pessoas em condomínios, empresas e estacionamentos, integradas a sistemas de controle de acesso, identificação por tag ou cartão."
+      introText="Instalamos cancelas para controle de veículos e catracas para controle de pessoas em condomínios, empresas e estacionamentos, integradas a sistemas de controle de acesso, identificação por tag ou cartão. Temos páginas específicas para catracas de acesso e para cancelas automáticas."
       whenToHireTitle="Quando instalar cancelas ou catracas"
       whenToHireText="Cancelas são indicadas para condomínios e empresas que precisam controlar a entrada e saída de veículos, reduzindo o acesso de carros não autorizados e organizando o fluxo em horários de pico. Catracas, por sua vez, são usadas para controlar o fluxo de pessoas em recepções, portarias e áreas restritas, geralmente integradas a sistemas de biometria, cartão ou reconhecimento facial. Ambas as soluções também ajudam a gerar registros de quem entrou e saiu, o que é útil tanto para segurança quanto para controle administrativo."
       sintomasFrequentes={[
@@ -71,6 +71,18 @@ export const CancelasCatracasPage: React.FC = () => {
           description: 'Libera a passagem apenas para usuários cadastrados no sistema.',
         },
       ]}
+      segmentLinks={[
+        {
+          title: 'Catracas de acesso',
+          description: 'Catraca com cartão, biometria ou reconhecimento facial, para empresas e condomínios.',
+          url: '/servicos/cancelas-e-catracas/catracas-de-acesso/',
+        },
+        {
+          title: 'Cancelas automáticas',
+          description: 'Controle de veículos para condomínios, empresas e estacionamentos, com tag ou controle.',
+          url: '/servicos/cancelas-e-catracas/cancelas-automaticas/',
+        },
+      ]}
       diferenciais={[
         {
           title: 'Integração com controle de acesso',
@@ -105,6 +117,28 @@ export const CancelasCatracasPage: React.FC = () => {
         {
           question: 'Vocês fazem manutenção de cancelas e catracas?',
           answer: 'Sim. Fazemos manutenção e conserto de cancelas e catracas de todas as marcas e modelos em Curitiba e Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita. Também oferecemos contrato de manutenção, com visitas preventivas trimestrais ou conforme a necessidade do cliente.',
+        },
+        {
+          question: 'Qual a diferença entre catraca e cancela?',
+          answer: 'A catraca controla a passagem de pessoas; a cancela controla veículos. As duas podem fazer parte do mesmo sistema de controle de acesso.',
+        },
+      ]}
+      relatedLinks={[
+        {
+          label: 'Catraca de acesso',
+          url: '/servicos/cancelas-e-catracas/catracas-de-acesso/',
+        },
+        {
+          label: 'Cancela automática',
+          url: '/servicos/cancelas-e-catracas/cancelas-automaticas/',
+        },
+        {
+          label: 'Cancela ou catraca travou: diagnóstico rápido para não parar a entrada',
+          url: '/blog/cancela-ou-catraca-travou-diagnostico-rapido/',
+        },
+        {
+          label: 'Cancela automática para condomínio ou empresa: como dimensionar o fluxo',
+          url: '/blog/cancela-automatica-condominio-empresa-como-dimensionar-fluxo/',
         },
       ]}
       ctaFinal={{

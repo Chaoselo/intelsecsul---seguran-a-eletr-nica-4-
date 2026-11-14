@@ -7,12 +7,12 @@ export const CampoLargoPage: React.FC = () => {
       title="Segurança Eletrônica em Campo Largo PR: Câmeras e Alarme"
       metaDescription="Instalação de câmeras, alarme, cerca elétrica e controle de acesso em Campo Largo. Atendimento residencial, comercial e industrial. Peça um orçamento."
       h1="Segurança eletrônica em Campo Largo"
-      introText="A Intelsecsul atende Campo Largo com instalação e manutenção de câmeras de segurança, alarme monitorado, cerca elétrica e controle de acesso, cobrindo bairros como Centro, Rondinha, São Francisco e Vila Bancária. Conhecida como a Capital da Louça pela forte presença de indústrias cerâmicas, Campo Largo também tem uma demanda relevante por controle de acesso e CFTV para empresas e galpões, além dos projetos residenciais."
+      introText="A Intelsecsul atende Campo Largo com instalação e manutenção de câmeras de segurança, alarme, cerca elétrica e controle de acesso, cobrindo bairros como Centro, Rondinha, São Francisco e Vila Bancária. Conhecida como a Capital da Louça pela forte presença de indústrias cerâmicas, Campo Largo também tem uma demanda relevante por controle de acesso e CFTV para empresas e galpões, além dos projetos residenciais."
       servicosDestaque={[
         {
           name: 'Câmeras de Segurança',
           slug: 'cameras-de-seguranca',
-          description: 'Sistemas de CFTV de alta definição para monitoramento residencial, comercial e industrial.',
+          description: 'Sistemas de CFTV de alta definição com gravação e acesso remoto para residências, comércios e indústrias.',
         },
         {
           name: 'Controle de Acesso',

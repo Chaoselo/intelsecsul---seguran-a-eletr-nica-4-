@@ -8,17 +8,26 @@ import { CitiesHub } from './pages/CitiesHub';
 import { ServicosHubPage } from './pages/ServicosHubPage';
 import { PlaceholderPage } from './components/PlaceholderPage';
 import { CamerasSegurancaPage } from './pages/services/CamerasSegurancaPage';
+import { CamerasCelularPage } from './pages/services/CamerasCelularPage';
 import { CamerasManutencaoPage } from './pages/services/CamerasManutencaoPage';
 import { AlarmeMonitoradoPage } from './pages/services/AlarmeMonitoradoPage';
+import { AlarmeManutencaoPage } from './pages/services/AlarmeManutencaoPage';
 import { CercaEletricaPage } from './pages/services/CercaEletricaPage';
+import { CercaManutencaoPage } from './pages/services/CercaManutencaoPage';
 import { AluguelCamerasPage } from './pages/services/AluguelCamerasPage';
 import { ControleAcessoPage } from './pages/services/ControleAcessoPage';
 import { PortaoAutomaticoPage } from './pages/services/PortaoAutomaticoPage';
+import { PortaoMotorPage } from './pages/services/PortaoMotorPage';
 import { PortaoManutencaoPage } from './pages/services/PortaoManutencaoPage';
 import { ControleRemotoPortaoPage } from './pages/services/ControleRemotoPortaoPage';
 import { PortasAutomaticasPage } from './pages/services/PortasAutomaticasPage';
+import { PortaEnrolarPage } from './pages/services/PortaEnrolarPage';
 import { InterfoniaPage } from './pages/services/InterfoniaPage';
+import { VideoporteiroPage } from './pages/services/VideoporteiroPage';
+import { InterfoneManutencaoPage } from './pages/services/InterfoneManutencaoPage';
 import { CancelasCatracasPage } from './pages/services/CancelasCatracasPage';
+import { CatracasAcessoPage } from './pages/services/CatracasAcessoPage';
+import { CancelasAutomaticasPage } from './pages/services/CancelasAutomaticasPage';
 import { FechadurasEletronicasPage } from './pages/services/FechadurasEletronicasPage';
 import { ManutencaoPage } from './pages/services/ManutencaoPage';
 import { ContratoManutencaoPage } from './pages/services/ContratoManutencaoPage';
@@ -53,6 +62,7 @@ import { FazendaRioGrandePage } from './pages/cities/FazendaRioGrandePage';
 import { CampoMagroPage } from './pages/cities/CampoMagroPage';
 import { QuatroBarrasPage } from './pages/cities/QuatroBarrasPage';
 import { CampinaGrandeDoSulPage } from './pages/cities/CampinaGrandeDoSulPage';
+import { MarcaIntelbrasPage } from './pages/MarcaIntelbrasPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { useGTMPageTracking } from './hooks/useGTMPageTracking';
 import { CookieConsentBanner } from './components/CookieConsentBanner';
@@ -107,12 +117,14 @@ export default function App() {
             {/* Services Routes */}
             <Route path="/servicos" element={<ServicosHubPage />} />
             <Route path="/servicos/cameras-de-seguranca" element={<CamerasSegurancaPage />} />
+            <Route path="/servicos/cameras-de-seguranca/monitoramento" element={<CamerasCelularPage />} />
             <Route path="/servicos/cameras-de-seguranca/manutencao" element={<CamerasManutencaoPage />} />
             <Route path="/servicos/cameras-de-seguranca/residencial" element={<CamerasResidencialPage />} />
             <Route path="/servicos/cameras-de-seguranca/comercial" element={<CamerasComercialPage />} />
             <Route path="/servicos/cameras-de-seguranca/condominio" element={<CamerasCondominioPage />} />
 
             <Route path="/servicos/instalacao-de-alarmes" element={<AlarmeMonitoradoPage />} />
+            <Route path="/servicos/instalacao-de-alarmes/manutencao" element={<AlarmeManutencaoPage />} />
             <Route path="/servicos/instalacao-de-alarmes/residencial" element={<AlarmeResidencialPage />} />
             <Route path="/servicos/instalacao-de-alarmes/empresarial" element={<AlarmeEmpresarialPage />} />
 
@@ -122,6 +134,7 @@ export default function App() {
             <Route path="/servicos/alarme-monitorado/empresarial" element={<Navigate to="/servicos/instalacao-de-alarmes/empresarial/" replace />} />
 
             <Route path="/servicos/cerca-eletrica" element={<CercaEletricaPage />} />
+            <Route path="/servicos/cerca-eletrica/manutencao" element={<CercaManutencaoPage />} />
             <Route path="/servicos/cerca-eletrica/residencial" element={<CercaResidencialPage />} />
             <Route path="/servicos/cerca-eletrica/condominio" element={<CercaCondominioPage />} />
 
@@ -130,16 +143,22 @@ export default function App() {
             <Route path="/servicos/controle-de-acesso/reconhecimento-facial" element={<ControleFacialPage />} />
 
             <Route path="/servicos/portao-automatico" element={<PortaoAutomaticoPage />} />
+            <Route path="/servicos/portao-automatico/motor" element={<PortaoMotorPage />} />
             <Route path="/servicos/portao-automatico/manutencao" element={<PortaoManutencaoPage />} />
             <Route path="/servicos/portao-eletronico" element={<Navigate to="/servicos/portao-automatico/" replace />} />
             <Route path="/servicos/controle-remoto-para-portao" element={<ControleRemotoPortaoPage />} />
             <Route path="/servicos/portas-automaticas" element={<PortasAutomaticasPage />} />
+            <Route path="/servicos/portas-automaticas/porta-de-enrolar" element={<PortaEnrolarPage />} />
 
             <Route path="/servicos/interfonia" element={<InterfoniaPage />} />
+            <Route path="/servicos/interfonia/videoporteiro" element={<VideoporteiroPage />} />
+            <Route path="/servicos/interfonia/manutencao" element={<InterfoneManutencaoPage />} />
             <Route path="/servicos/interfones" element={<Navigate to="/servicos/interfonia/" replace />} />
             <Route path="/servicos/interfonia/condominio" element={<InterfoniaCondominioPage />} />
 
             <Route path="/servicos/cancelas-e-catracas" element={<CancelasCatracasPage />} />
+            <Route path="/servicos/cancelas-e-catracas/catracas-de-acesso" element={<CatracasAcessoPage />} />
+            <Route path="/servicos/cancelas-e-catracas/cancelas-automaticas" element={<CancelasAutomaticasPage />} />
             <Route path="/servicos/fechaduras-eletronicas" element={<FechadurasEletronicasPage />} />
             <Route path="/servicos/fechaduras-eletromagneticas" element={<Navigate to="/servicos/fechaduras-eletronicas/" replace />} />
             <Route path="/servicos/manutencao" element={<ManutencaoPage />} />
@@ -170,6 +189,9 @@ export default function App() {
             <Route path="/blog/:slug" element={<BlogPostPage />} />
 
             <Route path="/contato" element={<ContatoPage />} />
+
+            {/* Brand Routes */}
+            <Route path="/marcas/intelbras" element={<MarcaIntelbrasPage />} />
 
             {/* Catch-all Fallback */}
             <Route path="*" element={<NotFoundPage />} />

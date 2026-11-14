@@ -7,7 +7,7 @@ export const ControleAcessoPage: React.FC = () => {
       title="Controle de Acesso: Instalação e Manutenção em Curitiba"
       metaDescription="Controle de acesso por biometria, cartão e reconhecimento facial em Curitiba e região, com instalação e manutenção. Diagnóstico gratuito pelo WhatsApp."
       h1="Controle de acesso em Curitiba e Região Metropolitana"
-      introText="Projetamos e instalamos sistemas de controle de acesso para gerenciar quem entra e sai de residências, condomínios, empresas e indústrias, com biometria, cartões de aproximação, senha ou reconhecimento facial, integrados a portas, catracas e portões."
+      introText="Projetamos e instalamos sistemas de controle de acesso para gerenciar quem entra e sai de residências, condomínios, empresas e indústrias, com biometria, cartões de aproximação, senha ou reconhecimento facial, integrados a portas, catracas e portões. A Intelsecsul é uma empresa de controle de acesso em Curitiba, com instalação e manutenção de biometria, reconhecimento facial, cartão de aproximação e senha, integrados a catracas, cancelas e fechaduras."
       whenToHireTitle="Quando contratar controle de acesso"
       whenToHireText="O controle de acesso é indicado sempre que é preciso saber e decidir quem pode entrar em determinada área, sem depender de porteiro ou chave física. É comum em condomínios que querem reduzir o fluxo de pessoas não identificadas, em empresas que precisam registrar o horário de entrada e saída de funcionários, em áreas restritas como salas de servidores ou almoxarifados, e em residências que buscam mais praticidade e segurança na entrada principal. Também é possível integrar o controle de acesso com câmeras e alarme, formando um sistema único de segurança."
       sintomasFrequentes={[
@@ -90,6 +90,11 @@ export const ControleAcessoPage: React.FC = () => {
           description: 'Liberação rápida sem contato físico para portarias e recepções corporativas.',
           url: '/servicos/controle-de-acesso/reconhecimento-facial/',
         },
+        {
+          title: 'Catracas de acesso',
+          description: 'Catraca com cartão, biometria ou reconhecimento facial, para empresas e condomínios.',
+          url: '/servicos/cancelas-e-catracas/catracas-de-acesso/',
+        },
       ]}
       diferenciais={[
         {
@@ -125,6 +130,28 @@ export const ControleAcessoPage: React.FC = () => {
         {
           question: 'Vocês fazem manutenção de controle de acesso (leitores, biometria, facial e fechaduras)?',
           answer: 'Sim. Fazemos manutenção e conserto de controle de acesso (leitores, biometria, facial e fechaduras) de todas as marcas e modelos em Curitiba e Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita. Também oferecemos contrato de manutenção, com visitas preventivas trimestrais ou conforme a necessidade do cliente.',
+        },
+        {
+          question: 'O que é controle de acesso?',
+          answer: 'É um sistema que define quem pode entrar, por onde e em quais horários, registrando cada passagem. Pode usar biometria, reconhecimento facial, cartão de aproximação ou senha.',
+        },
+        {
+          question: 'Vocês instalam controle de acesso para empresas e condomínios?',
+          answer: 'Sim. Atendemos empresas, indústrias, condomínios e residências em Curitiba e Região Metropolitana, com instalação e manutenção.',
+        },
+        {
+          question: 'É possível integrar uma catraca ao controle de acesso?',
+          answer: 'Sim. A catraca pode ser integrada ao leitor de biometria, cartão ou reconhecimento facial e ao software de relatórios.',
+        },
+      ]}
+      relatedLinks={[
+        {
+          label: 'Biometria, cartão RFID ou reconhecimento facial: qual escolher?',
+          url: '/blog/biometria-cartao-rfid-ou-reconhecimento-facial-qual-escolher/',
+        },
+        {
+          label: 'Controle de acesso não libera a porta mesmo com biometria aprovada',
+          url: '/blog/controle-de-acesso-nao-libera-porta-mesmo-com-biometria-aprovada/',
         },
       ]}
       ctaFinal={{

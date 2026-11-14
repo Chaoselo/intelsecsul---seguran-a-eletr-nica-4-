@@ -5,9 +5,9 @@ export const AlmiranteTamandarePage: React.FC = () => {
   return (
     <CityPageTemplate
       title="Segurança Eletrônica em Almirante Tamandaré PR"
-      metaDescription="Instalação de câmeras, alarme monitorado, cerca elétrica e controle de acesso em Almirante Tamandaré. Atendimento residencial e comercial. Peça um orçamento."
+      metaDescription="Instalação de câmeras, alarme, cerca elétrica e controle de acesso em Almirante Tamandaré. Atendimento residencial e comercial. Peça um orçamento."
       h1="Segurança eletrônica em Almirante Tamandaré"
-      introText="A Intelsecsul atende Almirante Tamandaré com instalação e manutenção de câmeras de segurança, alarme monitorado, cerca elétrica e controle de acesso, cobrindo bairros como Centro, Bom Fim, Cachoeira, Jardim Central e Lamenha Pequena. A cidade tem crescido nos últimos anos, e reforçar a segurança residencial tem sido uma prioridade cada vez maior para quem mora na região."
+      introText="A Intelsecsul atende Almirante Tamandaré com instalação e manutenção de câmeras de segurança, alarme, cerca elétrica e controle de acesso, cobrindo bairros como Centro, Bom Fim, Cachoeira, Jardim Central e Lamenha Pequena. A cidade tem crescido nos últimos anos, e reforçar a segurança residencial tem sido uma prioridade cada vez maior para quem mora na região."
       servicosDestaque={[
         {
           name: 'Câmeras de Segurança',

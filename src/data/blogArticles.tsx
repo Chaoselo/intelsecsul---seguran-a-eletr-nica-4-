@@ -53,9 +53,9 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     category: 'Guia Prático',
     readTime: '4 min de leitura',
     publishedDate: '2026-08-28',
-    updatedDate: '2026-11-10',
-    summary: 'Com tantas opções disponíveis — câmeras, alarme monitorado, cerca elétrica, controle de acesso — é comum sentir dificuldade para saber por onde começar. Este guia ajuda a organizar a decisão em passos simples.',
-    intro: 'Com tantas opções disponíveis — câmeras, alarme monitorado, cerca elétrica, controle de acesso — é comum sentir dificuldade para saber por onde começar. Este guia ajuda a organizar a decisão em passos simples.',
+    updatedDate: '2026-11-13',
+    summary: 'Com tantas opções disponíveis — câmeras, sistema de alarme com aviso no celular, cerca elétrica, controle de acesso — é comum sentir dificuldade para saber por onde começar. Este guia ajuda a organizar a decisão em passos simples.',
+    intro: 'Com tantas opções disponíveis — câmeras, sistema de alarme com aviso no celular, cerca elétrica, controle de acesso — é comum sentir dificuldade para saber por onde começar. Este guia ajuda a organizar a decisão em passos simples.',
     sections: [
       {
         h2: 'Identifique o principal risco do seu imóvel',
@@ -858,7 +858,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     category: 'Alarmes',
     readTime: '9 min de leitura',
     publishedDate: '2026-09-22',
-    updatedDate: '2026-11-10',
+    updatedDate: '2026-11-13',
     summary: 'Um alarme disparando sozinho acontece quando o sistema é acionado sem uma tentativa real de invasão. Na grande maioria dos casos, a causa é simples: sensores mal calibrados, baterias fracas, interferências eletromagnéticas ou erros de operação. Segundo a ABESE, cerca de 95% dos chamados de alarme são falsos.',
     intro: 'Um alarme disparando sozinho — ou falso alarme — acontece quando o sistema é acionado sem uma tentativa real de invasão ou emergência. Na grande maioria dos casos, o problema não é uma falha grave do equipamento, mas sim fatores simples: sensores mal calibrados ou posicionados de forma inadequada, baterias fracas, interferências eletromagnéticas, variações climáticas, sujeira acumulada nos sensores ou erros humanos na operação. Segundo a Associação Brasileira das Empresas de Sistemas Eletrônicos de Segurança (ABESE), cerca de 95% dos chamados de alarme em residências e empresas são falsos.',
     sections: [
@@ -992,7 +992,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
       },
       {
         question: 'Como desligar o alarme quando ele dispara sozinho?',
-        answer: 'Digite o código de desarme no teclado. Se for monitorado, informe a central de monitoramento que é um falso alarme usando sua senha de cancelamento. Nunca saia correndo para verificar a origem do barulho.',
+        answer: 'Digite o código de desarme no teclado ou utilize o aplicativo de controle do alarme no celular para desativar a sirene. Em caso de serviço terceirizado de monitoramento, informe a empresa que se trata de falso alarme usando sua contra-senha. Nunca saia correndo para verificar a origem do barulho.',
       },
       {
         question: 'Alarme sem fio dispara mais do que alarme com fio?',

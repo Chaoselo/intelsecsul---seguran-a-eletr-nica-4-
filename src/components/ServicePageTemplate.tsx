@@ -13,7 +13,8 @@ import {
 } from 'lucide-react';
 import { COMPANY_INFO, SERVICES_LIST } from '../constants';
 import { WhatsAppIcon } from './WhatsAppIcon';
-import { useDocumentMeta, buildBreadcrumbSchema } from '../hooks/useDocumentMeta';
+import { useDocumentMeta, buildBreadcrumbSchema, buildServiceSchema } from '../hooks/useDocumentMeta';
+import { siteConfig } from '../config/siteConfig';
 import { getWhatsAppUrl } from '../utils/whatsapp';
 
 import { BairrosCuritibaCard } from './BairrosCuritibaCard';
@@ -109,19 +110,13 @@ export const ServicePageTemplate: React.FC<ServicePageTemplateProps> = ({
   const breadcrumbSchema = buildBreadcrumbSchema(breadcrumbItems);
 
   // JSON-LD Schemas for Service & FAQPage
-  const serviceSchema = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": h1,
-    "provider": {
-      "@type": "HomeAndConstructionBusiness",
-      "name": "Intelsecsul - Segurança Eletrônica",
-      "telephone": "+5541998448409",
-      "email": "contato@intelsecsul.com.br"
-    },
-    "areaServed": "Curitiba e Região Metropolitana",
-    "description": metaDescription
-  };
+  const canonicalPageUrl = `${siteConfig.domain}${currentPath}`;
+  const serviceSchema = buildServiceSchema({
+    name: h1,
+    description: metaDescription,
+    url: canonicalPageUrl,
+    serviceType: currentService?.title,
+  });
 
   const faqSchema = faq && faq.length > 0 ? {
     "@context": "https://schema.org",

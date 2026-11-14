@@ -5,9 +5,9 @@ export const CampoMagroPage: React.FC = () => {
   return (
     <CityPageTemplate
       title="Segurança Eletrônica em Campo Magro PR: Câmeras e Alarme"
-      metaDescription="Instalação de câmeras, alarme monitorado, cerca elétrica e controle de acesso em Campo Magro. Atendimento residencial e em áreas rurais. Peça um orçamento."
+      metaDescription="Instalação de câmeras, alarme, cerca elétrica e controle de acesso em Campo Magro. Atendimento residencial e em áreas rurais. Peça um orçamento."
       h1="Segurança eletrônica em Campo Magro"
-      introText="A Intelsecsul atende Campo Magro com instalação e manutenção de câmeras de segurança, alarme monitorado, cerca elétrica e controle de acesso, incluindo o Jardim Boa Vista, bairro mais populoso da cidade, e demais regiões ao longo da Estrada do Cerne. Por ser um município com grande área verde, propriedades rurais e sítios, muitos projetos aqui combinam câmeras com cobertura noturna e cerca elétrica para reforçar o perímetro de terrenos maiores."
+      introText="A Intelsecsul atende Campo Magro com instalação e manutenção de câmeras de segurança, alarme, cerca elétrica e controle de acesso, incluindo o Jardim Boa Vista, bairro mais populoso da cidade, e demais regiões ao longo da Estrada do Cerne. Por ser um município com grande área verde, propriedades rurais e sítios, muitos projetos aqui combinam câmeras com cobertura noturna e cerca elétrica para reforçar o perímetro de terrenos maiores."
       servicosDestaque={[
         {
           name: 'Câmeras de Segurança',

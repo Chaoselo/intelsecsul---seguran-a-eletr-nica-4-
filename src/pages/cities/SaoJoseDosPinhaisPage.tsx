@@ -7,7 +7,7 @@ export const SaoJoseDosPinhaisPage: React.FC = () => {
       title="Segurança Eletrônica em São José dos Pinhais PR"
       metaDescription="Instalação de câmeras, controle de acesso, alarme e cerca elétrica em São José dos Pinhais. Atendimento residencial e empresarial. Peça um orçamento."
       h1="Segurança eletrônica em São José dos Pinhais"
-      introText="A Intelsecsul atende São José dos Pinhais, cidade que reúne áreas residenciais como Afonso Pena, Águas Belas e Cidade Jardim e uma forte presença industrial e comercial na região do Aeroporto Internacional Afonso Pena e da Cidade Industrial. Por isso, atendemos tanto residências e condomínios quanto empresas e galpões que precisam de projetos mais robustos de controle de acesso e monitoramento."
+      introText="A Intelsecsul atende São José dos Pinhais, cidade que reúne áreas residenciais como Afonso Pena, Águas Belas e Cidade Jardim e uma forte presença industrial e comercial na região do Aeroporto Internacional Afonso Pena e da Cidade Industrial. Por isso, atendemos tanto residências e condomínios quanto empresas e galpões que precisam de projetos mais robustos de controle de acesso e câmeras de segurança."
       servicosDestaque={[
         {
           name: 'Controle de Acesso',
@@ -17,17 +17,27 @@ export const SaoJoseDosPinhaisPage: React.FC = () => {
         {
           name: 'Câmeras de Segurança',
           slug: 'cameras-de-seguranca',
-          description: 'Instalação de CFTV HD e IP para monitoramento perimetral, residencial e industrial.',
+          description: 'Instalação de CFTV HD e IP para cobertura perimetral, residencial e industrial.',
         },
         {
-          name: 'Cerca Elétrica',
+          name: 'Cerca Elétrica em São José dos Pinhais',
           slug: 'cerca-eletrica',
-          description: 'Instalação e manutenção de cercas eletrificadas perimetrais conforme normas de segurança.',
+          description: 'Instalação e manutenção de cerca elétrica e concertina em São José dos Pinhais.',
         },
         {
           name: 'Aluguel de Câmeras de Segurança',
           slug: 'aluguel-de-cameras-de-seguranca',
           description: 'Aluguel de câmeras de segurança IP para empresas e residências sem investimento inicial e com manutenção inclusa.',
+        },
+        {
+          name: 'Portão Eletrônico em São José dos Pinhais',
+          slug: 'portao-automatico',
+          description: 'Instalação e automação de portão eletrônico em São José dos Pinhais: basculante, deslizante, pivotante e seccionado.',
+        },
+        {
+          name: 'Manutenção de Portão Eletrônico em São José dos Pinhais',
+          slug: 'portao-automatico/manutencao',
+          description: 'Conserto de motor, placa, controle e sensor de portão eletrônico em São José dos Pinhais.',
         },
       ]}
       faq={[
@@ -42,6 +52,14 @@ export const SaoJoseDosPinhaisPage: React.FC = () => {
         {
           question: 'Quais bairros de São José dos Pinhais vocês atendem?',
           answer: 'Atendemos toda a cidade, incluindo Afonso Pena, Águas Belas, Cidade Jardim, Guatupê e a região industrial.',
+        },
+        {
+          question: 'Vocês instalam portão eletrônico em São José dos Pinhais?',
+          answer: 'Sim. Instalamos e fazemos a manutenção de portão eletrônico em residências, condomínios e empresas de São José dos Pinhais.',
+        },
+        {
+          question: 'Vocês instalam cerca elétrica em São José dos Pinhais?',
+          answer: 'Sim. Instalamos cerca elétrica e concertina, além de fazer manutenção em cercas já instaladas.',
         },
       ]}
       ctaFinal={{

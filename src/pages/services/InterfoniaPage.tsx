@@ -6,10 +6,10 @@ export const InterfoniaPage: React.FC = () => {
     <ServicePageTemplate
       title="Interfone e Videoporteiro em Curitiba: Instalação e Conserto"
       metaDescription="Instalação, manutenção e conserto de interfone e videoporteiro para casas, condomínios e empresas em Curitiba e região. Diagnóstico gratuito pelo WhatsApp."
-      h1="Interfonia em Curitiba e Região Metropolitana"
-      introText="Instalamos sistemas de interfone e vídeo-porteiro para residências, condomínios e empresas, integrados à portaria e, quando necessário, ao controle de acesso e às câmeras já existentes no imóvel."
+      h1="Interfone e videoporteiro em Curitiba e Região Metropolitana"
+      introText="Instalamos e fazemos a manutenção de interfonia (interfone, videoporteiro e porteiro eletrônico) para residências, condomínios e empresas, integrada à portaria e, quando necessário, ao controle de acesso e às câmeras já existentes no imóvel."
       whenToHireTitle="Quando instalar interfone ou vídeo-porteiro"
-      whenToHireText="A interfonia é indicada sempre que é importante identificar visitantes antes de liberar a entrada, seja em uma residência, em um condomínio com portaria remota ou em uma empresa com recepção. O vídeo-porteiro acrescenta a possibilidade de ver quem está chamando antes de atender, o que aumenta a segurança em relação ao interfone tradicional apenas de voz. Também é uma solução comum em condomínios que estão migrando para portaria remota, reduzindo custos com porteiro presencial sem abrir mão do controle de quem entra no local."
+      whenToHireText="A interfonia é indicada sempre que é importante identificar visitantes antes de liberar a entrada, seja em uma residência, em um condomínio com portaria ou em uma empresa com recepção. O vídeo-porteiro acrescenta a possibilidade de ver quem está chamando antes de atender, o que aumenta a segurança em relação ao interfone tradicional apenas de voz. Também é uma solução comum em condomínios que buscam integrar a comunicação da portaria às câmeras e ao controle de acesso, mantendo a identificação de quem entra no local."
       sintomasFrequentes={[
         {
           titulo: "Interfone com chiado forte, zumbido ou áudio muito baixo",
@@ -71,14 +71,36 @@ export const InterfoniaPage: React.FC = () => {
           description: 'Integrado à central da portaria, com comunicação entre unidades e portaria.',
         },
         {
-          title: 'Portaria remota',
-          description: 'Combinação de vídeo-porteiro, câmeras e controle de acesso, monitorada à distância.',
+          title: 'Portaria integrada',
+          description: 'Integração de videoporteiro, câmeras e controle de acesso à portaria do condomínio.',
+        },
+        {
+          title: 'Porteiro eletrônico',
+          description: 'Atendimento por áudio na entrada, com abertura do portão à distância. Veja a página de videoporteiro e porteiro eletrônico.',
+        },
+        {
+          title: 'Interfone com câmera',
+          description: 'Interfone com imagem para identificar o visitante antes de atender.',
+        },
+        {
+          title: 'Interfone sem fio',
+          description: 'Alternativa para casas em que passar cabos é difícil, conforme o alcance e a interferência do local.',
         },
       ]}
       segmentLinks={[
         {
+          title: 'Videoporteiro e porteiro eletrônico',
+          description: 'Veja e fale com quem chama antes de abrir, com acionamento de portão ou fechadura.',
+          url: '/servicos/interfonia/videoporteiro/',
+        },
+        {
+          title: 'Manutenção e conserto de interfone',
+          description: 'Conserto de interfone sem áudio, que não toca ou não abre o portão.',
+          url: '/servicos/interfonia/manutencao/',
+        },
+        {
           title: 'Interfonia para Condomínios',
-          description: 'Comunicação integrada à portaria, vídeo-porteiro e suporte a portaria remota.',
+          description: 'Comunicação integrada à portaria, vídeo-porteiro, câmeras e controle de acesso.',
           url: '/servicos/interfonia/condominio/',
         },
       ]}
@@ -117,12 +139,38 @@ export const InterfoniaPage: React.FC = () => {
           question: 'Vocês fazem manutenção de interfones e videoporteiros?',
           answer: 'Sim. Fazemos manutenção e conserto de interfones e videoporteiros de todas as marcas e modelos em Curitiba e Região Metropolitana. Comece pelo diagnóstico gratuito pelo WhatsApp; se for necessário ir até o local, consulte a taxa de visita. Também oferecemos contrato de manutenção, com visitas preventivas trimestrais ou conforme a necessidade do cliente.',
         },
+        {
+          question: 'O que é interfonia?',
+          answer: 'Interfonia é o sistema de comunicação por voz, e às vezes por imagem, entre a entrada, a portaria e as unidades. Inclui interfones, videoporteiros e centrais.',
+        },
+        {
+          question: 'Qual a diferença entre porteiro eletrônico e videoporteiro?',
+          answer: 'O porteiro eletrônico atende por áudio; o videoporteiro acrescenta câmera e tela para ver quem está chamando.',
+        },
+        {
+          question: 'Interfone sem fio funciona bem?',
+          answer: 'Funciona bem quando há bom alcance e pouca interferência. Em distâncias maiores ou paredes espessas, a instalação com fio é mais estável. Avaliamos o local.',
+        },
       ]}
       ctaFinal={{
         title: 'Solicite um orçamento para interfonia',
         text: 'Avaliamos o imóvel ou condomínio e indicamos a melhor solução de interfone ou vídeo-porteiro.',
         buttonText: 'Falar no WhatsApp agora',
       }}
+      relatedLinks={[
+        {
+          label: 'Produtos Intelbras: instalação e manutenção',
+          url: '/marcas/intelbras/',
+        },
+        {
+          label: 'Interfone não toca no apartamento: causas e sequência de testes',
+          url: '/blog/interfone-nao-toca-no-apartamento-causas-testes/',
+        },
+        {
+          label: 'Interfone funciona para falar, mas não abre o portão: causas e diagnóstico',
+          url: '/blog/interfone-funciona-para-falar-mas-nao-abre-o-portao/',
+        },
+      ]}
       serviceSlug="interfonia"
     />
   );

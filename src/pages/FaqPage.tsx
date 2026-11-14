@@ -57,8 +57,8 @@ export const FaqPage: React.FC = () => {
       categoryTitle: 'Câmeras e CFTV',
       items: [
         {
-          question: 'Posso ver as câmeras pelo celular?',
-          answer: 'Sim, em sistemas com acesso remoto é possível acompanhar as câmeras de qualquer lugar pelo aplicativo.',
+          question: 'Consigo ver as câmeras pelo celular?',
+          answer: 'Sim. Os sistemas que instalamos permitem acessar as imagens ao vivo e gravadas pelo aplicativo do celular, desde que haja conexão com a internet.',
         },
         {
           question: 'Qual a diferença entre câmera com fio e câmera Wi-Fi?',
@@ -67,11 +67,15 @@ export const FaqPage: React.FC = () => {
       ],
     },
     {
-      categoryTitle: 'Alarme monitorado',
+      categoryTitle: 'Alarmes',
       items: [
         {
-          question: 'Como funciona o monitoramento do alarme?',
-          answer: 'Ao ser disparado, o sistema envia um sinal para a central de monitoramento, que verifica a ocorrência e aciona os procedimentos necessários.',
+          question: 'Como funciona o alarme instalado pela Intelsecsul?',
+          answer: 'Os sensores detectam presença ou abertura e enviam o sinal à central, que dispara a sirene e, nos sistemas com aplicativo, avisa você pelo celular. Também fazemos a manutenção de alarmes já instalados.',
+        },
+        {
+          question: 'Vocês oferecem monitoramento 24 horas?',
+          answer: 'Não. Nosso trabalho é a instalação, a manutenção e o aluguel de equipamentos. O alarme dispara a sirene no local e, nos sistemas com aplicativo, avisa você pelo celular.',
         },
         {
           question: 'O alarme funciona sem energia elétrica?',
@@ -89,6 +93,27 @@ export const FaqPage: React.FC = () => {
         {
           question: 'É possível integrar câmeras, alarme e controle de acesso em um sistema só?',
           answer: 'Sim, projetamos sistemas integrados, com tudo funcionando de forma conectada e gerenciável em um único ponto.',
+        },
+      ],
+    },
+    {
+      categoryTitle: 'Portão eletrônico e portas automáticas',
+      items: [
+        {
+          question: 'Qual a diferença entre portão eletrônico e portão automático?',
+          answer: 'Nenhuma: são dois nomes populares para o mesmo equipamento, um portão que abre e fecha por meio de motor.',
+        },
+        {
+          question: 'Vocês consertam portão eletrônico de qualquer marca?',
+          answer: 'Fazemos manutenção de portões de diversas marcas, como Intelbras, PPA, Garen e Positivo. Descreva o problema pelo WhatsApp para um diagnóstico gratuito.',
+        },
+        {
+          question: 'Vocês automatizam portas de enrolar?',
+          answer: 'Sim. Instalamos motor e automação em portas de enrolar de comércios, garagens e galpões.',
+        },
+        {
+          question: 'Vocês instalam concertina?',
+          answer: 'Sim. Instalamos concertina em muros e cercas, e também fazemos instalação e manutenção de cerca elétrica.',
         },
       ],
     },
@@ -161,7 +186,7 @@ export const FaqPage: React.FC = () => {
 
   useDocumentMeta({
     title: 'Perguntas Frequentes | Intelsecsul',
-    description: 'Tire suas dúvidas sobre câmeras, alarme monitorado, cerca elétrica, controle de acesso e aluguel de câmeras de segurança em Curitiba e região.',
+    description: 'Tire suas dúvidas sobre câmeras, alarme, portão eletrônico, cerca elétrica, controle de acesso e aluguel de câmeras em Curitiba e região.',
     canonicalUrl: 'https://intelsecsul.com.br/perguntas-frequentes/',
     jsonLdSchema: [breadcrumbSchema, faqSchema],
   });
@@ -206,7 +231,7 @@ export const FaqPage: React.FC = () => {
             </h1>
 
             <p className="text-slate-300 text-base sm:text-lg lg:text-xl leading-relaxed mb-8 max-w-3xl">
-              Tire suas dúvidas sobre instalação de câmeras, alarme monitorado, cerca elétrica, controle de acesso, formas de pagamento e aluguel de câmeras de segurança em Curitiba e Região Metropolitana.
+              Tire suas dúvidas sobre instalação de câmeras, alarme, portão eletrônico, cerca elétrica, controle de acesso, formas de pagamento e aluguel de câmeras de segurança em Curitiba e Região Metropolitana.
             </p>
 
             {/* Search Input */}

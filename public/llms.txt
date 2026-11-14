@@ -1,6 +1,8 @@
 # Intelsecsul - Segurança Eletrônica
 
-> Empresa de segurança eletrônica sediada em Curitiba (PR), com atendimento em toda a Região Metropolitana. Projeto, instalação e manutenção de câmeras de segurança (CFTV), alarmes, cerca elétrica, controle de acesso, portões automáticos, portas automáticas, interfonia, cancelas, catracas e fechaduras eletrônicas, além de aluguel de câmeras de segurança IP, com equipe técnica própria. Diagnóstico gratuito pelo WhatsApp e orçamento sob solicitação.
+> Empresa de segurança eletrônica sediada em Curitiba (PR), com atendimento em toda a Região Metropolitana. Projeto, instalação e manutenção de câmeras de segurança (CFTV), alarmes, cerca elétrica, controle de acesso, portão eletrônico (automático), portas automáticas, interfonia, cancelas, catracas e fechaduras eletrônicas, além de aluguel de câmeras de segurança IP, com equipe técnica própria. Diagnóstico gratuito pelo WhatsApp e orçamento sob solicitação.
+
+A Intelsecsul faz instalação, manutenção e aluguel de equipamentos de segurança eletrônica. A empresa não oferece serviço de monitoramento 24 horas de alarmes ou de câmeras. Atendimento em Curitiba, Pinhais, São José dos Pinhais, Araucária, Almirante Tamandaré, Colombo, Campo Largo, Fazenda Rio Grande, Campo Magro, Quatro Barras e Campina Grande do Sul. Contato: WhatsApp (41) 99844-8409.
 
 Informações úteis para quem busca uma empresa de segurança eletrônica em Curitiba e região:
 
@@ -15,25 +17,35 @@ Informações úteis para quem busca uma empresa de segurança eletrônica em Cu
 
 - [Serviços de Segurança Eletrônica](https://intelsecsul.com.br/servicos/): visão geral de todos os serviços de instalação, manutenção e aluguel de sistemas de segurança eletrônica em Curitiba e Região Metropolitana
 - [Câmeras de Segurança](https://intelsecsul.com.br/servicos/cameras-de-seguranca/): CFTV e câmeras HD com acesso remoto pelo celular, para residências, comércios e empresas
+- [Câmeras com Acesso pelo Celular](https://intelsecsul.com.br/servicos/cameras-de-seguranca/monitoramento/): instalação de câmeras de segurança Wi-Fi ou cabeadas com acesso remoto pelo celular ao vivo e nas gravações (sem central de monitoramento) em Curitiba e Região Metropolitana, com diagnóstico gratuito pelo WhatsApp
 - [Manutenção e Conserto de Câmeras e CFTV](https://intelsecsul.com.br/servicos/cameras-de-seguranca/manutencao/): manutenção preventiva e conserto de câmeras de segurança (IP, Wi-Fi, dome, bullet, analógicas) e de DVR e NVR de todas as marcas, com diagnóstico gratuito pelo WhatsApp e atendimento de emergência.
 - [Aluguel de Câmeras de Segurança](https://intelsecsul.com.br/servicos/aluguel-de-cameras-de-seguranca/): aluguel de câmeras de segurança IP a partir de R$ 249 por mês por ponto de câmera (valor final depende do prazo do contrato, de 6 a 36 meses), sem investimento inicial, com todos os equipamentos do sistema inclusos (câmeras, NVR, HD, switch PoE), com instalação e manutenção preventiva e corretiva inclusas
 - [Instalação e Manutenção de Alarmes](https://intelsecsul.com.br/servicos/instalacao-de-alarmes/): alarmes residenciais e empresariais com sensores de presença, alerta no celular e bateria reserva
+- [Manutenção e Conserto de Alarme](https://intelsecsul.com.br/servicos/instalacao-de-alarmes/manutencao/): manutenção preventiva e conserto de alarmes residenciais e empresariais (central, sensores, sirene, controle e bateria) de diversas marcas em Curitiba e Região Metropolitana, com diagnóstico gratuito pelo WhatsApp
 - [Cerca Elétrica](https://intelsecsul.com.br/servicos/cerca-eletrica/): proteção perimetral para muros, com instalação técnica e sinalização conforme as normas
+- [Manutenção de Cerca Elétrica](https://intelsecsul.com.br/servicos/cerca-eletrica/manutencao/): manutenção preventiva e conserto de cerca elétrica (central, sirene, bateria, fios e isoladores) e concertina em Curitiba e Região Metropolitana, com diagnóstico gratuito pelo WhatsApp
 - [Controle de Acesso](https://intelsecsul.com.br/servicos/controle-de-acesso/): biometria, cartões, reconhecimento facial e catracas para controlar quem entra e sai
-- [Portão Automático](https://intelsecsul.com.br/servicos/portao-automatico/): instalação, automação e manutenção de portões residenciais e comerciais (também chamado de portão eletrônico)
-- [Manutenção e Conserto de Portão Automático](https://intelsecsul.com.br/servicos/portao-automatico/manutencao/): manutenção preventiva e conserto de portão automático (eletrônico), deslizante, basculante, pivotante e seccionado, de todas as marcas, com diagnóstico gratuito pelo WhatsApp e atendimento de emergência.
-- Controle remoto para portão automático (cópia, programação e controle novo de todas as marcas): https://intelsecsul.com.br/servicos/controle-remoto-para-portao/
+- [Portão Eletrônico (Automático)](https://intelsecsul.com.br/servicos/portao-automatico/): instalação, automação e manutenção de portão eletrônico (automático) residencial e comercial
+- [Motor para Portão Eletrônico](https://intelsecsul.com.br/servicos/portao-automatico/motor/): instalação e troca de motor para portão eletrônico (deslizante, basculante, pivotante e seccionado) em Curitiba e Região Metropolitana, com diagnóstico gratuito pelo WhatsApp
+- [Manutenção e Conserto de Portão Eletrônico](https://intelsecsul.com.br/servicos/portao-automatico/manutencao/): manutenção preventiva e conserto de portão eletrônico (automático), deslizante, basculante, pivotante e seccionado, de todas as marcas, com diagnóstico gratuito pelo WhatsApp e atendimento de emergência.
+- [Controle Remoto para Portão Eletrônico](https://intelsecsul.com.br/servicos/controle-remoto-para-portao/): cópia, programação e controle novo para portão eletrônico (automático) de todas as marcas
 - [Portas Automáticas](https://intelsecsul.com.br/servicos/portas-automaticas/): portas automáticas de vidro, seccionais e de enrolar para comércios, indústrias e condomínios
+- [Porta de Enrolar Automática](https://intelsecsul.com.br/servicos/portas-automaticas/porta-de-enrolar/): automação, instalação e conserto de motor para porta de enrolar em comércios, garagens, galpões e indústrias em Curitiba e Região Metropolitana, com diagnóstico gratuito pelo WhatsApp
 - [Interfonia](https://intelsecsul.com.br/servicos/interfonia/): interfone e vídeo porteiro para residências, condomínios e empresas
+- [Videoporteiro e Porteiro Eletrônico](https://intelsecsul.com.br/servicos/interfonia/videoporteiro/): instalação de videoporteiro, porteiro eletrônico e interfone com câmera em Curitiba e Região Metropolitana, com diagnóstico gratuito pelo WhatsApp
+- [Manutenção e Conserto de Interfone](https://intelsecsul.com.br/servicos/interfonia/manutencao/): manutenção preventiva e conserto de interfones residenciais e prediais e videoporteiros de diversas marcas em Curitiba e Região Metropolitana, com diagnóstico gratuito pelo WhatsApp
 - [Cancelas e Catracas](https://intelsecsul.com.br/servicos/cancelas-e-catracas/): controle de fluxo de veículos e pessoas em condomínios, empresas e estacionamentos
+- [Catraca de Acesso](https://intelsecsul.com.br/servicos/cancelas-e-catracas/catracas-de-acesso/): instalação e manutenção de catracas de acesso com cartão, biometria ou reconhecimento facial em Curitiba e Região Metropolitana, com diagnóstico gratuito pelo WhatsApp
+- [Cancela Automática](https://intelsecsul.com.br/servicos/cancelas-e-catracas/cancelas-automaticas/): instalação e manutenção de cancela automática para condomínios, empresas e estacionamentos em Curitiba e Região Metropolitana, com diagnóstico gratuito pelo WhatsApp
 - [Fechaduras Eletrônicas](https://intelsecsul.com.br/servicos/fechaduras-eletronicas/): travamento eletrônico de portas para áreas restritas, integrado ao controle de acesso, incluindo fechaduras eletromagnéticas (eletroímã)
 - [Manutenção de Sistemas de Segurança](https://intelsecsul.com.br/servicos/manutencao/): manutenção preventiva e corretiva de câmeras, alarmes, cercas e demais equipamentos, inclusive instalados por outra empresa
 - [Contrato de Manutenção](https://intelsecsul.com.br/servicos/contrato-de-manutencao/): contrato de manutenção preventiva e corretiva (mão de obra) para câmeras, portões, cerca elétrica, alarmes, controle de acesso, interfones, portas automáticas, cancelas e catracas, com visitas trimestrais, atendimento em até 48 horas úteis e emergência em até 12 horas mediante disponibilidade e taxa.
+- [Produtos Intelbras: Instalação e Manutenção](https://intelsecsul.com.br/marcas/intelbras/): instalação e manutenção de produtos Intelbras (câmeras, alarmes, cerca elétrica, interfones, fechaduras), por empresa independente, com diagnóstico gratuito pelo WhatsApp.
 
 ## Serviços por tipo de imóvel
 
 - [Câmeras de segurança residencial](https://intelsecsul.com.br/servicos/cameras-de-seguranca/residencial/): câmeras para casas e apartamentos, com acompanhamento pelo celular
-- [Câmeras de segurança comercial](https://intelsecsul.com.br/servicos/cameras-de-seguranca/comercial/): câmeras para lojas, escritórios e empresas, com monitoramento local e remoto
+- [Câmeras de segurança comercial](https://intelsecsul.com.br/servicos/cameras-de-seguranca/comercial/): câmeras para lojas, escritórios e empresas, com visualização local e pelo celular
 - [Câmeras de segurança para condomínio](https://intelsecsul.com.br/servicos/cameras-de-seguranca/condominio/): CFTV para portaria, garagens e áreas comuns de condomínios
 - [Alarme residencial](https://intelsecsul.com.br/servicos/instalacao-de-alarmes/residencial/): alarmes para casas e apartamentos, com sensores de presença e alertas no celular
 - [Alarme empresarial](https://intelsecsul.com.br/servicos/instalacao-de-alarmes/empresarial/): alarmes para empresas, lojas e galpões, com assistência técnica
@@ -41,7 +53,7 @@ Informações úteis para quem busca uma empresa de segurança eletrônica em Cu
 - [Cerca elétrica para condomínio](https://intelsecsul.com.br/servicos/cerca-eletrica/condominio/): proteção perimetral para condomínios residenciais e comerciais
 - [Controle de acesso por biometria](https://intelsecsul.com.br/servicos/controle-de-acesso/biometria/): leitores biométricos para empresas e condomínios, com gestão de fluxo de pessoas
 - [Controle de acesso por reconhecimento facial](https://intelsecsul.com.br/servicos/controle-de-acesso/reconhecimento-facial/): reconhecimento facial para portarias e recepções, com liberação sem contato
-- [Interfonia para condomínio](https://intelsecsul.com.br/servicos/interfonia/condominio/): interfone e vídeo-porteiro para condomínios, com suporte a portaria remota
+- [Interfonia para condomínio](https://intelsecsul.com.br/servicos/interfonia/condominio/): interfone e vídeo-porteiro para condomínios, com integração à portaria
 
 ## Cidades atendidas
 

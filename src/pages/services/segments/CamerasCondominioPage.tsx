@@ -14,6 +14,40 @@ export const CamerasCondominioPage: React.FC = () => {
         'Acesso remoto para síndico e administradora',
         'Projeto dimensionado para o perímetro do condomínio',
       ]}
+      secoes={[
+        {
+          title: 'Portaria, garagem e áreas comuns',
+          text: 'Em condomínios, as câmeras cobrem portaria, garagens, halls, playground e perímetro. A posição de cada câmera é definida pelo risco de cada área.',
+        },
+        {
+          title: 'Integração com interfonia e controle de acesso',
+          text: 'As câmeras podem trabalhar junto com o videoporteiro e o controle de acesso do condomínio, conforme os equipamentos escolhidos.',
+        },
+      ]}
+      faq={[
+        {
+          question: 'Quem acessa as imagens das câmeras do condomínio?',
+          answer: 'O acesso é definido pelo condomínio, em geral síndico e administradora, com senha própria. Orientamos a configuração.',
+        },
+        {
+          question: 'Dá para ver as câmeras do condomínio pelo celular?',
+          answer: 'Sim, por aplicativo, para os usuários autorizados.',
+        },
+      ]}
+      relatedLinks={[
+        {
+          label: 'Interfonia para condomínios',
+          url: '/servicos/interfonia/condominio/',
+        },
+        {
+          label: 'Controle de acesso',
+          url: '/servicos/controle-de-acesso/',
+        },
+        {
+          label: 'Segurança eletrônica para condomínios',
+          url: '/blog/seguranca-eletronica-para-condominios/',
+        },
+      ]}
       pillarLink={{
         url: '/servicos/cameras-de-seguranca/',
         label: 'Veja todos os detalhes sobre Câmeras de Segurança',

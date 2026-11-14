@@ -5,9 +5,9 @@ export const QuatroBarrasPage: React.FC = () => {
   return (
     <CityPageTemplate
       title="Segurança Eletrônica em Quatro Barras PR: CFTV e Alarme"
-      metaDescription="Instalação de câmeras, alarme monitorado, cerca elétrica e controle de acesso em Quatro Barras. Atendimento residencial e industrial. Peça um orçamento."
+      metaDescription="Instalação de câmeras, alarme, cerca elétrica e controle de acesso em Quatro Barras. Atendimento residencial e industrial. Peça um orçamento."
       h1="Segurança eletrônica em Quatro Barras"
-      introText="A Intelsecsul atende Quatro Barras com instalação e manutenção de câmeras de segurança, alarme monitorado, cerca elétrica e controle de acesso, cobrindo desde bairros residenciais como a Colônia Maria José até a área industrial da cidade, próxima à BR-116. Quatro Barras concentra um polo automotivo importante da Região Metropolitana, o que gera uma demanda relevante por controle de acesso e CFTV para empresas, além dos projetos residenciais."
+      introText="A Intelsecsul atende Quatro Barras com instalação e manutenção de câmeras de segurança, alarme, cerca elétrica e controle de acesso, cobrindo desde bairros residenciais como a Colônia Maria José até a área industrial da cidade, próxima à BR-116. Quatro Barras concentra um polo automotivo importante da Região Metropolitana, o que gera uma demanda relevante por controle de acesso e CFTV para empresas, além dos projetos residenciais."
       servicosDestaque={[
         {
           name: 'Controle de Acesso',
@@ -17,7 +17,7 @@ export const QuatroBarrasPage: React.FC = () => {
         {
           name: 'Câmeras de Segurança',
           slug: 'cameras-de-seguranca',
-          description: 'CFTV de alta definição para monitoramento de frotas, pátios e perímetros industriais e residenciais.',
+          description: 'CFTV de alta definição para cobertura de frotas, pátios e perímetros industriais e residenciais.',
         },
         {
           name: 'Instalação de Alarmes',

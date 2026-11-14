@@ -1,4 +1,4 @@
-export const siteConfig = {
+const baseSiteConfig = {
   name: 'Intelsecsul - Segurança Eletrônica',
   shortName: 'Intelsecsul',
   tagline: 'Segurança Eletrônica e Tecnologia em Curitiba e Região Metropolitana',
@@ -32,4 +32,10 @@ export const siteConfig = {
     'Quatro Barras',
     'Campina Grande do Sul',
   ],
+};
+
+export const siteConfig = {
+  ...baseSiteConfig,
+  // Adicione aqui os perfis de Instagram e Facebook da empresa, quando houver
+  sameAs: [baseSiteConfig.googleReviewsUrl],
 };
