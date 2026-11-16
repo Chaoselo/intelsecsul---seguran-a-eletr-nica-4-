@@ -120,7 +120,7 @@ export const CamerasManutencaoPage: React.FC = () => {
         },
         {
           title: 'Atendimento de emergência',
-          description: 'Em Curitiba e Região Metropolitana, mediante disponibilidade técnica e taxa.',
+          description: 'Clientes com contrato de manutenção contam com atendimento emergencial em até 12 horas, mediante disponibilidade técnica e taxa.',
         },
         {
           title: 'Garantia de 3 meses nos serviços',

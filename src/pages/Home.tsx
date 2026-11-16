@@ -24,6 +24,19 @@ import { useDocumentMeta, LOCAL_BUSINESS_SCHEMA } from '../hooks/useDocumentMeta
 import { GoogleReviewsSection } from '../components/GoogleReviewsSection';
 import { getWhatsAppUrl } from '../utils/whatsapp';
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": FAQ_LIST.map((faq) => ({
+    "@type": "Question",
+    "name": faq.question,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": faq.answer,
+    },
+  })),
+};
+
 export const Home: React.FC = () => {
   const [openFaq, setOpenFaq] = useState<string | null>('faq-1');
 
@@ -32,7 +45,7 @@ export const Home: React.FC = () => {
   useDocumentMeta({
     title: 'Empresa de Segurança Eletrônica em Curitiba | Intelsecsul',
     description: 'Câmeras, alarme, portão eletrônico, cerca elétrica e controle de acesso em Curitiba, Pinhais, São José dos Pinhais e região. Diagnóstico gratuito pelo WhatsApp.',
-    jsonLdSchema: LOCAL_BUSINESS_SCHEMA,
+    jsonLdSchema: [LOCAL_BUSINESS_SCHEMA, faqSchema],
   });
 
   useEffect(() => {

@@ -677,7 +677,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     category: 'Manutenção',
     readTime: '9 min de leitura',
     publishedDate: '2026-09-20',
-    updatedDate: '2026-11-10',
+    updatedDate: '2026-11-14',
     summary: 'Essa é uma das dúvidas mais comuns de quem já tem um sistema de segurança instalado. A resposta curta é: depende do seu perfil de uso, do tamanho do sistema e do nível de criticidade da sua operação. Mas, na grande maioria dos casos, o contrato de manutenção preventiva sai mais barato no longo prazo do que depender só de chamados corretivos emergenciais.',
     intro: 'Essa é uma das dúvidas mais comuns de quem já tem um sistema de segurança instalado — seja CFTV, alarme, cerca elétrica, controle de acesso ou portão eletrônico. A resposta curta é: depende do seu perfil de uso, do tamanho do sistema e do nível de criticidade da sua operação. Mas a resposta longa — e útil — é que, na grande maioria dos casos, o contrato de manutenção preventiva sai mais barato no longo prazo do que depender exclusivamente de chamados corretivos emergenciais. Isso porque a manutenção preventiva identifica e corrige falhas antes que elas se tornem problemas graves.',
     sections: [
@@ -731,8 +731,8 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
         content: (
           <div className="space-y-4">
             <p>Os valores variam conforme o tamanho do sistema, a quantidade de equipamentos e a frequência das visitas. Para dar uma referência realista:</p>
-            <p><strong className="text-white">Contrato de manutenção preventiva (CFTV):</strong> em condomínios e empresas, a manutenção preventiva mensal costuma ficar na faixa de R$ 500 a R$ 1.500 para sistemas de pequeno a médio porte (até 16 canais). Para sistemas maiores (32 canais ou mais, múltiplos pontos), os valores podem chegar a R$ 3.000 ou mais por mês, dependendo do escopo.</p>
-            <p><strong className="text-white">Manutenção corretiva avulsa:</strong> uma única visita emergencial para troca de câmera, por exemplo, pode custar entre R$ 400 e R$ 1.200 — dependendo do modelo da câmera, da complexidade da instalação e do horário do chamado. Se o problema for mais grave (placa queimada, HD corrompido, cabeamento rompido), o custo sobe consideravelmente.</p>
+            <p><strong className="text-white">Contrato de manutenção preventiva (CFTV):</strong> em condomínios e empresas, a manutenção preventiva mensal costuma ficar na faixa de R$ 500 a R$ 1.950 para sistemas de pequeno a médio porte (até 16 canais). Para sistemas maiores (32 canais ou mais, múltiplos pontos), os valores podem chegar a R$ 3.900 ou mais por mês, dependendo do escopo. Esses valores são referências de mercado e variam conforme o projeto.</p>
+            <p><strong className="text-white">Manutenção corretiva avulsa:</strong> uma única visita emergencial para troca de câmera, por exemplo, pode custar entre R$ 400 e R$ 1.560 — dependendo do modelo da câmera, da complexidade da instalação e do horário do chamado. Se o problema for mais grave (placa queimada, HD corrompido, cabeamento rompido), o custo sobe consideravelmente. Os valores variam conforme o projeto.</p>
             <p><strong className="text-white">A conta que importa:</strong> no aluguel de câmeras da Intelsecsul, que começa em R$ 249 por mês por ponto de câmera IP (o valor final depende do prazo do contrato), a manutenção preventiva e corretiva e a troca de HD já estão na mensalidade. Você não paga conserto avulso nem fica sem imagem esperando orçamento.</p>
           </div>
         ),
@@ -821,7 +821,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
       },
       {
         question: 'Quanto custa um contrato de manutenção de segurança eletrônica?',
-        answer: 'Depende do tamanho do sistema e da frequência das visitas. Para sistemas de pequeno a médio porte (até 16 canais), a faixa típica é de R$ 500 a R$ 1.500 por mês. Sistemas maiores podem ultrapassar R$ 3.000 mensais.',
+        answer: 'Depende do tamanho do sistema e da frequência das visitas. Para sistemas de pequeno a médio porte (até 16 canais), a faixa típica é de R$ 500 a R$ 1.950 por mês. Sistemas maiores podem ultrapassar R$ 3.900 mensais. Os valores variam conforme o projeto.',
       },
       {
         question: 'Contrato de manutenção cobre a troca de peças?',
@@ -1025,7 +1025,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     category: 'Interfonia',
     readTime: '10 min de leitura',
     publishedDate: '2026-09-22',
-    updatedDate: '2026-11-10',
+    updatedDate: '2026-11-14',
     summary: 'Quando o interfone não toca no apartamento, o problema pode estar em quatro pontos: no aparelho interno, na fonte de alimentação da central, no cabeamento do ramal, ou na própria central do condomínio. A ordem de investigação pode ser padronizada — comece pelo mais simples e avance até a central.',
     intro: 'Quando o interfone não toca no apartamento, o problema pode estar em quatro pontos distintos do sistema: no aparelho interno (fone ou monitor), na fonte de alimentação da central, no cabeamento que liga a central ao seu ramal, ou na própria central de interfonia do condomínio. A boa notícia é que a ordem de investigação pode ser padronizada — e na maioria dos casos, o morador ou o síndico consegue identificar em qual desses quatro pontos está a falha antes mesmo de chamar um técnico. A lógica é simples: comece pelo mais fácil e mais próximo de você, e vá avançando em direção à central.',
     sections: [
@@ -1162,7 +1162,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
       },
       {
         question: 'Quanto custa consertar um interfone que não toca?',
-        answer: 'Depende da causa. Um reparo simples no aparelho (limpeza de contatos, troca de fone) pode custar a partir de R$ 100. Já a substituição da placa fonte da central, quando o problema é coletivo, tem custo médio mais elevado — em condomínios, reparos na central costumam ficar na faixa de R$ 1.000, podendo chegar a R$ 4.500 em casos de substituição de equipamentos.',
+        answer: 'Depende da causa. Um reparo simples no aparelho (limpeza de contatos, troca de fone) pode custar a partir de R$ 100. Já a substituição da placa fonte da central, quando o problema é coletivo, tem custo médio mais elevado — em condomínios, reparos na central costumam ficar na faixa de R$ 1.000, podendo chegar a R$ 5.850 em casos de substituição de equipamentos. Os valores variam conforme o projeto.',
       },
       {
         question: 'O interfone de um apartamento específico não toca. O condomínio é responsável pelo conserto?',
@@ -1509,7 +1509,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     category: 'Câmeras de Segurança',
     readTime: '10 min de leitura',
     publishedDate: '2026-09-28',
-    updatedDate: '2026-11-10',
+    updatedDate: '2026-11-14',
     summary: 'A resposta não está nos metros quadrados da casa, mas na contagem de pontos de acesso e ângulos cegos. Casas térreas simples ficam bem com 3 a 4 câmeras; sobrados, com 5 a 6; condomínios, com 8 a 16 ou mais.',
     intro: 'Quase todo mundo começa pelo caminho inverso: "minha casa tem 150 m², quantas câmeras preciso?". Mas câmera de segurança não cobre metros quadrados — ela cobre pontos de vulnerabilidade. A pergunta certa não é "quantas câmeras", e sim "onde preciso de visão". Cobrir bem com 4 câmeras certas vale mais do que 8 mal posicionadas apontando para o mesmo lugar.',
     sections: [
@@ -1629,7 +1629,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
                 </tbody>
               </table>
             </div>
-            <p>Em Curitiba, a instalação de câmeras CFTV varia entre R$ 180 e R$ 450 por ponto (mão de obra), e kits residenciais com 4 câmeras e DVR ficam entre R$ 1.200 e R$ 2.500. Já o <Link to="/servicos/aluguel-de-cameras-de-seguranca" className="text-white underline hover:text-slate-300">aluguel</Link> começa em R$ 249 por mês por ponto de câmera IP, com instalação e manutenção preventiva e corretiva incluídas, sem desembolso inicial. O valor final depende do prazo do contrato.</p>
+            <p>Em Curitiba, a instalação de câmeras CFTV varia entre R$ 180 e R$ 585 por ponto (mão de obra), e kits residenciais com 4 câmeras e DVR ficam entre R$ 1.200 e R$ 3.250. Esses valores são referências e variam conforme o projeto. Já o <Link to="/servicos/aluguel-de-cameras-de-seguranca" className="text-white underline hover:text-slate-300">aluguel</Link> começa em R$ 249 por mês por ponto de câmera IP, com instalação e manutenção preventiva e corretiva incluídas, sem desembolso inicial. O valor final depende do prazo do contrato.</p>
             <p>A Intelsecsul trabalha com <Link to="/servicos/cameras-de-seguranca" className="text-white underline hover:text-slate-300">venda</Link> e aluguel de câmeras de segurança. Na visita técnica, avaliamos o seu imóvel, calculamos a quantidade ideal de pontos e apresentamos as duas opções para você decidir qual faz mais sentido para o seu perfil.</p>
           </div>
         ),
@@ -1714,7 +1714,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     category: 'Portão Eletrônico',
     readTime: '10 min de leitura',
     publishedDate: '2026-09-28',
-    updatedDate: '2026-11-10',
+    updatedDate: '2026-11-14',
     summary: 'Ruído normal é constante e moderado. Quando o som muda, aumenta ou aparece um ruído novo, o portão está comunicando algo. Rangido geralmente é falta de lubrificação; estalo seco é peça desgastada; ronco forte é esforço excessivo; zumbido agudo é problema interno no motor.',
     intro: 'Todo portão eletrônico (ou portão automático) faz algum ruído ao operar — o som do motor, o deslizamento da cremalheira, o encaixe do fim de curso. Ruído normal é constante, moderado e sem variações bruscas. Quando o som muda, aumenta de intensidade ou aparece um ruído novo, o portão está comunicando alguma coisa. Na maioria dos casos, um barulho anormal tem origem em um desajuste mecânico ou de infraestrutura — não em um defeito no motor. O trilho desnivelado, por exemplo, é apontado por instaladores com mais de 20 anos de experiência como a principal causa de sobrecarga e queima de motores: segundo um serralheiro entrevistado pelo Olhar Digital, 7 em cada 10 motores queimam pelo mesmo erro de nivelamento do trilho.',
     sections: [
@@ -1934,7 +1934,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
       },
       {
         question: 'Quanto custa consertar um portão eletrônico que está fazendo barulho?',
-        answer: 'Depende da causa. Uma visita de lubrificação e ajuste preventivo em Curitiba começa a partir de R$ 150,00 para serviços simples. Se envolver substituição de roldanas, engrenagens ou rolamentos, o custo varia conforme a peça. Se o motor já estiver comprometido, o reparo é mais caro.',
+        answer: 'Depende da causa. Uma visita de lubrificação e ajuste preventivo em Curitiba começa a partir de R$ 150,00 para serviços simples. Se envolver substituição de roldanas, engrenagens ou rolamentos, o custo varia conforme a peça. Se o motor já estiver comprometido, o reparo é mais caro. Os valores variam conforme o projeto.',
       },
       {
         question: 'O barulho pode ser sinal de que o motor vai queimar?',
@@ -1967,7 +1967,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     category: 'Controle de Acesso',
     readTime: '12 min de leitura',
     publishedDate: '2026-09-30',
-    updatedDate: '2026-11-10',
+    updatedDate: '2026-11-14',
     summary: 'A escolha do controle de acesso não é sobre eleger uma tecnologia superior — é sobre entender qual credencial faz sentido para o seu contexto, considerando fluxo de pessoas, nível de segurança, orçamento e obrigações de privacidade.',
     intro: 'A pergunta "qual é melhor, biometria ou cartão RFID?" é, quase sempre, a pergunta errada. A escolha do controle de acesso não é sobre eleger uma tecnologia superior — é sobre entender qual credencial faz sentido para o seu contexto, considerando o fluxo de pessoas, o nível de segurança exigido, as condições do ambiente, o orçamento disponível e as obrigações legais de privacidade. Biometria digital autentica pela impressão digital — a credencial é o próprio corpo. Cartão RFID autentica por proximidade — é a tecnologia mais difundida em prédios comerciais. Reconhecimento facial autentica pelo mapeamento do rosto, sem contato — a experiência mais fluida, mas que exige cuidados maiores com privacidade.',
     sections: [
@@ -2039,9 +2039,9 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
         h2: '4. Custo de implantação e operação',
         content: (
           <div className="space-y-4">
-            <p>O RFID é o mais barato das três tecnologias. Cartões avulsos custam entre US$ 2 e US$ 5 cada (aproximadamente R$ 10 a R$ 25), e os leitores são maduros, amplamente disponíveis e de baixo custo.</p>
-            <p>Biometria digital tem custo inicial intermediário. Leitores biométricos de entrada no mercado brasileiro começam em torno de R$ 379 a R$ 709 (modelos de mesa ou embutidos), enquanto leitores de maior capacidade podem chegar a R$ 1.280 ou mais.</p>
-            <p>Reconhecimento facial tem o maior custo inicial — espera-se US$ 200 a US$ 500 por dispositivo (aproximadamente R$ 1.000 a R$ 2.500) em modelos empresariais, mais a infraestrutura de rede e o backend de armazenamento de templates faciais.</p>
+            <p>O RFID é o mais barato das três tecnologias. Cartões avulsos custam entre US$ 2 e US$ 6,50 cada (aproximadamente R$ 10 a R$ 32), e os leitores são maduros, amplamente disponíveis e de baixo custo.</p>
+            <p>Biometria digital tem custo inicial intermediário. Leitores biométricos de entrada no mercado brasileiro começam em torno de R$ 379 a R$ 922 (modelos de mesa ou embutidos), enquanto leitores de maior capacidade podem chegar a R$ 1.664 ou mais.</p>
+            <p>Reconhecimento facial tem o maior custo inicial — espera-se US$ 200 a US$ 650 por dispositivo (aproximadamente R$ 1.000 a R$ 3.250) em modelos empresariais, mais a infraestrutura de rede e o backend de armazenamento de templates faciais.</p>
             <div className="overflow-x-auto -mx-4 sm:mx-0">
               <table className="w-full text-sm border-collapse min-w-[560px]">
                 <thead>
@@ -2053,12 +2053,13 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
                   </tr>
                 </thead>
                 <tbody className="text-slate-300">
-                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">RFID</td><td className="p-3">Baixo (R$ 100-500)</td><td className="p-3">R$ 10-25 por cartão</td><td className="p-3">Reposição de cartões perdidos</td></tr>
-                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Biometria digital</td><td className="p-3">Médio (R$ 380-1.300)</td><td className="p-3">Zero (credencial = pessoa)</td><td className="p-3">Cadastro inicial, manutenção</td></tr>
-                  <tr><td className="p-3 font-semibold text-white">Reconhecimento facial</td><td className="p-3">Alto (R$ 1.000-2.500+)</td><td className="p-3">Zero (credencial = rosto)</td><td className="p-3">Infraestrutura, conformidade</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">RFID</td><td className="p-3">Baixo (R$ 100-650)</td><td className="p-3">R$ 10-32 por cartão</td><td className="p-3">Reposição de cartões perdidos</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Biometria digital</td><td className="p-3">Médio (R$ 380-1.690)</td><td className="p-3">Zero (credencial = pessoa)</td><td className="p-3">Cadastro inicial, manutenção</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Reconhecimento facial</td><td className="p-3">Alto (R$ 1.000-3.250+)</td><td className="p-3">Zero (credencial = rosto)</td><td className="p-3">Infraestrutura, conformidade</td></tr>
                 </tbody>
               </table>
             </div>
+            <p>Os valores são referências de mercado e variam conforme o projeto, o fornecedor e a infraestrutura necessária.</p>
           </div>
         ),
       },
@@ -2224,7 +2225,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     category: 'Locação',
     readTime: '11 min de leitura',
     publishedDate: '2026-09-26',
-    updatedDate: '2026-11-10',
+    updatedDate: '2026-11-14',
     summary: 'A decisão entre comprar e alugar câmeras de segurança depende do tempo de uso, do capital disponível e da gestão da manutenção. Compare custos, prazos de contrato e veja qual opção faz mais sentido para o seu projeto.',
     intro: 'A decisão entre comprar e alugar um sistema de câmeras de segurança depende principalmente do tempo de uso pretendido, da disponibilidade de capital e de quem vai cuidar da manutenção. Enquanto a compra exige investimento inicial para aquisição dos aparelhos e deixa a manutenção sob responsabilidade do proprietário, o aluguel de câmeras IP começa a partir de R$ 249 por mês por ponto, sem investimento inicial, com instalação, manutenção preventiva, corretiva e troca de HD incluídas na mensalidade. A escolha ideal varia conforme as necessidades de cada imóvel ou empresa.',
     sections: [
@@ -2233,8 +2234,8 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
         content: (
           <div className="space-y-4">
             <h3 className="text-lg sm:text-xl font-bold text-white">Compra</h3>
-            <p>A compra exige desembolso imediato de todo o valor do sistema. Para uma residência com 4 câmeras, um kit CFTV completo (DVR + câmeras + HD + cabos + fonte) custa entre R$ 1.200 e R$ 2.500. A isso soma-se a mão de obra de instalação, que em Curitiba varia entre R$ 180 e R$ 450 por ponto — ou seja, mais R$ 720 a R$ 1.800 para 4 câmeras.</p>
-            <p>O investimento total para um sistema residencial de 4 câmeras fica, portanto, entre R$ 1.920 e R$ 4.300. Para sistemas comerciais maiores (8 a 16 câmeras), o valor pode ultrapassar R$ 10.000 antes da primeira imagem gravada. Se você ainda não sabe quantas câmeras precisa, vale conferir nosso <Link to="/blog/quantas-cameras-de-seguranca-preciso-para-minha-casa" className="text-white underline hover:text-slate-300">guia de cálculo de câmeras por imóvel</Link> antes de fechar qualquer orçamento.</p>
+            <p>A compra exige desembolso imediato de todo o valor do sistema. Para uma residência com 4 câmeras, um kit CFTV completo (DVR + câmeras + HD + cabos + fonte) custa entre R$ 1.200 e R$ 3.250. A isso soma-se a mão de obra de instalação, que em Curitiba varia entre R$ 180 e R$ 585 por ponto — ou seja, mais R$ 720 a R$ 2.340 para 4 câmeras. Os valores são referências e variam conforme o projeto.</p>
+            <p>O investimento total para um sistema residencial de 4 câmeras fica, portanto, entre R$ 1.920 e R$ 5.590. Para sistemas comerciais maiores (8 a 16 câmeras), o valor pode ultrapassar R$ 13.000 antes da primeira imagem gravada. Se você ainda não sabe quantas câmeras precisa, vale conferir nosso <Link to="/blog/quantas-cameras-de-seguranca-preciso-para-minha-casa" className="text-white underline hover:text-slate-300">guia de cálculo de câmeras por imóvel</Link> antes de fechar qualquer orçamento. Os valores são referências e variam conforme o projeto.</p>
             <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Aluguel</h3>
             <p>O aluguel elimina o investimento inicial (CAPEX). Na Intelsecsul, a mensalidade para câmeras de segurança IP começa em R$ 249 por mês por ponto de câmera IP, sem taxa de instalação. O valor final depende do prazo do contrato (6, 12, 24 ou 36 meses) e da infraestrutura necessária para o imóvel. O valor exato é definido após o diagnóstico gratuito pelo WhatsApp e a solicitação de orçamento.</p>
             <p>Essa mensalidade inclui todos os equipamentos do sistema (câmeras, NVR, HD e switch PoE), instalação profissional, manutenção preventiva, manutenção corretiva, troca de HD e acesso pelo celular e pelo computador.</p>
@@ -2249,7 +2250,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
             <h3 className="text-lg sm:text-xl font-bold text-white">Compra</h3>
             <p>Além do investimento inicial, a compra carrega custos operacionais que aparecem ao longo dos anos:</p>
             <ul className="space-y-2 list-disc list-inside">
-              <li><strong className="text-white">Manutenção corretiva:</strong> cada chamado técnico é pago à parte. Uma troca de câmera avulsa pode custar entre R$ 400 e R$ 1.200.</li>
+              <li><strong className="text-white">Manutenção corretiva:</strong> cada chamado técnico é pago à parte. Uma troca de câmera avulsa pode custar entre R$ 400 e R$ 1.560.</li>
               <li><strong className="text-white">Substituição de HD:</strong> o disco rígido de gravação tem vida útil limitada e costuma necessitar de troca ao longo dos anos.</li>
               <li><strong className="text-white">Peças de desgaste:</strong> fontes, conectores e cabeamento exigem substituições pontuais com custo de mão de obra e peças.</li>
             </ul>
@@ -2400,7 +2401,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     category: 'Portas Automáticas',
     readTime: '12 min de leitura',
     publishedDate: '2026-10-01',
-    updatedDate: '2026-11-10',
+    updatedDate: '2026-11-14',
     summary: 'A escolha entre porta de correr e porta giratória envolve acessibilidade, fluxo, segurança e conformidade com a NBR 9050. A porta de correr é mais versátil e acessível; a giratória oferece isolamento superior, mas nunca pode ser a entrada única de um estabelecimento acessível.',
     intro: 'A escolha entre uma porta automática de correr e uma porta giratória não é uma questão de preferência estética — é uma decisão técnica que envolve acessibilidade, fluxo de pessoas, segurança e conformidade com a NBR 9050. A NBR 9050:2020 é clara: em portas giratórias, é obrigatória a existência de uma entrada alternativa acessível para cadeirantes, pessoas com mobilidade reduzida e usuários de dispositivos de rodas. Em portas de correr, o vão livre de 0,80 m deve ser garantido quando a porta está aberta. Isso significa que a porta giratória nunca pode ser a única entrada de um estabelecimento que precisa ser acessível — para muitos comércios e clínicas, essa exigência já elimina a giratória como opção viável.',
     sections: [
@@ -2516,7 +2517,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
           <div className="space-y-4">
             <p>Porta de correr: manutenção relativamente simples — limpeza do trilho, verificação da correia ou corrente, lubrificação de roletes e rolamentos, teste dos sensores. A cada 3-6 meses mantém o sistema confiável. Se o seu sistema já apresenta sintomas de falha, vale conferir nosso guia de <Link to="/blog/porta-automatica-nao-abre-causas-sensor-alimentacao-mecanismo" className="text-white underline hover:text-slate-300">causas de porta automática que não abre</Link>.</p>
             <p>Porta giratória: manutenção mais complexa e cara — verificação de sensores EN 16005, calibração de velocidade, afinação de bordas de segurança, controle de sistemas de bloqueio eletromagnético, avaliação do motor. Intervalo mínimo recomendado: uma vez ao ano, mais em alto fluxo.</p>
-            <p><strong className="text-white">Custo:</strong> uma porta de correr automática de vidro (deslizante simples, 3 m, 2 folhas, com instalação) parte de R$ 7.600. Uma porta giratória automática de aço inoxidável e vidro, com 2,40 m de altura, tem custo direto estimado em R$ 72.112,98, com custo de manutenção decenal de R$ 19.550,98 nos primeiros 10 anos — a giratória pode custar até 10 vezes mais que uma porta de correr equivalente.</p>
+            <p><strong className="text-white">Custo:</strong> uma porta de correr automática de vidro (deslizante simples, 3 m, 2 folhas, com instalação) parte de R$ 7.600. Uma porta giratória automática de aço inoxidável e vidro, com 2,40 m de altura, tem custo direto estimado em R$ 72.112,98, com custo de manutenção decenal de R$ 19.550,98 nos primeiros 10 anos — a giratória pode custar até 10 vezes mais que uma porta de correr equivalente. Os valores são referências de mercado e variam conforme o projeto.</p>
             <div className="overflow-x-auto -mx-4 sm:mx-0">
               <table className="w-full text-sm border-collapse min-w-[560px]">
                 <thead>
@@ -2621,7 +2622,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
       },
       {
         question: 'Quanto custa uma porta automática de correr para comércio?',
-        answer: 'Uma porta de correr automática de vidro (deslizante simples, 3 m, 2 folhas, com instalação) parte de R$ 7.600, conforme referência de mercado. Modelos telescópicos, herméticos ou com controle de acesso integrado têm custo superior. O prazo médio de instalação é de 15 dias úteis.',
+        answer: 'Uma porta de correr automática de vidro (deslizante simples, 3 m, 2 folhas, com instalação) parte de R$ 7.600, conforme referência de mercado. Modelos telescópicos, herméticos ou com controle de acesso integrado têm custo superior. O prazo médio de instalação é de 15 dias úteis. Os valores variam conforme o projeto.',
       },
       {
         question: 'Porta giratória precisa de manutenção com que frequência?',
@@ -2654,7 +2655,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     category: 'Cancelas e Catracas',
     readTime: '11 min de leitura',
     publishedDate: '2026-10-01',
-    updatedDate: '2026-11-10',
+    updatedDate: '2026-11-14',
     summary: 'Fila na portaria não é falta de sorte — é projeto mal dimensionado. O dimensionamento correto parte de três variáveis: volume de veículos no pico, tempo de ciclo de identificação e capacidade de ciclos por hora da cancela.',
     intro: 'Fila na portaria não é falta de sorte — é projeto mal dimensionado. Quando a cancela automática é escolhida pelo preço ou pelo modelo mais vendido, sem considerar o volume real de veículos, os horários de pico, a tecnologia de identificação e o layout da pista, o resultado aparece rapidamente: congestionamento na entrada, atrasos na saída, moradores irritados e sensação de insegurança. O dimensionamento correto parte de uma pergunta simples: quantos veículos precisam passar por aquela pista no horário mais crítico? A partir daí, calcula-se o tempo de ciclo e verifica-se se uma pista é suficiente ou se o projeto precisa de duas ou mais cancelas por sentido.',
     sections: [
@@ -2819,7 +2820,7 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
       },
       {
         question: 'Quanto custa instalar uma cancela automática em Curitiba?',
-        answer: 'Varia conforme o modelo, a tecnologia de identificação e a infraestrutura necessária. Uma cancela de alto fluxo com bateria e sinalização pode custar a partir de R$ 5.980 (equipamento), com instalação à parte. Projetos completos (cancela + tag + LPR + software) têm custo maior.',
+        answer: 'Varia conforme o modelo, a tecnologia de identificação e a infraestrutura necessária. Uma cancela de alto fluxo com bateria e sinalização pode custar a partir de R$ 5.980 (equipamento), com instalação à parte. Projetos completos (cancela + tag + LPR + software) têm custo maior. Os valores variam conforme o projeto.',
       },
     ],
     internalLink: {
@@ -6102,6 +6103,1421 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
     ctaFinal: {
       title: 'Seu portão ficou aberto ou travado após uma queda de energia? Precisa de ajuda para liberar com segurança?',
       text: 'A Intelsecsul realiza diagnóstico e manutenção de portões automáticos em Curitiba e Região Metropolitana, com avaliação no local e orçamento claro antes de qualquer intervenção.',
+      buttonText: 'Falar no WhatsApp agora',
+    },
+  },
+  {
+    id: 'manutencao-de-portao-eletronico-frequencia-e-o-que-inclui',
+    slug: 'manutencao-de-portao-eletronico-frequencia-e-o-que-inclui',
+    title: 'Manutenção de Portão Eletrônico: Frequência e o Que Inclui',
+    metaTitle: 'Manutenção de Portão Eletrônico: Frequência e o Que Inclui',
+    metaDescription: 'De quanto em quanto tempo fazer a manutenção do portão eletrônico? Veja o que inclui a revisão preventiva e os sinais de que já passou da hora.',
+    h1: 'Com que frequência fazer a manutenção do portão eletrônico?',
+    category: 'Portão Eletrônico',
+    readTime: '9 min de leitura',
+    publishedDate: '2026-11-14',
+    summary: 'O portão eletrônico precisa de revisão preventiva periódica: como regra prática, a cada 3 a 6 meses, conforme o uso. Veja a tabela de frequência, o que a revisão inclui em cada parte do portão, o que você pode conferir sozinho e os sinais de que já passou da hora.',
+    keywords: [
+      'manutenção de portão eletrônico',
+      'manutenção preventiva de portão',
+      'revisão de portão eletrônico',
+      'quando fazer manutenção no portão',
+      'lubrificação de portão eletrônico',
+    ],
+    intro: 'O ideal é fazer a manutenção preventiva do portão eletrônico a cada 3 a 6 meses, conforme o uso. Portões muito usados, como os de condomínios, comércios e empresas, pedem revisões mais frequentes; portões de casas com pouco uso podem ser revisados a cada seis meses. A revisão inclui lubrificação, ajuste do fim de curso, teste da fotocélula, conferência da placa e dos controles e verificação do alinhamento e das fixações. Em Curitiba e região, a umidade e a chuva aceleram a oxidação de conectores e placas, o que torna a revisão periódica ainda mais importante. Neste guia você vê a frequência ideal por tipo de uso, o que é conferido em cada parte do portão, o que dá para observar sozinho e quando não esperar o prazo.',
+    sections: [
+      {
+        h2: 'Qual a frequência ideal de manutenção do portão eletrônico?',
+        content: (
+          <div className="space-y-4">
+            <p>Não existe um prazo único, porque o desgaste depende de quantas vezes o portão abre e fecha por dia, do peso da folha, do estado da estrutura e do ambiente. Use a tabela como referência prática:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Perfil de uso</th>
+                    <th className="text-left p-3 text-white font-bold">Exemplos</th>
+                    <th className="text-left p-3 text-white font-bold">Frequência sugerida</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Uso leve</td><td className="p-3">Casa com poucas aberturas por dia</td><td className="p-3">A cada 6 meses</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Uso moderado</td><td className="p-3">Garagem muito usada, pequeno comércio</td><td className="p-3">A cada 3 a 6 meses</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Uso intenso</td><td className="p-3">Condomínio, empresa, estacionamento</td><td className="p-3">A cada 3 meses ou menos</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Portão antigo ou com histórico de falhas</td><td className="p-3">Qualquer um dos casos acima</td><td className="p-3">A cada 3 meses e revisão ao primeiro sinal de problema</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Esses prazos são uma referência prática. O técnico pode indicar um intervalo diferente depois de avaliar o seu portão.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white">O que antecipa a necessidade de revisão</h3>
+            <ul className="space-y-2 list-disc list-inside">
+              <li><strong className="text-white">Muitas aberturas por dia:</strong> quanto mais ciclos, mais desgaste em roldanas, engrenagens e motor.</li>
+              <li><strong className="text-white">Folha pesada ou grande:</strong> exige mais do motor e das partes mecânicas.</li>
+              <li><strong className="text-white">Quedas de energia e descargas elétricas:</strong> danificam placas, receptores e fontes.</li>
+              <li><strong className="text-white">Umidade e chuva:</strong> favorecem oxidação em conectores, trilhos e contatos.</li>
+              <li><strong className="text-white">Poeira, terra e folhas:</strong> acumulam no trilho e na cremalheira e aumentam o atrito.</li>
+              <li><strong className="text-white">Instalação sem aterramento adequado:</strong> deixa a eletrônica mais vulnerável a surtos.</li>
+            </ul>
+            <p>O contrato de manutenção da Intelsecsul segue essa lógica, com visitas preventivas trimestrais. Se o portão já deu sinais de problema, não espere o prazo.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que inclui a manutenção preventiva de um portão eletrônico?',
+        content: (
+          <div className="space-y-4">
+            <p>Uma revisão completa passa por três frentes: mecânica, elétrica e segurança. Cada item é conferido e testado, e o técnico indica o que precisa de ajuste ou troca.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white">Parte mecânica</h3>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Lubrificação de roldanas, dobradiças, rolamentos e demais partes móveis, com o produto adequado a cada peça. Graxa em excesso ou o produto errado atraem poeira e pioram o atrito.</li>
+              <li>Conferência de trilhos, cremalheira, engrenagens, correntes ou correias, e do alinhamento da folha.</li>
+              <li>Verificação de roldanas e guias, para ver se há desgaste, folga ou ruído.</li>
+              <li>Aperto de parafusos e fixações do motor, dos suportes e das hastes.</li>
+              <li>Verificação de molas e contrapesos em portões basculantes, sem ajustes improvisados.</li>
+            </ul>
+            <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Parte elétrica e eletrônica</h3>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Teste da placa (central) e dos comandos.</li>
+              <li>Verificação do fim de curso e do percurso memorizado.</li>
+              <li>Conferência de fiação, emendas e conectores, com atenção a sinais de umidade e oxidação.</li>
+              <li>Teste do receptor e dos controles remotos, incluindo pilhas e cadastro.</li>
+              <li>Verificação da bateria ou do nobreak, quando houver.</li>
+              <li>Conferência do aterramento e da proteção contra surtos, quando existirem.</li>
+            </ul>
+            <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Segurança</h3>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Teste da fotocélula (alinhamento e limpeza).</li>
+              <li>Teste da reversão do portão ao encontrar um obstáculo.</li>
+              <li>Teste do destravamento manual, que será necessário numa queda de energia.</li>
+              <li>Conferência da sinaleira (luz de aviso), quando houver.</li>
+            </ul>
+            <p>Dependendo do que a revisão encontrar, o técnico indica as peças que precisam ser trocadas. Nada deve ser trocado sem avisar você antes.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como é uma visita de manutenção, passo a passo?',
+        content: (
+          <div className="space-y-4">
+            <ol className="space-y-2 list-decimal list-inside">
+              <li><strong className="text-white">Conversa inicial:</strong> o técnico pergunta sobre o histórico do portão, ruídos, falhas e mudanças recentes.</li>
+              <li><strong className="text-white">Inspeção visual:</strong> com o portão desenergizado, confere estrutura, trilhos, fixações, fiação e sinais de oxidação.</li>
+              <li><strong className="text-white">Testes de funcionamento:</strong> energiza e observa abertura, fechamento, velocidade, paradas e ruídos.</li>
+              <li><strong className="text-white">Ajustes e lubrificação:</strong> corrige folgas, regula o fim de curso e a sensibilidade, lubrifica e limpa o que for necessário.</li>
+              <li><strong className="text-white">Testes de segurança:</strong> valida fotocélula, reversão e destravamento manual.</li>
+              <li><strong className="text-white">Relatório:</strong> informa o que foi feito, o que está desgastado e o que recomenda trocar.</li>
+            </ol>
+            <p>Peça sempre o relatório do que foi verificado. Ele ajuda a acompanhar o estado do portão ao longo do tempo.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Por que a manutenção importa em Curitiba e região?',
+        content: (
+          <div className="space-y-4">
+            <p>Umidade, chuva frequente e variações de temperatura favorecem a oxidação em conectores, placas e trilhos. Quedas de energia e descargas elétricas também danificam centrais e receptores. Em condomínios e empresas, soma-se o uso intenso, com portões que abrem dezenas de vezes por dia. Uma revisão periódica encontra esses problemas no começo, antes que o portão pare de vez.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que você pode conferir entre uma revisão e outra?',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li><strong className="text-white">Ruídos novos</strong>, como rangido, batida ou zumbido.</li>
+              <li><strong className="text-white">Velocidade:</strong> portão que abre mais devagar ou para antes do fim.</li>
+              <li><strong className="text-white">Fotocélula:</strong> um obstáculo deve fazer o portão parar ou reverter.</li>
+              <li><strong className="text-white">Trilho e área de giro:</strong> mantenha-os livres de pedras, folhas e sujeira.</li>
+              <li><strong className="text-white">Controle remoto:</strong> alcance menor costuma indicar pilha fraca.</li>
+              <li><strong className="text-white">Disjuntor:</strong> se desarma ao acionar o portão, pare e chame um técnico.</li>
+            </ul>
+            <p>Faça essa conferência uma vez por mês. Leva poucos minutos e permite avisar o técnico cedo.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white">O que não fazer</h3>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Não mexa em molas, na placa nem no motor aberto: há risco de acidente e de choque elétrico.</li>
+              <li>Não force o portão com o motor engatado.</li>
+              <li>Não use produtos improvisados na lubrificação. Prefira o indicado pelo fabricante ou pelo técnico.</li>
+              <li>Não ignore ruídos novos, achando que vão passar.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais sinais mostram que a manutenção já passou da hora?',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Barulho metálico ao abrir ou fechar. Veja <Link to="/blog/portao-eletronico-faz-barulho-ajuste-ou-defeito/" className="text-white underline hover:text-slate-300">portão eletrônico faz barulho: ajuste ou defeito</Link>.</li>
+              <li>Portão que para no meio do caminho. Veja <Link to="/blog/portao-eletronico-trava-no-meio-do-caminho-causas/" className="text-white underline hover:text-slate-300">portão eletrônico trava no meio do caminho</Link>.</li>
+              <li>Motor que esquenta ou desliga sozinho.</li>
+              <li>Controle que falha com frequência. Veja <Link to="/blog/controle-remoto-portao-nao-funciona-bateria-codificacao-receptor/" className="text-white underline hover:text-slate-300">controle remoto do portão não funciona</Link>.</li>
+              <li>Portão que reverte sem motivo aparente.</li>
+              <li>Portão que abre ou fecha de forma irregular, torto ou arrastando.</li>
+            </ul>
+            <p>Se o portão já parou por completo, siga o <Link to="/blog/portao-eletronico-nao-funciona-roteiro-antes-de-chamar-o-tecnico/" className="text-white underline hover:text-slate-300">roteiro antes de chamar o técnico</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como a manutenção varia por tipo de portão?',
+        content: (
+          <div className="space-y-4">
+            <h3 className="text-lg sm:text-xl font-bold text-white">Portão deslizante</h3>
+            <p>Dá atenção especial a trilho, roldanas, cremalheira e alinhamento. Sujeira no trilho e roldanas gastas são as causas mais comuns de travamento e barulho.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Portão basculante</h3>
+            <p>Depende do equilíbrio por molas e contrapesos. Qualquer ajuste de mola deve ser feito por técnico, pelo risco de acidente. A revisão confere também braços, articulações e fixações.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Portão pivotante</h3>
+            <p>Exige atenção às dobradiças, ao pistão ou braço do motor e ao alinhamento das folhas. A folga nas dobradiças aparece como portão caído ou que arrasta.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Portão seccionado</h3>
+            <p>Pede revisão de painéis, roldanas, trilhos do teto e molas, com cuidado redobrado com a tensão das molas.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Manutenção preventiva ou corretiva: qual a diferença?',
+        content: (
+          <div className="space-y-4">
+            <p>A preventiva é feita antes do defeito, em datas programadas, e inclui revisão e ajustes. A corretiva conserta um defeito que já parou ou prejudicou o portão. A preventiva costuma evitar paradas inesperadas e prolongar a vida do motor, e a corretiva atende ao que já aconteceu. Veja também <Link to="/blog/contrato-manutencao-ou-chamar-quando-quebra/" className="text-white underline hover:text-slate-300">contrato de manutenção ou chamar quando quebra</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quanto custa a manutenção de portão eletrônico?',
+        content: (
+          <div className="space-y-4">
+            <p>O valor varia conforme o tipo de portão, o estado do equipamento, as peças necessárias e a distância até o local. Em contrato, o custo depende da frequência das visitas e do número de portões. Envie fotos e a descrição do problema pelo WhatsApp para um diagnóstico gratuito; se for preciso ir até o local, consulte a taxa de visita. Depois do diagnóstico, você pode solicitar um orçamento.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como escolher quem faz a manutenção do portão?',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Prefira quem faz o diagnóstico antes de trocar peças.</li>
+              <li>Peça o relatório do que foi verificado.</li>
+              <li>Confirme se há garantia por escrito sobre o serviço e as peças.</li>
+              <li>Pergunte se atende a marca e o modelo do seu motor.</li>
+              <li>Combine o intervalo das visitas preventivas.</li>
+            </ul>
+            <p>Veja o serviço de <Link to="/servicos/portao-automatico/manutencao/" className="text-white underline hover:text-slate-300">manutenção de portão eletrônico</Link> da Intelsecsul e a página sobre <Link to="/servicos/portao-automatico/" className="text-white underline hover:text-slate-300">instalação e automação de portão eletrônico</Link>.</p>
+          </div>
+        ),
+      },
+    ],
+    relatedQuestions: [
+      {
+        question: 'De quanto em quanto tempo devo fazer a manutenção do portão eletrônico?',
+        answer: 'Como regra prática, a cada 3 a 6 meses, conforme o uso. Portões de condomínios e empresas pedem revisões mais frequentes, e portões antigos ou com falhas pedem atenção maior.',
+      },
+      {
+        question: 'A manutenção preventiva evita que o portão quebre?',
+        answer: 'Ela reduz bastante o risco de paradas inesperadas, porque encontra desgaste, folgas e oxidação antes da falha. Não elimina todos os defeitos, mas evita muitos.',
+      },
+      {
+        question: 'Posso lubrificar o portão sozinho?',
+        answer: 'A limpeza e a lubrificação simples de roldanas e trilhos podem ser feitas com o motor desligado no disjuntor e o portão parado, usando o produto indicado pelo fabricante. Na dúvida, deixe para o técnico.',
+      },
+      {
+        question: 'A manutenção preventiva inclui a troca de peças?',
+        answer: 'A revisão em si é de verificação, limpeza, lubrificação e ajustes. Se for preciso trocar uma peça, o técnico avisa antes e você decide.',
+      },
+      {
+        question: 'Quanto tempo dura uma visita de manutenção?',
+        answer: 'Depende do tipo de portão e do estado dele. Uma revisão preventiva costuma ser rápida, e o técnico informa a duração antes de começar.',
+      },
+      {
+        question: 'Vocês fazem manutenção de portão de qualquer marca?',
+        answer: 'Fazemos a manutenção de produtos de diversas marcas, como Intelbras, PPA, Garen e Positivo. Informe a marca e o modelo pelo WhatsApp.',
+      },
+    ],
+    internalLink: {
+      text: 'Seu portão está fazendo barulho, lento ou parando? Peça um diagnóstico gratuito pelo WhatsApp.',
+      url: '/servicos/portao-automatico/manutencao/',
+      linkText: 'Ver manutenção de portão eletrônico',
+    },
+    whatsappMessage: 'Vim do blog e quero agendar a manutenção do meu portão eletrônico',
+    ctaFinal: {
+      title: 'Quer agendar a manutenção do seu portão eletrônico?',
+      text: 'Descreva o portão e o problema pelo WhatsApp e receba um diagnóstico gratuito. Depois, solicite um orçamento.',
+      buttonText: 'Falar no WhatsApp agora',
+    },
+  },
+  {
+    id: 'portao-eletronico-nao-funciona-roteiro-antes-de-chamar-o-tecnico',
+    slug: 'portao-eletronico-nao-funciona-roteiro-antes-de-chamar-o-tecnico',
+    title: 'Portão Eletrônico Não Funciona? Roteiro Antes do Técnico',
+    metaTitle: 'Portão Eletrônico Não Funciona? Roteiro Antes do Técnico',
+    metaDescription: 'Portão eletrônico parou? Siga este roteiro de verificação segura antes de chamar o técnico e veja o que dá para arrumar sem risco.',
+    h1: 'Portão eletrônico parou: o que verificar antes de chamar o técnico',
+    category: 'Portão Eletrônico',
+    readTime: '10 min de leitura',
+    publishedDate: '2026-11-14',
+    summary: 'Antes de chamar o técnico, faça cinco verificações seguras: energia, controle remoto, fotocélula, destravamento e obstáculos. Veja o roteiro passo a passo, a tabela de sintomas e causas, os sinais de perigo e o que informar ao técnico para agilizar o atendimento.',
+    keywords: [
+      'portão eletrônico não funciona',
+      'portão eletrônico parou',
+      'arrumar portão elétrico',
+      'técnico de portão eletrônico',
+      'portão eletrônico não abre',
+      'portão eletrônico não fecha',
+      'conserto de portão eletrônico',
+    ],
+    intro: 'Antes de chamar o técnico, faça cinco verificações seguras, nesta ordem: energia, controle remoto, fotocélula, destravamento do motor e obstáculos no caminho do portão. Em muitos casos o problema é simples, como disjuntor desligado, pilha fraca no controle, sensor sujo ou motor destravado, e se resolve em poucos minutos. Se nada funcionar, ou se houver barulho metálico forte, cheiro de queimado, disjuntor desarmando ou portão torto, pare e chame um técnico de portão eletrônico. Este roteiro vale para portões deslizantes, basculantes e pivotantes, de qualquer marca. Ele reúne o passo a passo, uma tabela de sintomas e causas, os sinais de perigo e a lista do que informar ao técnico para agilizar o atendimento em Curitiba e região. Lembre-se: nunca mexa em molas, na placa ou no motor aberto.',
+    sections: [
+      {
+        h2: 'Resumo rápido: o roteiro em 1 minuto',
+        content: (
+          <div className="space-y-4">
+            <p>Se você está com o portão parado agora, faça nesta ordem:</p>
+            <ol className="space-y-2 list-decimal list-inside">
+              <li><strong className="text-white">Energia:</strong> confira o disjuntor, a tomada, as luzes da central e o nobreak.</li>
+              <li><strong className="text-white">Controle:</strong> teste a botoeira ou outro controle; se só o controle falha, troque a pilha.</li>
+              <li><strong className="text-white">Fotocélula:</strong> limpe as duas lentes e retire qualquer coisa do feixe.</li>
+              <li><strong className="text-white">Destravamento:</strong> veja se o motor não ficou destravado pela liberação manual.</li>
+              <li><strong className="text-white">Caminho:</strong> retire pedras, folhas e objetos do trilho e da área de giro.</li>
+            </ol>
+            <p>Se o portão voltou a funcionar, observe nos próximos dias. Se nada resolveu, vá direto para a seção &ldquo;Quais problemas pedem um técnico na hora?&rdquo; e para o checklist do que informar ao técnico, mais abaixo.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais cuidados de segurança tomar antes de mexer no portão?',
+        content: (
+          <div className="space-y-4">
+            <p>O portão eletrônico combina peso, movimento e eletricidade. Antes de qualquer verificação, siga este checklist:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Mantenha crianças e animais longe da área do portão.</li>
+              <li>Nunca coloque a mão entre a folha, o trilho e o batente.</li>
+              <li>Desligue o disjuntor do portão antes de mexer na fotocélula, no motor ou em qualquer fiação.</li>
+              <li>Não abra a tampa da placa (central) nem toque em fios.</li>
+              <li>Não force o portão enquanto o motor estiver engatado.</li>
+              <li>Não mexa em molas ou contrapesos de portão basculante: elas guardam muita energia.</li>
+              <li>Se o portão estiver pesado, torto ou fora do trilho, não tente levantá-lo sozinho.</li>
+            </ul>
+            <p>Em caso de dúvida em qualquer etapa, pare e peça ajuda. O custo de um acidente é muito maior que o de uma visita técnica.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Passo 1: o portão está recebendo energia?',
+        content: (
+          <div className="space-y-4">
+            <p>A causa mais comum de portão parado é a falta de energia. Antes de suspeitar do motor, confira:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li><strong className="text-white">Disjuntor:</strong> o disjuntor do portão está ligado? Se estiver desarmado, ligue uma vez. Se desarmar de novo ao acionar o portão, pare.</li>
+              <li><strong className="text-white">Tomada e plugue:</strong> quando o motor liga numa tomada, veja se o plugue está firme.</li>
+              <li><strong className="text-white">Luzes da central e da sinaleira:</strong> estando apagadas, falta energia. Ligadas, mas sem funcionamento, o problema é outro.</li>
+              <li><strong className="text-white">Queda de energia na casa:</strong> veja se a falta de luz atinge só o portão ou toda a casa.</li>
+              <li><strong className="text-white">Nobreak ou bateria:</strong> se o portão tem nobreak, veja se está ligado, carregado e sem alarme sonoro.</li>
+            </ul>
+            <p>Em Curitiba e região, quedas de energia e descargas elétricas em dias de tempestade são uma causa frequente de problemas. Depois da volta da energia, alguns portões precisam de alguns segundos antes de voltar a responder. Veja <Link to="/blog/portao-eletronico-ficou-aberto-apos-queda-de-energia-como-operar-com-seguranca/" className="text-white underline hover:text-slate-300">portão eletrônico aberto após queda de energia</Link>.</p>
+            <p><strong className="text-white">Atenção:</strong> se o disjuntor desarma toda vez que o portão é acionado, ou se há cheiro de queimado, isso indica problema elétrico. Deixe desligado e chame um técnico.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Passo 2: o problema é o controle remoto?',
+        content: (
+          <div className="space-y-4">
+            <p>Muitas vezes o portão está bom e o defeito está só no controle. Faça este teste simples:</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white">Teste de diagnóstico</h3>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Aperte o botão da <strong className="text-white">botoeira de parede</strong> (se houver) ou use <strong className="text-white">outro controle</strong>.</li>
+              <li>Se a botoeira ou o outro controle aciona o portão, o motor e a central estão funcionando.</li>
+              <li>Se só um controle falha, o problema está nele (pilha ou cadastro).</li>
+              <li>Se nenhum controle funciona, mas a botoeira sim, suspeite do receptor.</li>
+            </ul>
+            <h3 className="text-lg sm:text-xl font-bold text-white pt-2">O que fazer em cada caso</h3>
+            <ul className="space-y-2 list-disc list-inside">
+              <li><strong className="text-white">Pilha fraca:</strong> troque por pilha nova e teste perto do portão. É a causa mais comum de alcance reduzido.</li>
+              <li><strong className="text-white">Contatos sujos ou botão desgastado:</strong> limpe com cuidado e teste de novo.</li>
+              <li><strong className="text-white">Controle descadastrado:</strong> pode ser preciso recadastrar na central. O procedimento varia conforme o modelo.</li>
+              <li><strong className="text-white">Receptor com defeito ou interferência:</strong> costuma exigir um técnico.</li>
+            </ul>
+            <p>Veja o guia completo em <Link to="/blog/controle-remoto-portao-nao-funciona-bateria-codificacao-receptor/" className="text-white underline hover:text-slate-300">controle remoto do portão não funciona</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Passo 3: a fotocélula está impedindo o portão de fechar?',
+        content: (
+          <div className="space-y-4">
+            <p>A fotocélula é o sensor de segurança que impede o portão de fechar sobre pessoas, animais ou veículos. Quando está suja, desalinhada ou com algo no caminho do feixe, o portão <strong className="text-white">não fecha</strong>, <strong className="text-white">fecha e volta</strong> ou <strong className="text-white">abre e não deixa fechar</strong>. A central entende que há um obstáculo.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white">Checklist da fotocélula</h3>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Desligue o disjuntor antes de mexer no aparelho.</li>
+              <li>Limpe as duas lentes com pano macio e seco. Evite produtos químicos.</li>
+              <li>Retire folhas, teias de aranha, plantas ou objetos que estejam no feixe.</li>
+              <li>Confira se as duas peças continuam apontadas uma para a outra.</li>
+              <li>Veja se não há fio solto, cano de água ou vegetação balançando na frente.</li>
+              <li>Religue o disjuntor e teste o fechamento.</li>
+            </ul>
+            <p>Sol baixo, chuva forte e neblina também podem interferir em alguns modelos. Se o problema acontece só em certos horários, anote e informe ao técnico. Veja também <Link to="/blog/portao-eletronico-nao-abre-ou-nao-fecha/" className="text-white underline hover:text-slate-300">portão eletrônico não abre ou não fecha</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Passo 4: o motor está destravado?',
+        content: (
+          <div className="space-y-4">
+            <p>Todo portão eletrônico tem um sistema de <strong className="text-white">liberação manual</strong>, para abrir o portão na falta de energia. Se o motor está destravado, você ouve o zumbido, mas o portão não se move, ou o portão se move livremente na mão.</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Confira se a chave ou a alavanca de liberação ficou na posição &ldquo;manual&rdquo;.</li>
+              <li>Reacople <strong className="text-white">somente conforme o manual do seu modelo</strong>, com o disjuntor desligado.</li>
+              <li>Nunca force a alavanca nem use ferramentas improvisadas.</li>
+              <li>Depois de reacoplar, mova o portão com cuidado até o ponto de engate e religue a energia.</li>
+            </ul>
+            <p>Se o portão não volta a engatar, ou se a alavanca não gira, não force: chame um técnico. Veja <Link to="/blog/portao-eletronico-ficou-aberto-apos-queda-de-energia-como-operar-com-seguranca/" className="text-white underline hover:text-slate-300">portão eletrônico aberto após queda de energia</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Passo 5: há algo no caminho do portão?',
+        content: (
+          <div className="space-y-4">
+            <p>Confira o trilho, a cremalheira e a área de giro. Os bloqueios mais comuns são:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Pedras, terra, folhas e lixo no trilho.</li>
+              <li>Objetos ou veículo parado no caminho.</li>
+              <li>Raiz, vegetação ou grama invadindo a área.</li>
+              <li>Portão torto, caído ou fora do trilho.</li>
+              <li>Roldana travada, que impede o deslizamento.</li>
+            </ul>
+            <p>Retire o que estiver à vista, sem colocar a mão entre a folha e o batente. Se o portão estiver torto, fora do trilho ou travando no mesmo ponto, <strong className="text-white">não force</strong>: isso pode quebrar roldanas, engrenagem ou o próprio motor. Veja <Link to="/blog/portao-eletronico-trava-no-meio-do-caminho-causas/" className="text-white underline hover:text-slate-300">portão que trava no meio do caminho</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Tabela de sintomas: causa provável e o que fazer',
+        content: (
+          <div className="space-y-4">
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Sintoma</th>
+                    <th className="text-left p-3 text-white font-bold">Causas prováveis</th>
+                    <th className="text-left p-3 text-white font-bold">O que verificar</th>
+                    <th className="text-left p-3 text-white font-bold">Resolve sozinho?</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Nada acontece ao apertar o controle</td><td className="p-3">Falta de energia, disjuntor desligado, central sem alimentação</td><td className="p-3">Disjuntor, tomada, luzes da central, nobreak</td><td className="p-3">Sim, se for só o disjuntor</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Só o controle falha</td><td className="p-3">Pilha fraca, controle descadastrado</td><td className="p-3">Trocar pilha, testar outro controle ou a botoeira</td><td className="p-3">Sim</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Motor zumbe e o portão não se move</td><td className="p-3">Motor destravado, engrenagem danificada</td><td className="p-3">Liberação manual, folga na cremalheira</td><td className="p-3">Só o reacoplamento</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Portão fecha e volta</td><td className="p-3">Fotocélula suja, desalinhada ou bloqueada</td><td className="p-3">Limpar lentes, retirar obstáculos, alinhar</td><td className="p-3">Sim, na limpeza e na retirada</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Portão para no meio do caminho</td><td className="p-3">Obstáculo, trilho sujo, roldana travada, ajuste do fim de curso</td><td className="p-3">Trilho, roldanas, ajuste de curso</td><td className="p-3">Só a limpeza do trilho</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Barulho metálico ou rangido</td><td className="p-3">Falta de lubrificação, roldana ou engrenagem gasta</td><td className="p-3">Peças móveis e fixações</td><td className="p-3">Não, avalie com técnico</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Disjuntor desarma ao acionar</td><td className="p-3">Curto, motor ou placa com defeito</td><td className="p-3">Nada: mantenha desligado</td><td className="p-3">Não</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Portão abre ou fecha sozinho</td><td className="p-3">Falha na placa, controle com botão preso, interferência</td><td className="p-3">Controles, receptor</td><td className="p-3">Não, chame técnico</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais problemas pedem um técnico na hora?',
+        content: (
+          <div className="space-y-4">
+            <p>Alguns sinais indicam risco de acidente ou de dano maior. Nesses casos, <strong className="text-white">não tente consertar</strong> e deixe o portão desligado até o atendimento.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Sinal</th>
+                    <th className="text-left p-3 text-white font-bold">Por que é um alerta</th>
+                    <th className="text-left p-3 text-white font-bold">O que fazer agora</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Cheiro de queimado, fumaça ou motor muito quente</td><td className="p-3">Risco de curto-circuito ou incêndio</td><td className="p-3">Desligue o disjuntor e chame um técnico</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Disjuntor que desarma ao acionar o portão</td><td className="p-3">Problema elétrico no motor, na placa ou na fiação</td><td className="p-3">Mantenha desligado e chame um técnico</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Barulho metálico forte, batidas ou rangido contínuo</td><td className="p-3">Peça quebrada ou desgaste avançado</td><td className="p-3">Pare de usar o portão automático e chame um técnico</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Portão torto, caído ou fora do trilho</td><td className="p-3">Risco de queda da folha</td><td className="p-3">Afaste pessoas e chame um técnico</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Molas ou contrapesos soltos ou rompidos (basculante)</td><td className="p-3">Risco de acidente grave</td><td className="p-3">Não toque, isole a área e chame um técnico</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Portão que abre ou fecha sozinho</td><td className="p-3">Falha na central ou no receptor</td><td className="p-3">Desligue o disjuntor e chame um técnico</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Placa (central) queimada ou que não liga</td><td className="p-3">Dano eletrônico</td><td className="p-3">Não troque sozinho e chame um técnico</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Veja também <Link to="/blog/portao-eletronico-faz-barulho-ajuste-ou-defeito/" className="text-white underline hover:text-slate-300">portão eletrônico faz barulho: ajuste ou defeito</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Dá para arrumar portão elétrico sozinho?',
+        content: (
+          <div className="space-y-4">
+            <p>Algumas verificações simples são seguras. Outras envolvem risco de choque e de acidente. Use a tabela como guia:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Você pode fazer</th>
+                    <th className="text-left p-3 text-white font-bold">Deixe com o técnico</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3">Ligar o disjuntor uma vez e conferir as luzes da central</td><td className="p-3">Abrir a placa, trocar fusíveis ou mexer em fios</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3">Trocar a pilha do controle remoto</td><td className="p-3">Cadastrar controles na central, se o manual não for claro</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3">Limpar as lentes da fotocélula</td><td className="p-3">Realinhar ou trocar a fotocélula e regular a sensibilidade</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3">Retirar objetos e sujeira do trilho</td><td className="p-3">Ajustar o fim de curso, a cremalheira e a engrenagem</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3">Reacoplar o motor conforme o manual</td><td className="p-3">Mexer em molas, contrapesos e dobradiças pesadas</td></tr>
+                  <tr><td className="p-3">Observar e anotar os sintomas</td><td className="p-3">Trocar motor, placa ou receptor</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Em resumo: limpeza, pilha e conferência visual são seguras; qualquer coisa que envolva a parte elétrica interna, molas ou o motor aberto pede um <Link to="/servicos/portao-automatico/manutencao/" className="text-white underline hover:text-slate-300">técnico de portão eletrônico</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que informar ao técnico para agilizar o atendimento?',
+        content: (
+          <div className="space-y-4">
+            <p>Quanto mais claro for o relato, mais rápido sai o diagnóstico, e muitas vezes ele pode ser feito antes da visita, pelo WhatsApp. Reúna estas informações:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li><strong className="text-white">Tipo do portão:</strong> deslizante, basculante, pivotante ou seccionado.</li>
+              <li><strong className="text-white">Marca e modelo do motor ou da central</strong>, se estiverem visíveis na etiqueta.</li>
+              <li><strong className="text-white">O sintoma exato:</strong> não liga, zumbe, fecha e volta, para no meio, faz barulho.</li>
+              <li><strong className="text-white">Desde quando:</strong> começou hoje, depois de chuva, de queda de energia ou de um impacto.</li>
+              <li><strong className="text-white">O que você já testou:</strong> disjuntor, pilha, fotocélula, destravamento.</li>
+              <li><strong className="text-white">Fotos e vídeo curto</strong> do portão, da central e do problema.</li>
+              <li><strong className="text-white">Bairro ou cidade</strong> do atendimento.</li>
+            </ul>
+            <p>Se for preciso ir até o local, consulte a taxa de visita antes. A Intelsecsul faz o diagnóstico gratuito pelo WhatsApp e, depois dele, você pode solicitar um orçamento.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como a manutenção evita que o portão pare de novo?',
+        content: (
+          <div className="space-y-4">
+            <p>Portão que para por falta de lubrificação, trilho sujo, fotocélula desalinhada ou umidade na central costuma dar sinais antes de parar. Uma revisão preventiva encontra esses problemas no começo. Veja <Link to="/blog/manutencao-de-portao-eletronico-frequencia-e-o-que-inclui/" className="text-white underline hover:text-slate-300">com que frequência fazer a manutenção do portão eletrônico</Link> e <Link to="/blog/contrato-manutencao-ou-chamar-quando-quebra/" className="text-white underline hover:text-slate-300">contrato de manutenção ou chamar quando quebra</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como escolher um técnico de portão eletrônico?',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Prefira quem faz o diagnóstico antes de trocar peças.</li>
+              <li>Peça para saber o valor ou a taxa de visita antes da ida.</li>
+              <li>Pergunte se há garantia por escrito sobre o serviço e as peças.</li>
+              <li>Confirme se atende a marca e o modelo do seu motor.</li>
+              <li>Peça um relatório do que foi verificado ou trocado.</li>
+              <li>Desconfie de quem indica a troca da placa ou do motor sem testar antes.</li>
+            </ul>
+            <p>Fazemos a instalação e a manutenção de produtos de diversas marcas, como Intelbras, PPA, Garen e Positivo. Veja o <Link to="/servicos/portao-automatico/manutencao/" className="text-white underline hover:text-slate-300">conserto de portão eletrônico</Link> e a página de <Link to="/servicos/portao-automatico/" className="text-white underline hover:text-slate-300">portão eletrônico</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quanto custa o conserto de um portão eletrônico?',
+        content: (
+          <div className="space-y-4">
+            <p>O valor varia conforme o defeito, o tipo e o estado do portão, as peças necessárias e a distância até o local. Defeitos simples, como ajuste, limpeza e troca de pilha, custam menos que trocas de placa, motor ou ferragens. Por isso o diagnóstico vem antes do orçamento. Envie as fotos e o relato pelo WhatsApp e, depois do diagnóstico, solicite um orçamento.</p>
+          </div>
+        ),
+      },
+    ],
+    relatedQuestions: [
+      {
+        question: 'O que faço primeiro quando o portão eletrônico para de funcionar?',
+        answer: 'Confira a energia (disjuntor e luzes da central), teste a botoeira ou outro controle, limpe a fotocélula, veja se o motor não está destravado e retire obstáculos do trilho. Se nada resolver, chame um técnico.',
+      },
+      {
+        question: 'Por que o portão eletrônico fecha e volta?',
+        answer: 'Em geral, o sensor de segurança (fotocélula) está sujo, desalinhado ou bloqueado, ou há um obstáculo no caminho. Limpe as lentes, confira o alinhamento e retire o que estiver no feixe.',
+      },
+      {
+        question: 'O motor liga, mas o portão não se move. O que pode ser?',
+        answer: 'O motor pode estar destravado pelo sistema manual, ou a engrenagem ou a cremalheira podem estar danificadas. Reacople conforme o manual, com a energia desligada. Se persistir, chame um técnico.',
+      },
+      {
+        question: 'O disjuntor desarma quando aciono o portão. O que fazer?',
+        answer: 'Deixe o disjuntor desligado e chame um técnico. Isso indica problema elétrico no motor, na placa ou na fiação, e religar repetidamente pode piorar o dano.',
+      },
+      {
+        question: 'Posso trocar a placa do portão sozinho?',
+        answer: 'Não recomendamos. A placa trabalha com tensão elétrica e precisa ser compatível com o motor e configurada corretamente.',
+      },
+      {
+        question: 'Vocês atendem em toda a Região Metropolitana?',
+        answer: 'Sim. Atendemos Curitiba, Pinhais, São José dos Pinhais, Araucária, Almirante Tamandaré, Colombo, Campo Largo, Fazenda Rio Grande, Campo Magro, Quatro Barras e Campina Grande do Sul.',
+      },
+    ],
+    internalLink: {
+      text: 'Fez as verificações e o portão continua parado? Descreva o problema pelo WhatsApp.',
+      url: '/servicos/portao-automatico/manutencao/',
+      linkText: 'Ver conserto de portão eletrônico',
+    },
+    whatsappMessage: 'Vim do blog e meu portão eletrônico parou de funcionar',
+    ctaFinal: {
+      title: 'O portão continua parado?',
+      text: 'Descreva o que acontece pelo WhatsApp e receba um diagnóstico gratuito. Depois, solicite um orçamento.',
+      buttonText: 'Falar no WhatsApp agora',
+    },
+  },
+  {
+    id: 'motor-para-portao-eletronico-como-escolher',
+    slug: 'motor-para-portao-eletronico-como-escolher',
+    title: 'Motor para Portão Eletrônico: Como Escolher o Ideal',
+    metaTitle: 'Motor para Portão Eletrônico: Como Escolher o Ideal',
+    metaDescription: 'Como escolher o motor para portão eletrônico: tipo de portão, peso, uso, central, segurança e marcas como Rossi, Garen, PPA e Peccinin.',
+    h1: 'Qual motor escolher para o seu portão eletrônico?',
+    category: 'Portão Eletrônico',
+    readTime: '11 min de leitura',
+    publishedDate: '2026-11-15',
+    summary: 'Para escolher o motor do portão eletrônico, defina o tipo de portão, o peso, o tamanho e a frequência de uso; depois avalie central, segurança e disponibilidade de peças. Veja tabelas por tipo de portão, o checklist do que informar ao instalador e como pensar na escolha entre marcas.',
+    keywords: [
+      'motor para portão eletrônico',
+      'motores para portão eletrônico',
+      'motor de portão',
+      'escolher motor de portão',
+      'motor para portão deslizante',
+      'motor para portão basculante',
+      'motor portão Rossi',
+      'motor portão Garen',
+      'motor portão PPA',
+      'motor portão Peccinin',
+    ],
+    intro: 'Para escolher o motor de um portão eletrônico, defina primeiro o tipo de portão (deslizante, basculante, pivotante ou seccionado), o peso e o tamanho da folha e quantas vezes por dia ele será usado. Só depois compare capacidade do motor, central, recursos de segurança e disponibilidade de peças e assistência. A marca importa menos do que o dimensionamento: um motor fraco para o peso do portão esquenta e desgasta cedo, e um motor de tipo errado nem funciona direito. Este guia mostra qual motor serve para cada tipo de portão, o que avaliar antes de decidir, quais recursos de segurança exigir, como pensar na escolha entre marcas como Rossi, Garen, PPA e Peccinin e quais perguntas fazer ao instalador. Em Curitiba e região, vale ainda considerar a proteção do motor e da central contra umidade e quedas de energia.',
+    sections: [
+      {
+        h2: 'Resumo rápido: os 6 dados que definem o motor certo',
+        content: (
+          <div className="space-y-4">
+            <p>Antes de pedir indicação ou comparar modelos, reúna estas informações:</p>
+            <ol className="space-y-2 list-decimal list-inside">
+              <li><strong className="text-white">Tipo de portão:</strong> deslizante, basculante, pivotante ou seccionado.</li>
+              <li><strong className="text-white">Peso da folha</strong> e <strong className="text-white">dimensões</strong> (largura e altura).</li>
+              <li><strong className="text-white">Frequência de uso:</strong> quantas vezes por dia o portão abre e fecha.</li>
+              <li><strong className="text-white">Estado da estrutura:</strong> trilho, roldanas, dobradiças, molas.</li>
+              <li><strong className="text-white">Local da instalação:</strong> exposição à chuva, poeira, espaço lateral disponível.</li>
+              <li><strong className="text-white">Recursos desejados:</strong> fotocélula, bateria ou nobreak, acionamento pelo celular, integração com interfone.</li>
+            </ol>
+            <p>Com esses seis dados, o instalador consegue indicar o motor com segurança. Sem eles, qualquer indicação é palpite.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Qual motor serve para cada tipo de portão?',
+        content: (
+          <div className="space-y-4">
+            <p>Cada tipo de portão pede um tipo de motor, e a escolha errada é a causa mais comum de problemas depois da instalação.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Tipo de portão</th>
+                    <th className="text-left p-3 text-white font-bold">Como se move</th>
+                    <th className="text-left p-3 text-white font-bold">Motor mais usado</th>
+                    <th className="text-left p-3 text-white font-bold">Pontos de atenção</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Deslizante</td><td className="p-3">Corre sobre trilho, para o lado</td><td className="p-3">Motor com cremalheira, ao lado da folha</td><td className="p-3">Trilho limpo e alinhado, espaço lateral livre, roldanas em bom estado</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Basculante</td><td className="p-3">Sobe em bloco, de uma vez</td><td className="p-3">Motor próprio para basculante, com braço ou trilho</td><td className="p-3">Equilíbrio das molas ou contrapesos, estado das articulações</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Pivotante</td><td className="p-3">Abre como porta, de uma ou duas folhas</td><td className="p-3">Braço articulado, pistão ou motor de eixo</td><td className="p-3">Dobradiças firmes, espaço de giro, folhas bem alinhadas</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Seccionado</td><td className="p-3">Sobe em painéis pelos trilhos do teto</td><td className="p-3">Motor de teto, próprio para portão seccionado</td><td className="p-3">Molas de torção, painéis e trilhos do teto</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 className="text-lg sm:text-xl font-bold text-white">Portão deslizante</h3>
+            <p>É o mais usado em entradas largas e de uso frequente. O motor fica ao lado do portão e puxa a folha por uma cremalheira. Funciona bem quando o trilho está limpo e as roldanas giram livres. Em Curitiba, a chuva leva terra e folhas para o trilho, e isso pesa no desgaste do conjunto.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Portão basculante</h3>
+            <p>Sobe em bloco e depende do bom equilíbrio por molas ou contrapesos. O motor ajuda o movimento, mas não corrige um portão desequilibrado. Se o equilíbrio estiver ruim, o motor sofre e o risco de acidente aumenta. Ajuste de molas deve ficar sempre com o técnico.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Portão pivotante</h3>
+            <p>Abre como uma porta, com uma ou duas folhas. A escolha entre braço articulado, pistão ou motor de eixo depende do espaço disponível, do peso das folhas e do tipo de pilar. Folhas grandes e pesadas pedem avaliação cuidadosa das dobradiças antes de automatizar.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Portão seccionado</h3>
+            <p>Sobe em painéis, pelos trilhos do teto. O motor é próprio para esse movimento e trabalha junto com as molas de torção. É comum em garagens de condomínios e de residências mais modernas.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que avaliar antes de escolher o motor?',
+        content: (
+          <div className="space-y-4">
+            <p>Use esta lista como checklist de decisão:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li><strong className="text-white">Peso e tamanho da folha:</strong> informe sempre ao instalador. É o dado mais importante para o dimensionamento, e cada motor suporta um limite de peso e de tamanho.</li>
+              <li><strong className="text-white">Frequência de uso:</strong> motores de uso residencial não são feitos para o fluxo de um condomínio ou de uma empresa. Informe quantas vezes o portão abre por dia e em quais horários há mais movimento.</li>
+              <li><strong className="text-white">Estado da estrutura:</strong> motor não corrige portão torto, trilho desalinhado ou roldana travada. Se o portão já está pesado de abrir à mão, resolva isso antes de automatizar.</li>
+              <li><strong className="text-white">Local da instalação:</strong> umidade, poeira e exposição à chuva pedem atenção à proteção do motor e da central.</li>
+              <li><strong className="text-white">Energia elétrica:</strong> tomada ou ponto elétrico adequado, com aterramento, reduz o risco de queima por surtos.</li>
+              <li><strong className="text-white">Velocidade:</strong> portões mais rápidos pedem mais cuidado com segurança onde passam pessoas e crianças.</li>
+              <li><strong className="text-white">Espaço disponível:</strong> o motor precisa de espaço lateral, de teto ou de giro, conforme o tipo.</li>
+              <li><strong className="text-white">Quem vai usar:</strong> idosos, crianças e visitantes pedem recursos de segurança mais conservadores.</li>
+            </ul>
+            <p>Veja como o uso errado afeta o motor em <Link to="/blog/portao-eletronico-faz-barulho-ajuste-ou-defeito/" className="text-white underline hover:text-slate-300">portão eletrônico faz barulho: ajuste ou defeito</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Uso residencial ou intenso: qual a diferença para o motor?',
+        content: (
+          <div className="space-y-4">
+            <p>Dois portões do mesmo tamanho podem exigir motores diferentes, porque o desgaste depende do número de ciclos (abrir e fechar) por dia.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Perfil de uso</th>
+                    <th className="text-left p-3 text-white font-bold">Exemplos</th>
+                    <th className="text-left p-3 text-white font-bold">O que priorizar na escolha</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Residencial leve</td><td className="p-3">Casa com poucas aberturas por dia</td><td className="p-3">Motor residencial bem dimensionado, central confiável, fotocélula</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Residencial intenso</td><td className="p-3">Garagem muito usada, família numerosa</td><td className="p-3">Motor com folga de capacidade e boa dissipação de calor</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Comercial</td><td className="p-3">Comércio, estacionamento pequeno, clínica</td><td className="p-3">Motor de uso mais frequente, proteção contra umidade e poeira</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Condomínio ou empresa</td><td className="p-3">Portaria, fábrica, estacionamento</td><td className="p-3">Motor para uso intenso, nobreak, integração com controle de acesso</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Informe sempre o número aproximado de aberturas por dia e os horários de pico. Um motor residencial em uso de condomínio costuma esquentar, perder desempenho e falhar cedo.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Que recursos de segurança o motor e a central devem ter?',
+        content: (
+          <div className="space-y-4">
+            <p>O portão pesa e se move, e a segurança precisa estar no projeto desde o início. Exija estes recursos:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li><strong className="text-white">Fotocélula:</strong> impede que o portão feche sobre pessoas, animais ou veículos.</li>
+              <li><strong className="text-white">Reversão ao encontrar obstáculo:</strong> o portão para ou volta quando algo o impede de se mover, com sensibilidade ajustável.</li>
+              <li><strong className="text-white">Fim de curso:</strong> faz o portão parar no ponto certo, na abertura e no fechamento.</li>
+              <li><strong className="text-white">Destravamento manual:</strong> permite abrir o portão na falta de energia.</li>
+              <li><strong className="text-white">Sinaleira (luz de aviso):</strong> avisa que o portão está se movendo, útil em garagens com circulação de pessoas.</li>
+              <li><strong className="text-white">Botoeira de parede:</strong> acionamento interno prático e independente do controle remoto.</li>
+              <li><strong className="text-white">Nobreak ou bateria:</strong> se for importante operar o portão sem energia, como em condomínios e empresas.</li>
+            </ul>
+            <p>Depois da instalação, todos esses recursos devem ser <strong className="text-white">testados</strong> pelo instalador na sua frente, especialmente a reversão e o destravamento. Veja como usar o destravamento com segurança em <Link to="/blog/portao-eletronico-ficou-aberto-apos-queda-de-energia-como-operar-com-seguranca/" className="text-white underline hover:text-slate-300">portão eletrônico aberto após queda de energia</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Rossi, Garen, PPA ou Peccinin: qual marca escolher?',
+        content: (
+          <div className="space-y-4">
+            <p>Rossi, Garen, PPA e Peccinin são marcas conhecidas no mercado brasileiro de automação de portões. Qualquer uma pode funcionar bem quando o motor é bem dimensionado e bem instalado, e qualquer uma pode dar problema quando é mal indicada para o portão. A pergunta mais útil é qual linha serve para o seu caso. Pesam na decisão:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li><strong className="text-white">A linha certa para o seu tipo de portão e o seu peso</strong>, e não só o nome da marca.</li>
+              <li><strong className="text-white">A disponibilidade de peças, controles e placas</strong> na sua região.</li>
+              <li><strong className="text-white">Quem vai fazer a instalação e a manutenção</strong> depois.</li>
+              <li><strong className="text-white">O histórico do modelo:</strong> há quanto tempo está no mercado e como se comporta no uso real.</li>
+              <li><strong className="text-white">A garantia oferecida</strong> e como ela funciona.</li>
+              <li><strong className="text-white">A compatibilidade da central</strong> com os controles, o interfone e os acessórios que você já tem.</li>
+            </ul>
+            <p>A Intelsecsul faz a instalação e a manutenção de produtos de diversas marcas. Não somos revendedora nem assistência autorizada de nenhuma delas, e por isso indicamos o motor pelo que serve ao seu portão.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Kit completo ou só o motor?',
+        content: (
+          <div className="space-y-4">
+            <p>Comparar apenas o motor leva a conclusões erradas, porque cada kit traz itens diferentes. Confira o que está incluso:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Motor e central (placa de comando).</li>
+              <li>Receptor e controles remotos (quantos vêm no kit).</li>
+              <li>Fotocélula.</li>
+              <li>Cremalheira ou trilho, quando aplicável ao tipo de portão.</li>
+              <li>Suportes e acessórios de fixação.</li>
+              <li>Sinaleira e botoeira, se estiverem previstos.</li>
+              <li>Instalação elétrica e aterramento, quando necessários.</li>
+            </ul>
+            <p>Peça sempre a <strong className="text-white">lista completa do que será instalado</strong>, com marca, modelo e quantidade de cada item. Assim você compara propostas de forma justa.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Acionamento pelo celular e integração com o interfone: dá para ter?',
+        content: (
+          <div className="space-y-4">
+            <p>Depende do modelo da central. Alguns sistemas permitem acionamento pelo celular com um módulo próprio, que se conecta à internet do local. Também é possível integrar o portão ao interfone ou ao videoporteiro, para abrir pelo aparelho interno. Se esses recursos forem importantes, informe ao instalador <strong className="text-white">antes</strong> da escolha, porque nem toda central aceita os mesmos acessórios. Veja interfone com câmera ou videoporteiro.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que muda em Curitiba e região?',
+        content: (
+          <div className="space-y-4">
+            <p>O clima local tem efeito direto sobre o motor e a central. Chuva frequente, umidade alta e variação de temperatura favorecem a oxidação em conectores e placas. Quedas de energia e descargas elétricas em tempestades danificam a eletrônica. Por isso, vale:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Escolher instalação com bom <strong className="text-white">aterramento</strong> e proteção contra surtos.</li>
+              <li>Cuidar da <strong className="text-white">vedação</strong> da caixa da central e das emendas.</li>
+              <li>Considerar <strong className="text-white">nobreak ou bateria</strong> para não ficar sem o portão na falta de energia.</li>
+              <li>Planejar <strong className="text-white">revisões periódicas</strong>, a cada 3 a 6 meses. Veja <Link to="/blog/manutencao-de-portao-eletronico-frequencia-e-o-que-inclui/" className="text-white underline hover:text-slate-300">manutenção de portão eletrônico: frequência e o que inclui</Link>.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Vale trocar o motor ou consertar o atual?',
+        content: (
+          <div className="space-y-4">
+            <p>Se o motor já existe e está com defeito, o conserto às vezes compensa e outras vezes a troca é mais vantajosa. O diagnóstico indica o caminho.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Situação</th>
+                    <th className="text-left p-3 text-white font-bold">Em geral compensa</th>
+                    <th className="text-left p-3 text-white font-bold">Pontos a considerar</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Defeito simples (ajuste, fim de curso, controle)</td><td className="p-3">Consertar</td><td className="p-3">Resolve rápido, preserva o motor</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Placa ou receptor queimado por surto</td><td className="p-3">Consertar ou trocar a peça</td><td className="p-3">Verifique se a peça existe para o modelo</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Motor antigo, esquentando com frequência</td><td className="p-3">Avaliar a troca</td><td className="p-3">Desgaste interno e perda de eficiência</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Peças difíceis de encontrar</td><td className="p-3">Avaliar a troca</td><td className="p-3">Risco de ficar sem reposição</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Motor fraco para o peso do portão</td><td className="p-3">Trocar por um mais adequado</td><td className="p-3">Consertar não resolve o dimensionamento</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Portão com estrutura ruim</td><td className="p-3">Corrigir a estrutura antes</td><td className="p-3">Motor novo não conserta portão torto</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Veja a página de <Link to="/servicos/portao-automatico/manutencao/" className="text-white underline hover:text-slate-300">conserto de portão eletrônico</Link> e o roteiro <Link to="/blog/portao-eletronico-nao-funciona-roteiro-antes-de-chamar-o-tecnico/" className="text-white underline hover:text-slate-300">portão eletrônico não funciona? O que verificar antes do técnico</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais erros evitar na escolha do motor?',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Escolher pelo <strong className="text-white">menor valor</strong> sem conferir o que o kit inclui.</li>
+              <li><strong className="text-white">Não informar o peso</strong> e o tamanho reais do portão.</li>
+              <li>Automatizar um portão <strong className="text-white">torto, pesado ou com trilho ruim</strong>.</li>
+              <li>Usar motor <strong className="text-white">residencial</strong> em uso de condomínio ou empresa.</li>
+              <li>Ignorar a <strong className="text-white">fotocélula</strong> e o <strong className="text-white">destravamento manual</strong>.</li>
+              <li><strong className="text-white">Não prever</strong> aterramento e proteção contra surtos.</li>
+              <li>Não combinar <strong className="text-white">quem faz a manutenção</strong> depois da instalação.</li>
+              <li>Aceitar instalação <strong className="text-white">sem teste</strong> dos recursos de segurança.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais perguntas fazer ao instalador?',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Para qual peso de portão esse motor está dimensionado, e com que folga?</li>
+              <li>O kit inclui fotocélula, destravamento manual e quantos controles?</li>
+              <li>O motor foi pensado para o fluxo de uso do meu portão?</li>
+              <li>Há peças de reposição, placas e controles disponíveis na região?</li>
+              <li>Existe garantia por escrito, e quem faz a manutenção depois?</li>
+              <li>A central aceita acionamento pelo celular e integração com o interfone?</li>
+              <li>Os recursos de segurança serão testados na minha frente?</li>
+            </ul>
+            <p>Para escolher com apoio técnico, veja o serviço de <Link to="/servicos/portao-automatico/motor/" className="text-white underline hover:text-slate-300">motor para portão eletrônico</Link> e a página de <Link to="/servicos/portao-automatico/" className="text-white underline hover:text-slate-300">portão eletrônico</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quanto custa o motor para portão eletrônico?',
+        content: (
+          <div className="space-y-4">
+            <p>O valor varia conforme o tipo de motor, a capacidade, a marca, o que o kit inclui, o estado do portão e a complexidade da instalação. Por isso é importante informar peso, tamanho e uso antes. Envie fotos e medidas pelo WhatsApp e receba um diagnóstico gratuito. Se for preciso ir até o local, consulte a taxa de visita. Depois do diagnóstico, você pode solicitar um orçamento.</p>
+          </div>
+        ),
+      },
+    ],
+    relatedQuestions: [
+      {
+        question: 'Qual motor é o melhor para portão eletrônico?',
+        answer: 'Não existe um melhor para todos os casos. O melhor motor é o dimensionado para o tipo, o peso e o uso do seu portão, com central e recursos de segurança adequados.',
+      },
+      {
+        question: 'Posso usar o mesmo motor em portão deslizante e basculante?',
+        answer: 'Em geral não. Cada tipo de portão tem motor próprio para o seu movimento, com mecânica e fixação diferentes.',
+      },
+      {
+        question: 'Motor mais potente é sempre melhor?',
+        answer: 'Não. Capacidade demais ou de menos causa problemas. O que importa é o dimensionamento correto, com folga para o peso e o uso do portão.',
+      },
+      {
+        question: 'Preciso trocar o motor para ter acionamento pelo celular?',
+        answer: 'Depende do modelo da central. Alguns sistemas permitem acionamento pelo celular com um módulo próprio. Informe sua necessidade pelo WhatsApp.',
+      },
+      {
+        question: 'Quanto tempo dura um motor de portão eletrônico?',
+        answer: 'Depende da qualidade, do dimensionamento, do uso e da manutenção. Motores bem dimensionados e revisados periodicamente duram muito mais do que os usados no limite e sem cuidado.',
+      },
+      {
+        question: 'Vocês instalam motor de qual marca?',
+        answer: 'Fazemos a instalação e a manutenção de produtos de diversas marcas, como Rossi, Garen, PPA e Peccinin. Informe a marca ou peça uma indicação pelo WhatsApp.',
+      },
+    ],
+    internalLink: {
+      text: 'Quer ajuda para escolher o motor do seu portão? Envie fotos e medidas pelo WhatsApp.',
+      url: '/servicos/portao-automatico/motor/',
+      linkText: 'Ver motor para portão eletrônico',
+    },
+    whatsappMessage: 'Vim do blog e preciso escolher um motor para o meu portão eletrônico',
+    ctaFinal: {
+      title: 'Precisa de motor para o seu portão?',
+      text: 'Envie fotos e medidas pelo WhatsApp e receba um diagnóstico gratuito. Depois, solicite um orçamento.',
+      buttonText: 'Falar no WhatsApp agora',
+    },
+  },
+  {
+    id: 'alarme-residencial-guia-completo-para-escolher',
+    slug: 'alarme-residencial-guia-completo-para-escolher',
+    title: 'Alarme Residencial: Guia Completo para Escolher o Seu',
+    metaTitle: 'Alarme Residencial: Guia Completo para Escolher o Seu',
+    metaDescription: 'Alarme residencial: veja como funciona, os tipos de sensor, com ou sem fio e o que avaliar antes de instalar para proteger sua casa em Curitiba.',
+    h1: 'Como escolher um alarme residencial adequado à sua casa',
+    category: 'Alarmes',
+    readTime: '10 min de leitura',
+    publishedDate: '2026-11-15',
+    summary: 'Entenda como funciona um alarme residencial, compare sensores, central e instalação com ou sem fio, veja o que influencia o valor e quando chamar um técnico.',
+    keywords: [
+      'alarme residencial',
+      'sistema de alarme para casa',
+      'alarme para apartamento',
+      'sensor de presença',
+      'sensores para alarme',
+      'central de alarme',
+      'alarme sem fio',
+      'alarme com fio',
+      'instalação de alarmes residenciais',
+    ],
+    intro: 'Um alarme residencial adequado combina uma central compatível com o imóvel, sensores posicionados conforme os acessos, uma sirene e uma forma de armar e desarmar que os moradores usem todos os dias. Para escolher, avalie os pontos de entrada, a rotina da casa, a presença de animais, a infraestrutura disponível e se prefere sensores com fio ou sem fio. Um projeto bem pensado reduz áreas sem cobertura e disparos indesejados. Este guia explica como o sistema funciona, quais são os tipos de sensor, o que influencia o valor da instalação e quais sinais justificam chamar um técnico. A Intelsecsul instala e mantém sistemas de alarme em Curitiba e região, e o diagnóstico inicial pode ser solicitado pelo WhatsApp. O acompanhamento por central de monitoramento é um serviço de terceiros, que a empresa não oferece.',
+    sections: [
+      {
+        h2: 'Resumo rápido',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Liste portas, janelas e áreas de passagem que precisam de proteção.</li>
+              <li>Considere rotina, animais, usuários e facilidade de armar e desarmar o sistema.</li>
+              <li>Compare sensores, central, comunicação e bateria de reserva.</li>
+              <li>Não escolha apenas pelo número de sensores: posição e compatibilidade importam.</li>
+              <li>Se houver falha, não abra a central: registre o sintoma e chame um técnico.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como funciona um alarme residencial?',
+        content: (
+          <div className="space-y-4">
+            <p>O sistema tem uma central, que recebe os sinais dos sensores e decide o que fazer. Com o alarme armado, quando um sensor detecta abertura ou movimento, a central aciona a sirene e, nos modelos conectados, pode enviar um aviso ao aplicativo. Os componentes principais são:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li><strong className="text-white">Central:</strong> o &ldquo;cérebro&rdquo; do sistema, que recebe os sinais, processa e comanda a sirene.</li>
+              <li><strong className="text-white">Sensores:</strong> detectam a abertura de portas e janelas ou o movimento nos ambientes.</li>
+              <li><strong className="text-white">Sirene:</strong> emite o alerta sonoro, interna e/ou externa, para avisar quem está no local e dissuadir.</li>
+              <li><strong className="text-white">Teclado, controle remoto ou aplicativo:</strong> servem para armar e desarmar, conforme o modelo.</li>
+              <li><strong className="text-white">Bateria de reserva:</strong> mantém o sistema funcionando durante quedas de energia, por um tempo que varia conforme o modelo e o estado da bateria.</li>
+            </ul>
+            <p>Os recursos variam por fabricante e modelo, por isso confirme a compatibilidade entre central e sensores antes de definir a compra.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que avaliar antes de escolher um alarme residencial?',
+        content: (
+          <div className="space-y-4">
+            <p>O primeiro passo é pensar no uso real do imóvel. Uma casa térrea com acessos laterais, um sobrado e um apartamento têm pontos de entrada e circulação diferentes. Observe as portas externas, as janelas acessíveis, o acesso à garagem e as passagens entre ambientes. Nem todo espaço precisa do mesmo tipo de sensor.</p>
+            <p>Faça um levantamento simples, sem desmontar nada:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Desenhe os cômodos e marque portas e janelas externas.</li>
+              <li>Identifique os acessos usados diariamente, como garagem e porta dos fundos.</li>
+              <li>Anote os horários em que a casa fica vazia e quem precisa operar o alarme.</li>
+              <li>Registre a presença de animais e de correntes de ar ou sol direto nos ambientes.</li>
+            </ul>
+            <p>Pense também nos moradores: se armar o sistema for confuso, ele tende a ser usado de forma irregular. Para comparar com outros recursos, veja o <Link to="/blog/como-escolher-sistema-de-seguranca/" className="text-white underline hover:text-slate-300">guia para escolher um sistema de segurança</Link>, sem tratar o alarme como substituto de fechaduras, iluminação ou bons hábitos.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Critério</th>
+                    <th className="text-left p-3 text-white font-bold">O que observar</th>
+                    <th className="text-left p-3 text-white font-bold">Por que importa</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Acessos</td><td className="p-3">Portas, janelas e garagem</td><td className="p-3">Orienta onde a detecção é necessária</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Rotina</td><td className="p-3">Horários e circulação dos moradores</td><td className="p-3">Ajuda a escolher os modos de ativação</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Animais</td><td className="p-3">Porte e locais de passagem</td><td className="p-3">Influencia o tipo e a posição dos sensores</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Infraestrutura</td><td className="p-3">Paredes, conduítes e energia</td><td className="p-3">Afeta a escolha entre solução com fio ou sem fio</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais sensores um alarme residencial pode ter?',
+        content: (
+          <div className="space-y-4">
+            <p>O sensor deve corresponder ao evento que o sistema precisa identificar. Um não substitui automaticamente o outro: em muitos projetos, a combinação é definida pelo desenho do imóvel e pela rotina da casa.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Tipo de sensor</th>
+                    <th className="text-left p-3 text-white font-bold">O que detecta</th>
+                    <th className="text-left p-3 text-white font-bold">Onde costuma ser usado</th>
+                    <th className="text-left p-3 text-white font-bold">Ponto de atenção</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Abertura (magnético)</td><td className="p-3">Abertura de porta ou janela</td><td className="p-3">Portas e janelas externas</td><td className="p-3">Alinhamento das duas partes e fixação</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Presença (infravermelho)</td><td className="p-3">Movimento no ambiente, pela variação de calor</td><td className="p-3">Sala, corredor e áreas de circulação</td><td className="p-3">Posição, sol direto e ventilação</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Presença com imunidade a animais</td><td className="p-3">Movimento, ignorando animais de pequeno e médio porte, conforme o modelo</td><td className="p-3">Casas com pets</td><td className="p-3">Não é infalível: depende de porte, altura e posição</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Externo</td><td className="p-3">Movimento em áreas abertas</td><td className="p-3">Varanda, garagem e jardim</td><td className="p-3">Proteção contra chuva e posicionamento</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>A posição é tão importante quanto o tipo. Um sensor mal direcionado, obstruído por móveis ou instalado em local inadequado pode deixar uma área descoberta ou provocar disparos indesejados. Não reposicione componentes nem altere configurações internas sem orientação.</p>
+            <p>Um alarme disparando sem motivo aparente pode estar ligado a sensor, posicionamento, ambiente, alimentação ou configuração. Anote quando ocorre e quais zonas são indicadas. Veja as orientações gerais sobre <Link to="/blog/alarme-disparando-sozinho-causas-reduzir-falsos-alarmes/" className="text-white underline hover:text-slate-300">causas de disparos falsos de alarme</Link>, mas deixe os ajustes técnicos para um profissional.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Alarme com fio ou sem fio: qual faz sentido?',
+        content: (
+          <div className="space-y-4">
+            <p>A escolha depende da obra, da infraestrutura e das características do imóvel. Soluções com fio fazem sentido quando há caminhos adequados para o cabeamento ou durante uma reforma. Sistemas sem fio evitam parte da passagem de cabos, mas dependem da compatibilidade dos componentes, da comunicação entre eles e do acompanhamento das baterias. Não existe uma opção universalmente superior.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Aspecto</th>
+                    <th className="text-left p-3 text-white font-bold">Com fio</th>
+                    <th className="text-left p-3 text-white font-bold">Sem fio</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Instalação</td><td className="p-3">Exige planejar caminhos para cabos</td><td className="p-3">Reduz a necessidade de cabeamento entre sensores</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Imóvel pronto</td><td className="p-3">Pode exigir intervenções para passar fios</td><td className="p-3">Pode ser conveniente quando não há infraestrutura</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Manutenção</td><td className="p-3">Verificar conexões e estado do sistema</td><td className="p-3">Considerar também a condição das baterias</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Em Curitiba e região, chuva e umidade frequentes e oscilações ou quedas de energia são pontos práticos a discutir no projeto, especialmente em áreas expostas e na alimentação dos equipamentos. Pergunte como o sistema sinaliza falhas de energia ou bateria e qual manutenção o fabricante recomenda.</p>
+            <p>A <Link to="/servicos/instalacao-de-alarmes/" className="text-white underline hover:text-slate-300">instalação de alarmes</Link> é a página geral do serviço, e para uma residência você encontra os detalhes de <Link to="/servicos/instalacao-de-alarmes/residencial/" className="text-white underline hover:text-slate-300">instalação de alarmes residenciais</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Casa ou apartamento: o que muda na escolha?',
+        content: (
+          <div className="space-y-4">
+            <p>Em casas, o projeto costuma considerar portas, janelas, garagem e áreas externas, combinando sensores de abertura e de presença. Em apartamentos, o foco costuma ser a porta de entrada, a varanda e os ambientes de maior circulação, respeitando as regras do condomínio. Em sobrados, vale decidir se o andar de cima ficará protegido à noite, o que depende de a central permitir armar por setores.</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li><strong className="text-white">Armar por setores (modo parcial):</strong> protege uma parte do imóvel enquanto os moradores circulam em outra.</li>
+              <li><strong className="text-white">Perímetro externo:</strong> a <Link to="/servicos/cerca-eletrica/residencial/" className="text-white underline hover:text-slate-300">cerca elétrica residencial</Link> pode complementar o alarme nos muros.</li>
+              <li><strong className="text-white">Imagens:</strong> muitos imóveis combinam alarme e <Link to="/servicos/cameras-de-seguranca/" className="text-white underline hover:text-slate-300">câmeras de segurança</Link>, pois o alarme avisa e a câmera registra.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'O alarme avisa no celular? E quem responde ao aviso?',
+        content: (
+          <div className="space-y-4">
+            <p>Nos modelos conectados, o aplicativo pode mostrar o estado do sistema e enviar avisos, conforme o equipamento e a conexão com a internet. O aviso chega para você ou para a pessoa que você indicar, e quem decide o que fazer é o próprio cliente. Isso não equivale a monitoramento profissional por central, serviço contratado de terceiros. A Intelsecsul instala e mantém o equipamento, sem oferecer monitoramento.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que influencia o valor da instalação de um alarme residencial?',
+        content: (
+          <div className="space-y-4">
+            <p>O valor varia conforme o projeto. Os principais fatores são:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Quantidade de sensores e de ambientes a proteger.</li>
+              <li>Tipo de solução, com fio ou sem fio.</li>
+              <li>Recursos da central, como aplicativo e armação por setores.</li>
+              <li>Marca e modelo dos equipamentos.</li>
+              <li>Infraestrutura existente e complexidade do acesso para instalar.</li>
+            </ul>
+            <p>Para comparar propostas, use esta lista:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>O escopo indica áreas e acessos considerados?</li>
+              <li>Os equipamentos são compatíveis entre si?</li>
+              <li>A proposta explica alimentação, comunicação e avisos de falha?</li>
+              <li>A orientação de uso e manutenção está prevista?</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como planejar a instalação passo a passo?',
+        content: (
+          <div className="space-y-4">
+            <p>Este percurso ajuda a organizar a conversa com o profissional:</p>
+            <ol className="space-y-2 list-decimal list-inside">
+              <li>Faça um croqui simples e marque os acessos externos e os ambientes de circulação.</li>
+              <li>Explique quem mora no local, os horários de uso e a presença de animais.</li>
+              <li>Defina quais áreas devem ser protegidas com a casa vazia e quais com alguém dentro.</li>
+              <li>Peça a avaliação de posicionamento, compatibilidade da central e infraestrutura de energia e comunicação.</li>
+              <li>Confirme como serão demonstrados os modos de armar, desarmar e identificar avisos.</li>
+              <li>Guarde as orientações de uso e combine como solicitar manutenção se surgir uma falha.</li>
+            </ol>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que fazer quando o alarme não arma ou apresenta falha?',
+        content: (
+          <div className="space-y-4">
+            <p>Primeiro, observe o aviso exibido no teclado ou no aplicativo e identifique quando começou. Confira apenas o que está ao alcance do usuário, como uma porta protegida que ficou aberta.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Sintoma observado</th>
+                    <th className="text-left p-3 text-white font-bold">Possível aspecto a verificar</th>
+                    <th className="text-left p-3 text-white font-bold">Próximo passo seguro</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Sistema não arma</td><td className="p-3">Acesso aberto ou aviso ativo</td><td className="p-3">Leia o aviso e confira as portas visíveis</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Disparo recorrente</td><td className="p-3">Sensor, ambiente ou configuração</td><td className="p-3">Anote horário e zona e solicite avaliação</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Aviso de bateria</td><td className="p-3">Alimentação do sensor ou da central</td><td className="p-3">Consulte o manual e peça manutenção</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Falha após queda de energia</td><td className="p-3">Alimentação ou comunicação</td><td className="p-3">Aguarde estabilizar e acione um técnico se persistir</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Se o sistema não arma, a causa pode ser uma zona aberta, bateria fraca ou falha de comunicação. O artigo sobre <Link to="/blog/alarme-nao-arma-causas-zona-aberta-bateria-falha-comunicacao/" className="text-white underline hover:text-slate-300">alarme que não arma e suas causas</Link> ajuda a descrever o sintoma ao profissional.</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Registre a mensagem, o sinal luminoso ou o aviso mostrado.</li>
+              <li>Anote o horário e o que acontecia imediatamente antes.</li>
+              <li>Informe se houve falta de energia, reforma ou mudança no ambiente.</li>
+              <li>Não abra placas, não mexa na fiação e não force componentes.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais erros comuns devem ser evitados?',
+        content: (
+          <div className="space-y-4">
+            <p>Um erro frequente é comprar equipamentos antes de mapear os acessos, o que gera sensores redundantes em um ponto e áreas importantes sem cobertura. Outro é escolher só pela quantidade de componentes, sem verificar compatibilidade, posição e rotina de uso.</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Não tratar o alarme como substituto de portas e fechaduras em boas condições.</li>
+              <li>Não cobrir ou deslocar sensores para interromper um disparo.</li>
+              <li>Não deixar avisos de bateria ou de falha sem avaliação.</li>
+              <li>Não compartilhar códigos sem critério.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quando chamar um técnico ou solicitar orçamento?',
+        content: (
+          <div className="space-y-4">
+            <p>Solicite avaliação quando o sistema não arma repetidamente, apresenta disparos recorrentes, acusa falha persistente ou deixa de comunicar, e antes de ampliar o sistema ou trocar a central. A <Link to="/servicos/instalacao-de-alarmes/manutencao/" className="text-white underline hover:text-slate-300">manutenção de alarmes</Link> deve ser feita por técnico, sobretudo quando envolve central, fiação ou alimentação elétrica.</p>
+            <p>Prepare estas informações para facilitar o diagnóstico:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Marca e modelo, se estiverem visíveis sem abrir o equipamento.</li>
+              <li>Mensagem ou indicador exibido pela central.</li>
+              <li>Quando o problema começou e com que frequência ocorre.</li>
+              <li>Mudanças recentes, como reforma, queda de energia ou alteração de móveis.</li>
+            </ul>
+            <p>A Intelsecsul atende Curitiba, Pinhais, São José dos Pinhais, Araucária, Almirante Tamandaré, Colombo, Campo Largo, Fazenda Rio Grande, Campo Magro, Quatro Barras e Campina Grande do Sul. É possível pedir diagnóstico gratuito pelo WhatsApp; para visita técnica, consulte a taxa de visita. Depois, descreva o imóvel, os acessos e os sintomas e solicite um orçamento.</p>
+          </div>
+        ),
+      },
+    ],
+    relatedQuestions: [
+      {
+        question: 'Qual alarme é indicado para uma casa?',
+        answer: 'O indicado é o sistema compatível com os acessos, a rotina dos moradores e a infraestrutura do imóvel, com sensores e central definidos em conjunto.',
+      },
+      {
+        question: 'Alarme com fio é melhor que alarme sem fio?',
+        answer: 'Não necessariamente. A escolha depende da infraestrutura, da compatibilidade dos dispositivos e da disposição para acompanhar as baterias nos modelos sem fio.',
+      },
+      {
+        question: 'Sensor de movimento detecta animais?',
+        answer: 'Depende do tipo de sensor, da configuração e do posicionamento. Existem modelos com imunidade a animais; informe ao instalador quais animais circulam pela casa.',
+      },
+      {
+        question: 'Por que o alarme residencial dispara sozinho?',
+        answer: 'Disparos recorrentes podem estar ligados a posicionamento, ambiente, sensor, alimentação ou configuração. Registre horários e avisos e peça avaliação técnica em vez de abrir a central.',
+      },
+      {
+        question: 'O alarme funciona quando falta energia?',
+        answer: 'Em geral, a central conta com bateria de reserva, que mantém o sistema por um tempo variável conforme o modelo e o estado da bateria.',
+      },
+      {
+        question: 'Posso acompanhar o alarme pelo celular?',
+        answer: 'Alguns equipamentos oferecem consulta ou controle pelo celular, conforme modelo e configuração. Isso não é monitoramento profissional: o acompanhamento é do cliente, e monitoramento, se desejado, é contratado de terceiros.',
+      },
+    ],
+    internalLink: {
+      text: 'Conheça a instalação de alarmes residenciais para planejar a proteção da sua casa.',
+      url: '/servicos/instalacao-de-alarmes/residencial/',
+      linkText: 'Solicitar avaliação',
+    },
+    whatsappMessage: 'Vim do blog e quero avaliar um alarme residencial para minha casa',
+    ctaFinal: {
+      title: 'Planeje o alarme da sua residência',
+      text: 'Converse com a Intelsecsul sobre os acessos, a rotina e os recursos adequados ao imóvel e receba um diagnóstico gratuito pelo WhatsApp. Para visita técnica, consulte a taxa de visita. Depois, solicite um orçamento.',
+      buttonText: 'Falar no WhatsApp agora',
+    },
+  },
+  {
+    id: 'monitoramento-de-cameras-pelo-celular-como-configurar-e-evitar-falhas',
+    slug: 'monitoramento-de-cameras-pelo-celular-como-configurar-e-evitar-falhas',
+    title: 'Monitoramento de Câmeras pelo Celular: Como Configurar',
+    metaTitle: 'Monitoramento de Câmeras pelo Celular: Como Configurar',
+    metaDescription: 'Veja como configurar o monitoramento de câmeras pelo celular, o que é preciso, por que a câmera fica offline e como manter o acesso seguro em casa.',
+    h1: 'Como monitorar câmeras de segurança pelo celular sem falhas',
+    category: 'Câmeras de Segurança',
+    readTime: '9 min de leitura',
+    publishedDate: '2026-11-15',
+    summary: 'Guia completo para configurar o monitoramento de câmeras pelo celular, entender acesso local e remoto, resolver falhas comuns e proteger o acesso ao sistema.',
+    keywords: [
+      'monitoramento de câmeras',
+      'monitoramento de câmeras pelo celular',
+      'ver câmeras no celular',
+      'acesso remoto câmeras',
+      'aplicativo de câmeras',
+      'câmera offline no celular',
+      'configurar câmera no celular',
+    ],
+    intro: 'O monitoramento de câmeras pelo celular permite ver imagens ao vivo, gravações e notificações no smartphone, desde que o equipamento esteja conectado à internet e cadastrado no aplicativo do fabricante. Na prática, você adiciona o gravador ou a câmera por QR Code, número de série ou endereço IP e, para acessar de fora de casa, usa a nuvem do fabricante, com a configuração de rede feita por quem entende do assunto. Este guia reúne o passo a passo, as falhas mais comuns e os cuidados de segurança. Em Curitiba e região, a Intelsecsul instala e mantém sistemas de CFTV; o acompanhamento das imagens é feito pelo próprio cliente, e a empresa não oferece central de monitoramento, serviço de terceiros.',
+    sections: [
+      {
+        h2: 'Resumo rápido',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>O acesso local funciona na mesma rede Wi-Fi do gravador ou da câmera IP; o acesso remoto depende de internet e de configuração de rede.</li>
+              <li>A maioria das falhas tem causa simples: senha incorreta, Wi-Fi fraco, internet fora do ar ou aplicativo desatualizado.</li>
+              <li>Segurança exige trocar a senha padrão, atualizar aplicativo e equipamento e evitar Wi-Fi público.</li>
+              <li>A qualidade da imagem no celular depende de resolução, taxa de bits, codec e estabilidade da conexão.</li>
+              <li>Cabeamento, roteador e gravador com defeito pedem um técnico.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como funciona o monitoramento de câmeras pelo celular?',
+        content: (
+          <div className="space-y-4">
+            <p>Na maioria dos sistemas, o celular não se conecta direto à câmera. Ele acessa um servidor de vídeo, que pode ser o próprio gravador (DVR ou NVR) ou a nuvem do fabricante. No acesso local, o aplicativo encontra o equipamento pelo endereço IP, dentro da mesma rede Wi-Fi. No acesso remoto, o aplicativo usa o serviço de nuvem do fabricante para localizar o gravador pela internet.</p>
+            <p>Em sistemas com câmeras Wi-Fi independentes, cada câmera pode ser cadastrada por QR Code. Em sistemas com gravador, o cadastro é feito uma vez e todas as câmeras aparecem no mesmo aplicativo. Entender essa diferença evita confundir problema de câmera com problema de gravador ou de rede. É no aplicativo que você cria a conta, adiciona o dispositivo, ajusta notificações e escolhe a qualidade da transmissão.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Qual a diferença entre acesso local e acesso remoto?',
+        content: (
+          <div className="space-y-4">
+            <p>A diferença está no caminho do vídeo. No acesso local, celular e gravador estão na mesma rede e o vídeo não passa pela internet. No acesso remoto, o vídeo sai da rede local, passa pelo roteador e chega ao celular por 4G, 5G ou outra rede Wi-Fi.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Critério</th>
+                    <th className="text-left p-3 text-white font-bold">Acesso local</th>
+                    <th className="text-left p-3 text-white font-bold">Acesso remoto</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Rede necessária</td><td className="p-3">Mesma rede Wi-Fi do equipamento</td><td className="p-3">Internet no local e no celular</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Configuração típica</td><td className="p-3">Endereço IP local e senha do dispositivo</td><td className="p-3">Nuvem do fabricante (P2P) ou configuração avançada de rede</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Dependência de internet</td><td className="p-3">Não</td><td className="p-3">Sim</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Segurança</td><td className="p-3">Restrita à rede interna</td><td className="p-3">Exige senha forte e firmware atualizado</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Uso típico</td><td className="p-3">Teste inicial e visualização no local</td><td className="p-3">Acompanhamento à distância, viagens e rotina fora de casa</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Ao investigar uma falha, o primeiro teste é verificar se o problema ocorre só no 4G ou também no Wi-Fi de casa. Em Curitiba e região, chuvas e oscilações de energia derrubam o roteador com frequência e afetam o acesso remoto antes do local.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como configurar o monitoramento no celular passo a passo?',
+        content: (
+          <div className="space-y-4">
+            <p>A lógica é comum à maioria dos fabricantes, com pequenas variações de nome de menu. Siga o manual do seu modelo e use este roteiro como referência:</p>
+            <ol className="space-y-2 list-decimal list-inside">
+              <li>Baixe o aplicativo oficial do fabricante e confira se é o indicado para o modelo do equipamento.</li>
+              <li>Crie uma conta com e-mail válido e senha forte, diferente da senha padrão do equipamento.</li>
+              <li>Conecte o celular à mesma rede Wi-Fi do gravador ou da câmera.</li>
+              <li>No aplicativo, escolha adicionar dispositivo e selecione o método disponível: QR Code, número de série, busca na rede ou endereço IP.</li>
+              <li>Informe as credenciais do equipamento e conclua o cadastro.</li>
+              <li>Teste a imagem ao vivo ainda na rede local para confirmar o cadastro.</li>
+              <li>Para acesso remoto, ative a nuvem do fabricante. DDNS e redirecionamento de portas no roteador devem ficar com um técnico.</li>
+              <li>Desligue o Wi-Fi do celular e teste a visualização pelo 4G ou 5G.</li>
+              <li>Ajuste notificações de movimento e a qualidade de transmissão para a sua conexão.</li>
+            </ol>
+            <p>Se o teste local funciona e o remoto não, o problema está na internet ou na configuração de rede. Se nenhum dos dois funciona, comece pela senha, pelo cabeamento e pelo estado do gravador.</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Aplicativo oficial instalado e atualizado.</li>
+              <li>Conta criada com senha forte e e-mail válido.</li>
+              <li>Visualização ao vivo confirmada na rede local.</li>
+              <li>Acesso remoto testado fora do Wi-Fi.</li>
+              <li>Notificações ajustadas conforme a necessidade.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais são as falhas mais comuns ao ver câmeras no celular?',
+        content: (
+          <div className="space-y-4">
+            <p>As falhas mais frequentes não são defeitos de câmera, e sim de credenciais, rede ou configuração. Separar sintoma de causa evita trocar equipamento sem necessidade.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Sintoma</th>
+                    <th className="text-left p-3 text-white font-bold">Causa provável</th>
+                    <th className="text-left p-3 text-white font-bold">Ação recomendada</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Aplicativo não encontra o dispositivo</td><td className="p-3">Celular em outra rede ou IP alterado</td><td className="p-3">Conectar o celular à mesma rede e cadastrar pelo IP ou QR Code</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Login não é aceito</td><td className="p-3">Senha incorreta ou usuário digitado errado</td><td className="p-3">Conferir maiúsculas e minúsculas e redefinir a senha, se necessário</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Funciona no Wi-Fi, mas não no 4G</td><td className="p-3">Nuvem desativada ou acesso remoto não configurado</td><td className="p-3">Ativar a nuvem do fabricante e conferir a internet do local</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Vídeo trava ou fica pixelado</td><td className="p-3">Sinal Wi-Fi fraco ou conexão lenta</td><td className="p-3">Aproximar o roteador, reduzir a qualidade ou usar o stream secundário</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Notificações não chegam</td><td className="p-3">Permissão bloqueada no celular ou detecção desativada</td><td className="p-3">Liberar notificações e revisar a detecção de movimento</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Perde a conexão com frequência</td><td className="p-3">Firmware desatualizado ou roteador instável</td><td className="p-3">Atualizar o firmware e reiniciar roteador e gravador</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Se a internet do local usa CGNAT (compartilhamento de endereço pela provedora), o redirecionamento de portas deixa de funcionar. Nesse caso, a nuvem do fabricante costuma ser a alternativa mais estável. Se a câmera sumiu depois de trocar o roteador, veja <Link to="/blog/nvr-nao-reconhece-camera-ip-depois-de-trocar-roteador/" className="text-white underline hover:text-slate-300">NVR não reconhece câmera IP depois de trocar o roteador</Link>. Para outras causas, leia <Link to="/blog/camera-fora-do-ar-causas-solucoes/" className="text-white underline hover:text-slate-300">câmera fora do ar: causas e soluções</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'A câmera continua gravando se a internet cair?',
+        content: (
+          <div className="space-y-4">
+            <p>Depende de onde a gravação é feita. Com gravador (DVR ou NVR) ou cartão de memória na câmera, a gravação continua mesmo sem internet. O que depende da internet é o acesso pelo celular, que volta quando a conexão é restabelecida. Câmeras Wi-Fi sem gravador nem cartão não guardam imagens. Para entender as diferenças, veja <Link to="/blog/camera-com-fio-ou-wifi-qual-escolher/" className="text-white underline hover:text-slate-300">câmera com fio ou Wi-Fi</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como manter o acesso seguro no celular?',
+        content: (
+          <div className="space-y-4">
+            <p>Quando o sistema permite ver a casa ou a empresa de qualquer lugar, a segurança do acesso é parte do projeto. Senhas padrão, aplicativos desatualizados e Wi-Fi público são as portas de entrada mais comuns para acessos indevidos.</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Trocar a senha padrão do equipamento e do aplicativo por senhas longas e exclusivas.</li>
+              <li>Ativar a autenticação em dois fatores, quando o aplicativo oferecer.</li>
+              <li>Manter aplicativo e firmware atualizados.</li>
+              <li>Evitar acessar as câmeras por Wi-Fi público sem VPN.</li>
+              <li>Não compartilhar o acesso com pessoas desnecessárias.</li>
+              <li>Revisar periodicamente os usuários cadastrados.</li>
+              <li>Usar rede separada para dispositivos de segurança, quando possível.</li>
+            </ul>
+            <p>Se o sistema for compartilhado com funcionários ou familiares, crie usuários individuais com permissões limitadas, em vez de uma conta única.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que influencia a qualidade do vídeo no celular?',
+        content: (
+          <div className="space-y-4">
+            <p>A imagem que chega ao celular é uma versão do vídeo original, adaptada à conexão. Uma câmera de alta resolução pode parecer ruim no celular se a rede não acompanhar.</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Fator</th>
+                    <th className="text-left p-3 text-white font-bold">Impacto no celular</th>
+                    <th className="text-left p-3 text-white font-bold">Recomendação prática</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Resolução da câmera</td><td className="p-3">Quanto maior, mais detalhe e mais banda necessária</td><td className="p-3">Equilibrar resolução e capacidade da rede</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Taxa de bits</td><td className="p-3">Taxa alta melhora a nitidez e aumenta o consumo de dados</td><td className="p-3">Stream principal no Wi-Fi e stream secundário no 4G</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Codec de compressão</td><td className="p-3">Codecs eficientes reduzem a banda sem perder qualidade</td><td className="p-3">Usar o codec eficiente que o equipamento e o app suportam</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Sinal Wi-Fi</td><td className="p-3">Sinal fraco causa travamentos e quedas</td><td className="p-3">Posicionar bem o roteador e os pontos de acesso</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Processamento do celular</td><td className="p-3">Aparelhos antigos podem não acompanhar a decodificação</td><td className="p-3">Testar em outro aparelho antes de concluir que há defeito</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Na prática, o ajuste mais eficaz é escolher a transmissão secundária quando estiver no 4G: ela consome menos dados e carrega mais rápido, e a principal fica para a rede local e a gravação.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais erros comuns comprometem o monitoramento?',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Manter a senha padrão de fábrica no gravador ou na câmera.</li>
+              <li>Ignorar atualizações de firmware e do aplicativo.</li>
+              <li>Cadastrar o dispositivo em uma rede Wi-Fi diferente da do equipamento.</li>
+              <li>Abrir portas no roteador sem necessidade e sem proteção.</li>
+              <li>Usar o mesmo usuário e a mesma senha para todos os acessos.</li>
+              <li>Não testar o acesso remoto depois da configuração.</li>
+              <li>Achar que o problema é sempre da câmera quando a falha está na rede.</li>
+            </ul>
+            <p>Outro erro é cadastrar o dispositivo sem confirmar o funcionamento local. Sem esse teste, não dá para saber se a falha está no equipamento, na rede ou no acesso remoto. Comece pelo teste mais simples e avance para o mais complexo. Quedas de energia e descargas elétricas também causam defeitos: veja <Link to="/blog/cameras-queimaram-depois-de-um-raio-como-evitar-nova-perda/" className="text-white underline hover:text-slate-300">câmeras queimaram depois de um raio</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quando chamar um técnico ou solicitar orçamento?',
+        content: (
+          <div className="space-y-4">
+            <p>Se o acesso local funciona, mas o remoto falha de forma persistente, ou se o gravador reinicia, esquenta ou apresenta erro de disco, o problema pode exigir diagnóstico com equipamento de teste e conhecimento de rede. Continuar tentando configurações aleatórias pode piorar o quadro. Chame um técnico quando:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>A câmera não aparece no aplicativo nem na rede local.</li>
+              <li>O gravador não é encontrado por IP nem por busca automática.</li>
+              <li>Há suspeita de defeito no cabeamento, no conector ou na fonte.</li>
+              <li>O acesso remoto exige configuração avançada de roteador, DDNS ou VPN.</li>
+              <li>O sistema falha com frequência depois de quedas de energia ou chuvas fortes.</li>
+              <li>É preciso instalar novos pontos, trocar equipamento ou fazer manutenção.</li>
+            </ul>
+            <p>A Intelsecsul faz diagnóstico gratuito pelo WhatsApp e, quando necessário, agenda visita técnica; consulte a taxa de visita. Veja a <Link to="/servicos/cameras-de-seguranca/monitoramento/" className="text-white underline hover:text-slate-300">instalação de câmeras com acesso pelo celular</Link>, a <Link to="/servicos/cameras-de-seguranca/manutencao/" className="text-white underline hover:text-slate-300">manutenção de câmeras</Link> e a página de <Link to="/servicos/cameras-de-seguranca/" className="text-white underline hover:text-slate-300">câmeras de segurança</Link>. Se prefere começar sem investimento inicial, conheça o <Link to="/servicos/aluguel-de-cameras-de-seguranca/" className="text-white underline hover:text-slate-300">aluguel de câmeras</Link>. Depois do diagnóstico, solicite um orçamento.</p>
+          </div>
+        ),
+      },
+    ],
+    relatedQuestions: [
+      {
+        question: 'É possível monitorar câmeras pelo celular fora de casa?',
+        answer: 'Sim, desde que o sistema esteja configurado para acesso remoto, em geral pela nuvem do fabricante. O teste fora do Wi-Fi confirma se a configuração está correta.',
+      },
+      {
+        question: 'Por que a câmera aparece no Wi-Fi, mas não no 4G?',
+        answer: 'Normalmente, o acesso remoto não foi configurado ou a nuvem do fabricante está desativada. Também pode haver CGNAT na internet do local, que impede o redirecionamento de portas.',
+      },
+      {
+        question: 'O aplicativo pode ser acessado por várias pessoas?',
+        answer: 'Sim, desde que cada pessoa tenha usuário e senha próprios. Compartilhar a mesma conta reduz o controle sobre quem acessa e dificulta identificar acessos indevidos.',
+      },
+      {
+        question: 'A Intelsecsul faz monitoramento das imagens?',
+        answer: 'Não. A empresa instala e mantém o equipamento. A central de monitoramento é serviço de terceiros, e o acompanhamento pelo celular é feito pelo próprio cliente.',
+      },
+      {
+        question: 'Com que frequência devo atualizar o aplicativo e o firmware?',
+        answer: 'Sempre que houver atualização disponível, seguindo o manual do fabricante. Elas corrigem falhas de segurança e melhoram a compatibilidade.',
+      },
+      {
+        question: 'A qualidade da imagem no celular depende da internet ou da câmera?',
+        answer: 'Das duas. A câmera define a resolução e a taxa de bits máximas, mas a internet e o processamento do celular determinam quanto disso chega até você.',
+      },
+    ],
+    internalLink: {
+      text: 'Quer ver as suas câmeras pelo celular? Descreva o local pelo WhatsApp para um diagnóstico gratuito.',
+      url: '/servicos/cameras-de-seguranca/monitoramento/',
+      linkText: 'Ver câmeras com acesso pelo celular',
+    },
+    whatsappMessage: 'Vim do blog e quero ajuda para ver minhas câmeras pelo celular',
+    ctaFinal: {
+      title: 'Precisa de ajuda com o acesso pelo celular?',
+      text: 'Fale com a Intelsecsul e receba um diagnóstico gratuito pelo WhatsApp para identificar a causa da falha. Depois, solicite um orçamento para a solução.',
       buttonText: 'Falar no WhatsApp agora',
     },
   },

@@ -111,7 +111,7 @@ export const PortasAutomaticasPage: React.FC = () => {
         },
         {
           question: 'Vocês atendem emergência para porta comercial travada?',
-          answer: 'Sim, disponibilizamos atendimento técnico prioritário para comércios e empresas com portas automáticas travadas, evitando riscos de segurança e prejuízos no atendimento.',
+          answer: 'Clientes com contrato de manutenção contam com atendimento emergencial, mediante disponibilidade técnica e taxa. Para os demais casos, descreva o problema pelo WhatsApp e verificamos a disponibilidade da equipe.',
         },
         {
           question: 'É possível automatizar uma porta ou portão que já existe?',

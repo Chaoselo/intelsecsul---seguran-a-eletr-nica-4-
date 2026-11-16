@@ -6,7 +6,7 @@ export interface MaintenanceFaqItem {
 export const MAINTENANCE_COMMON_FAQ: MaintenanceFaqItem[] = [
   {
     question: 'Qual é o prazo de atendimento em caso de emergência?',
-    answer: 'Curitiba e toda a Região Metropolitana contam com atendimento para chamados urgentes em até 12 horas, mediante disponibilidade técnica e taxa de emergência. Para manutenções não emergenciais, o agendamento padrão ocorre em até 48 horas úteis.',
+    answer: 'O atendimento emergencial em até 12 horas é um benefício dos clientes com contrato de manutenção, mediante disponibilidade técnica e taxa de emergência. Para os demais clientes, o atendimento depende da disponibilidade da equipe: descreva o problema pelo WhatsApp e informamos o prazo possível.',
   },
   {
     question: 'Como funciona o diagnóstico e a taxa de visita técnica?',

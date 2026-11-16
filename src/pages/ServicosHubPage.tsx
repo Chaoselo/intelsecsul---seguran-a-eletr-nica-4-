@@ -46,13 +46,13 @@ const MAINTENANCE_SOLUTIONS = [
   {
     title: 'Manutenção e conserto de portão eletrônico',
     url: '/servicos/portao-automatico/manutencao/',
-    description: 'Diagnóstico rápido pelo WhatsApp, atendimento de emergência em até 12 horas mediante taxa e disponibilidade técnica, e garantia de 3 meses em todas as marcas de motores.',
+    description: 'Diagnóstico rápido pelo WhatsApp, atendimento emergencial para clientes com contrato de manutenção e garantia de 3 meses em todas as marcas de motores.',
     badge: 'Portões e Motores',
   },
   {
     title: 'Manutenção e conserto de câmeras e CFTV',
     url: '/servicos/cameras-de-seguranca/manutencao/',
-    description: 'Assistência para câmeras IP, Wi-Fi e analógicas, DVR ou NVR apitando, sem imagem ou sem gravação. Atendimento emergencial em até 12 horas e garantia de 3 meses.',
+    description: 'Assistência para câmeras IP, Wi-Fi e analógicas, DVR ou NVR apitando, sem imagem ou sem gravação. Atendimento emergencial para clientes com contrato de manutenção e garantia de 3 meses.',
     badge: 'CFTV e Gravação',
   },
   {
@@ -64,7 +64,7 @@ const MAINTENANCE_SOLUTIONS = [
   {
     title: 'Contrato de manutenção preventiva e corretiva',
     url: '/servicos/contrato-de-manutencao/',
-    description: 'Visitas periódicas trimestrais, atendimento de chamados em até 48 horas úteis e emergência em até 12 horas para condomínios, empresas e comércios.',
+    description: 'Visitas periódicas trimestrais, atendimento de chamados em até 48 horas úteis e emergência em até 12 horas para condomínios, empresas e comércios com contrato.',
     badge: 'Planos Contratuais',
   },
 ];
@@ -237,7 +237,7 @@ export const ServicosHubPage: React.FC = () => {
               Manutenção e Conserto Especializados
             </h2>
             <p className="text-sm text-slate-300 leading-relaxed">
-              Equipe técnica própria e preparada para resolver defeitos com agilidade em Curitiba e Região Metropolitana. Atendimento emergencial em até 12 horas mediante disponibilidade e taxa.
+              Equipe técnica própria e preparada para resolver defeitos com agilidade em Curitiba e Região Metropolitana. Clientes com contrato de manutenção contam com atendimento emergencial em até 12 horas, mediante disponibilidade e taxa.
             </p>
           </div>
 
