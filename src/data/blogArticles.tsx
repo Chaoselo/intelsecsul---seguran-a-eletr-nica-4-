@@ -8388,6 +8388,931 @@ export const BLOG_ARTICLES: BlogArticleMeta[] = [
       buttonText: 'Falar no WhatsApp agora',
     },
   },
+  {
+    id: 'cameras-de-seguranca-sem-investimento-inicial',
+    slug: 'cameras-de-seguranca-sem-investimento-inicial',
+    title: 'Câmeras de Segurança sem Investimento Inicial: Como Fazer',
+    metaTitle: 'Câmeras de Segurança sem Investimento Inicial: Como Fazer',
+    metaDescription: 'Veja como instalar câmeras de segurança sem investimento inicial: o que o aluguel inclui, o que continua sendo cobrado, prazos de contrato e como começar.',
+    h1: 'Câmeras de segurança sem investimento inicial: como fazer',
+    category: 'Locação',
+    readTime: '9 min de leitura',
+    publishedDate: '2026-11-28',
+    summary: 'Entenda como ter câmeras de segurança sem investimento inicial pelo aluguel, o que muda no caixa em comparação com a compra, quais custos continuam existindo, como escolher o prazo e quais passos seguir para começar.',
+    keywords: [
+      'câmeras de segurança sem investimento inicial',
+      'câmeras de segurança sem pagar entrada',
+      'instalar câmeras sem comprar equipamento',
+      'aluguel de câmeras sem investimento',
+      'câmeras de segurança por mensalidade',
+      'aluguel de câmeras de segurança',
+    ],
+    intro: 'Para instalar câmeras de segurança sem investimento inicial, o caminho é o aluguel: você não compra os equipamentos, a instalação faz parte da mensalidade e o valor parte de R$ 249 por mês por ponto de câmera IP. O sistema completo (câmeras IP, gravador NVR, HD e switch PoE), a manutenção preventiva e corretiva e o acesso pelo celular e pelo computador ficam dentro do contrato. Este guia mostra o que "sem investimento inicial" significa na prática, o que muda no caixa em comparação com a compra, quais custos ainda podem existir, como escolher o prazo e quais são os passos para começar. Em Curitiba e região, a Intelsecsul instala e mantém sistemas alugados com a equipe técnica própria.',
+    sections: [
+      {
+        h2: 'Resumo rápido',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Sem investimento inicial quer dizer que você não paga pelo sistema de uma só vez: câmeras, gravador, HD, switch e instalação entram na mensalidade.</li>
+              <li>Isso não significa que o serviço é de graça: o gasto passa a ser mensal, durante o prazo do contrato.</li>
+              <li>Alguns itens continuam à parte, como nuvem, câmeras 4G ou solares, atendimento emergencial e taxa de visita.</li>
+              <li>Os prazos são de 6, 12, 24 e 36 meses, e os equipamentos são retirados sem taxa no fim do contrato.</li>
+              <li>O projeto começa em até 5 dias após a assinatura.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que significa instalar câmeras sem investimento inicial?',
+        content: (
+          <div className="space-y-4">
+            <p>Em uma compra, você paga de uma vez as câmeras, o gravador, o disco, o switch, os cabos e a mão de obra. No aluguel, esses itens passam a fazer parte da mensalidade. A tabela mostra o que muda em cada parte do sistema:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Item</th>
+                    <th className="text-left p-3 text-white font-bold">Na compra</th>
+                    <th className="text-left p-3 text-white font-bold">No aluguel</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Câmeras IP e acessórios</td><td className="p-3">Pagos de uma vez</td><td className="p-3">Dentro da mensalidade</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Gravador (NVR) e HD</td><td className="p-3">Pagos de uma vez</td><td className="p-3">Dentro da mensalidade</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Switch PoE</td><td className="p-3">Pago de uma vez</td><td className="p-3">Dentro da mensalidade</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Instalação</td><td className="p-3">Mão de obra paga à parte</td><td className="p-3">Faz parte da mensalidade</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Manutenção</td><td className="p-3">Paga quando surge a necessidade</td><td className="p-3">Preventiva e corretiva previstas no contrato</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Troca de HD</td><td className="p-3">Compra de um disco novo</td><td className="p-3">Prevista no contrato</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Para entender o passo a passo da contratação, veja <Link to="/blog/aluguel-de-cameras-de-seguranca-como-funciona/" className="text-white underline hover:text-slate-300">aluguel de câmeras de segurança: como funciona</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais são as formas de ter câmeras sem pagar tudo de uma vez?',
+        content: (
+          <div className="space-y-4">
+            <p>Existe mais de um caminho, e cada um tem vantagens e limites. Compare antes de decidir:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Caminho</th>
+                    <th className="text-left p-3 text-white font-bold">Como funciona</th>
+                    <th className="text-left p-3 text-white font-bold">Ponto de atenção</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Aluguel de câmeras</td><td className="p-3">Mensalidade por ponto, com equipamentos, instalação e manutenção</td><td className="p-3">Há prazo de contrato e multa proporcional na rescisão antecipada</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Compra parcelada</td><td className="p-3">Você compra o sistema e divide o pagamento</td><td className="p-3">O equipamento é seu, mas a manutenção e a troca de peças ficam por sua conta</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Começar com poucos pontos</td><td className="p-3">Instala só os pontos mais críticos e amplia depois</td><td className="p-3">A cobertura inicial é menor</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Aproveitar câmeras existentes</td><td className="p-3">Mantém o que funciona e troca só o que falhou</td><td className="p-3">Sistemas antigos podem ter custo alto de conserto</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Para comparar com calma, leia <Link to="/blog/comprar-ou-alugar-cameras-de-seguranca-comparacao-completa/" className="text-white underline hover:text-slate-300">comprar ou alugar câmeras de segurança: comparação completa</Link> e consulte o <Link to="/comparativos/compra-x-aluguel-de-cameras/" className="text-white underline hover:text-slate-300">comparativo entre compra e aluguel de câmeras</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que muda no seu caixa ao longo do contrato?',
+        content: (
+          <div className="space-y-4">
+            <p>O aluguel troca um grande gasto inicial por um valor mensal definido em contrato. A tabela mostra como isso aparece em cada momento:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Momento</th>
+                    <th className="text-left p-3 text-white font-bold">Na compra</th>
+                    <th className="text-left p-3 text-white font-bold">No aluguel</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Antes de começar</td><td className="p-3">Pagamento do sistema e da instalação</td><td className="p-3">Sem investimento inicial</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">No dia a dia</td><td className="p-3">Reparos e troca de peças quando surgem</td><td className="p-3">Manutenção e troca de HD previstas no contrato</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Quando surge um defeito</td><td className="p-3">Custo avaliado caso a caso</td><td className="p-3">Manutenção corretiva dentro do contrato</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">No fim do período</td><td className="p-3">Equipamento próprio, que envelhece com o tempo</td><td className="p-3">Equipamentos retirados sem taxa no fim do prazo</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Para entender como o valor mensal é formado, veja <Link to="/blog/quanto-custa-alugar-cameras-de-seguranca-curitiba/" className="text-white underline hover:text-slate-300">quanto custa alugar câmeras de segurança em Curitiba</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como começar a ter câmeras de segurança sem investimento inicial?',
+        content: (
+          <div className="space-y-4">
+            <p>O processo é direto e começa pelo WhatsApp. Siga esta ordem:</p>
+            <ol className="space-y-2 list-decimal list-inside">
+              <li>Descreva o local: tipo de imóvel, áreas que precisam de câmera e se há internet disponível.</li>
+              <li>Receba um diagnóstico gratuito pelo WhatsApp e, se for necessário, agende a visita técnica (consulte a taxa de visita).</li>
+              <li>Defina o número de pontos de câmera e o prazo do contrato.</li>
+              <li>Assine o contrato: o projeto começa em até 5 dias após a assinatura.</li>
+              <li>Teste as imagens com a equipe técnica e configure o acesso pelo celular e pelo computador.</li>
+            </ol>
+            <p>A mensalidade parte de R$ 249 por mês por ponto de câmera IP. O valor final depende do número de pontos e das características do projeto.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais custos continuam existindo?',
+        content: (
+          <div className="space-y-4">
+            <p>Sem investimento inicial não é o mesmo que sem custo. O gasto passa a ser mensal, e alguns itens são tratados à parte. Conhecer a lista evita surpresa:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Item</th>
+                    <th className="text-left p-3 text-white font-bold">Como é tratado</th>
+                    <th className="text-left p-3 text-white font-bold">Observação</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Mensalidade por ponto</td><td className="p-3">Parte de R$ 249 por mês por ponto de câmera IP</td><td className="p-3">Valor final conforme o projeto</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Internet e energia do local</td><td className="p-3">Por sua conta</td><td className="p-3">Sem internet, o acesso pelo celular não funciona</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Acesso à nuvem</td><td className="p-3">Plano separado, sob consulta</td><td className="p-3">Pergunte se você precisa dele</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Câmeras 4G ou solares</td><td className="p-3">Sob consulta</td><td className="p-3">Indicadas para pontos sem internet ou sem energia</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Visita técnica com deslocamento</td><td className="p-3">Consulte a taxa de visita</td><td className="p-3">Pergunte como funciona no seu caso</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Atendimento emergencial</td><td className="p-3">Depende de disponibilidade técnica e de taxa</td><td className="p-3">Fora da rotina de manutenção</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Infraestrutura complexa</td><td className="p-3">Avaliada na visita técnica</td><td className="p-3">Pode alterar o valor do projeto</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Para ver item por item o que a mensalidade cobre, leia <Link to="/blog/aluguel-de-cameras-o-que-esta-incluso-na-mensalidade/" className="text-white underline hover:text-slate-300">aluguel de câmeras: o que está incluso na mensalidade</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Qual prazo de contrato escolher?',
+        content: (
+          <div className="space-y-4">
+            <p>Os prazos de contrato são de 6, 12, 24 e 36 meses. A escolha depende de quanto tempo você precisa do sistema:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Perfil</th>
+                    <th className="text-left p-3 text-white font-bold">Prazo mais comum</th>
+                    <th className="text-left p-3 text-white font-bold">Por que</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Obras e canteiros</td><td className="p-3">6 a 12 meses</td><td className="p-3">Acompanha a duração da obra</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Empresas</td><td className="p-3">24 a 36 meses</td><td className="p-3">Uso contínuo e custo mensal estável</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Residências e outros locais</td><td className="p-3">Analisado caso a caso</td><td className="p-3">Depende do projeto e do tempo de uso</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Em caso de rescisão antes do prazo, a multa é proporcional, conforme o contrato. No fim do período, os equipamentos são retirados sem taxa. Peça as duas regras por escrito antes de assinar.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quando começar sem investimento inicial vale a pena?',
+        content: (
+          <div className="space-y-4">
+            <p>O aluguel costuma fazer sentido nestas situações:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Você quer proteger o local sem imobilizar dinheiro em equipamento.</li>
+              <li>Prefere um valor mensal definido em contrato a arcar com conserto e troca de peças.</li>
+              <li>Precisa de instalação rápida, com início do projeto em até 5 dias após a assinatura.</li>
+              <li>O uso é por tempo determinado, como uma obra.</li>
+              <li>Quer manutenção preventiva, corretiva e troca de HD dentro do contrato.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quando a compra pode fazer mais sentido?',
+        content: (
+          <div className="space-y-4">
+            <p>O aluguel não é a melhor escolha em todos os casos. A compra pode ser mais adequada quando:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Você pretende usar o sistema por muitos anos e tem verba disponível.</li>
+              <li>Quer ser dono do equipamento.</li>
+              <li>Já tem câmeras e infraestrutura em bom estado e precisa apenas de manutenção.</li>
+            </ul>
+            <p>Se já tem câmeras próprias, veja a <Link to="/servicos/cameras-de-seguranca/manutencao/" className="text-white underline hover:text-slate-300">manutenção de câmeras de segurança</Link> e o <Link to="/servicos/contrato-de-manutencao/" className="text-white underline hover:text-slate-300">contrato de manutenção</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como definir quantos pontos de câmera instalar no início?',
+        content: (
+          <div className="space-y-4">
+            <p>Como a mensalidade é calculada por ponto, vale priorizar o que mais importa. Uma boa ordem de prioridade costuma ser:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Entradas e saídas principais do local.</li>
+              <li>Garagem, quintal e áreas de passagem.</li>
+              <li>Pontos onde ficam mercadorias, caixa ou equipamentos de valor.</li>
+              <li>Cantos cegos que as primeiras câmeras não alcançam.</li>
+            </ul>
+            <p>A visita técnica ajuda a definir o ângulo e a quantidade de câmeras para o seu caso. Para ter uma referência, leia <Link to="/blog/quantas-cameras-de-seguranca-preciso-para-minha-casa/" className="text-white underline hover:text-slate-300">quantas câmeras de segurança preciso para minha casa</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como acompanhar as imagens depois da instalação?',
+        content: (
+          <div className="space-y-4">
+            <p>Você acompanha as câmeras ao vivo e as gravações pelo celular e pelo computador. O aluguel não inclui central de monitoramento: quem acompanha as imagens é você ou quem você autorizar. Para configurar o acesso e evitar falhas, veja <Link to="/blog/monitoramento-de-cameras-pelo-celular-como-configurar-e-evitar-falhas/" className="text-white underline hover:text-slate-300">como monitorar câmeras pelo celular sem falhas</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que preparar antes da visita técnica?',
+        content: (
+          <div className="space-y-4">
+            <p>Algumas informações aceleram a definição do projeto e evitam idas e vindas. Antes da visita, reúna:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Planta ou fotos do local, mostrando as áreas que precisam de câmera.</li>
+              <li>Lista dos pontos que você considera prioritários.</li>
+              <li>Informação sobre a internet disponível no local e onde fica o roteador.</li>
+              <li>Indicação de onde o gravador pode ficar, de preferência em local seguro e ventilado.</li>
+              <li>Prazo estimado de uso, para ajudar na escolha do contrato.</li>
+              <li>Quem vai receber a equipe e acompanhar os testes no dia da instalação.</li>
+            </ul>
+            <p>Com essas informações em mãos, o diagnóstico pelo WhatsApp fica mais preciso e a visita técnica rende mais.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais erros evitar ao contratar câmeras sem investimento inicial?',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Achar que não haverá nenhum custo, esquecendo da mensalidade e dos itens à parte.</li>
+              <li>Escolher o prazo sem considerar o tempo real de uso do sistema.</li>
+              <li>Comparar propostas sem a lista completa de equipamentos e serviços.</li>
+              <li>Não confirmar a regra de rescisão antecipada por escrito.</li>
+              <li>Contratar pontos demais no início sem avaliar o que é prioridade.</li>
+              <li>Esquecer que o acesso pelo celular depende da internet do local.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como pedir uma proposta de aluguel de câmeras?',
+        content: (
+          <div className="space-y-4">
+            <p>Descreva o local pelo WhatsApp e informe quantos pontos imagina, se há internet e por quanto tempo pretende usar o sistema. Você recebe um diagnóstico gratuito pelo WhatsApp e, depois, pode solicitar um orçamento conforme o projeto. Conheça a página de <Link to="/servicos/aluguel-de-cameras-de-seguranca/" className="text-white underline hover:text-slate-300">aluguel de câmeras de segurança</Link>.</p>
+            <p>Peça que a proposta traga a lista de equipamentos, o valor mensal por ponto, o prazo, a regra de rescisão antecipada e os itens cobrados à parte. Se algo importante estiver combinado só de palavra, peça para incluir no contrato.</p>
+          </div>
+        ),
+      },
+    ],
+    relatedQuestions: [
+      {
+        question: 'É possível instalar câmeras de segurança sem investimento inicial?',
+        answer: 'Sim, pelo aluguel. A instalação faz parte da mensalidade, que parte de R$ 249 por mês por ponto de câmera IP. Visita técnica com deslocamento e infraestrutura complexa são avaliadas à parte.',
+      },
+      {
+        question: 'Sem investimento inicial significa que é de graça?',
+        answer: 'Não. Você não compra os equipamentos, mas paga a mensalidade enquanto durar o contrato.',
+      },
+      {
+        question: 'Qual é o prazo do contrato de aluguel?',
+        answer: 'Os prazos são de 6, 12, 24 e 36 meses. Obras costumam ficar entre 6 e 12 meses, e empresas entre 24 e 36.',
+      },
+      {
+        question: 'O que acontece com os equipamentos no fim do contrato?',
+        answer: 'Os equipamentos são retirados sem taxa ao final do prazo.',
+      },
+      {
+        question: 'Em quanto tempo as câmeras são instaladas?',
+        answer: 'O projeto começa em até 5 dias após a assinatura do contrato. Infraestruturas mais complexas são avaliadas na visita técnica.',
+      },
+      {
+        question: 'Posso encerrar o contrato antes do prazo?',
+        answer: 'Pode haver rescisão antecipada com multa proporcional, conforme o contrato. Peça a regra por escrito antes de assinar.',
+      },
+    ],
+    internalLink: {
+      text: 'Quer ter câmeras de segurança sem investimento inicial? Descreva o local pelo WhatsApp para um diagnóstico gratuito.',
+      url: '/servicos/aluguel-de-cameras-de-seguranca/',
+      linkText: 'Ver aluguel de câmeras de segurança',
+    },
+    whatsappMessage: 'Vim do blog e quero instalar câmeras de segurança sem investimento inicial',
+    ctaFinal: {
+      title: 'Quer câmeras sem investimento inicial?',
+      text: 'Descreva o local pelo WhatsApp e receba um diagnóstico gratuito. Depois, solicite um orçamento.',
+      buttonText: 'Falar no WhatsApp agora',
+    },
+  },
+  {
+    id: 'preco-por-ponto-de-camera-como-o-valor-mensal-se-forma',
+    slug: 'preco-por-ponto-de-camera-como-o-valor-mensal-se-forma',
+    title: 'Preço por Ponto de Câmera: Como o Valor Mensal Se Forma',
+    metaTitle: 'Preço por Ponto de Câmera: Como o Valor Mensal Se Forma',
+    metaDescription: 'Entenda o preço por ponto de câmera no aluguel: o que é um ponto, o que já está incluso, o que muda o valor mensal e como comparar propostas.',
+    h1: 'Preço por ponto de câmera: como o valor mensal do aluguel se forma',
+    category: 'Locação',
+    readTime: '9 min de leitura',
+    publishedDate: '2026-11-28',
+    summary: 'Veja o que é um ponto de câmera, por que o aluguel é cobrado por ponto, o que já vem dentro do valor, quais fatores mudam a mensalidade e como comparar propostas pelo mesmo critério.',
+    keywords: [
+      'preço por ponto de câmera',
+      'valor por ponto de câmera',
+      'aluguel de câmeras por ponto',
+      'como é calculado o aluguel de câmeras',
+      'mensalidade por ponto de câmera',
+      'ponto de câmera de segurança',
+      'aluguel de câmeras de segurança',
+    ],
+    intro: 'No aluguel de câmeras de segurança IP, o preço é definido por ponto de câmera, e o valor parte de R$ 249 por mês por ponto. Esse valor já inclui a câmera, o sistema que o projeto precisar (como gravador NVR, HD e switch PoE), a instalação e a manutenção preventiva e corretiva. O total da mensalidade depende de quantos pontos o local tem e de como o projeto é montado. Este guia explica o que é um ponto de câmera, o que já vem dentro do valor, o que faz a mensalidade subir ou descer, como estimar o número de pontos do seu local e como comparar propostas sem se confundir. Em Curitiba e região, a Intelsecsul define o valor exato depois de analisar o ambiente.',
+    sections: [
+      {
+        h2: 'Resumo rápido',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Um ponto é cada local onde uma câmera fica instalada e funcionando, com tudo o que ela precisa para gravar e transmitir imagens.</li>
+              <li>O valor parte de R$ 249 por mês por ponto de câmera IP, com instalação e manutenção inclusas.</li>
+              <li>Gravador, HD e switch não são cobrados à parte: fazem parte da mensalidade.</li>
+              <li>Número de pontos, tipo de ambiente, infraestrutura e prazo ajudam a definir o valor final.</li>
+              <li>Para comparar propostas, use sempre os mesmos critérios, e não apenas o menor valor por ponto.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que é um ponto de câmera e por que o aluguel é cobrado por ponto?',
+        content: (
+          <div className="space-y-4">
+            <h3 className="text-lg sm:text-xl font-bold text-white">O que conta como um ponto</h3>
+            <p>Um ponto de câmera é cada posição do local que recebe uma câmera, com o cabeamento, a configuração e o ajuste de ângulo necessários para ela funcionar. Se o projeto prevê quatro câmeras, são quatro pontos, mesmo que todas gravem no mesmo gravador.</p>
+            <h3 className="text-lg sm:text-xl font-bold text-white pt-2">Por que cobrar por ponto</h3>
+            <p>A cobrança por ponto deixa o valor fácil de entender e de ajustar. Quem precisa de poucas câmeras paga por poucos pontos, e quem precisa de mais cobertura acrescenta pontos. Assim, a mensalidade acompanha o tamanho real do projeto, e você consegue comparar propostas pela mesma unidade.</p>
+            <p>Para entender o passo a passo do contrato, veja <Link to="/blog/aluguel-de-cameras-de-seguranca-como-funciona/" className="text-white underline hover:text-slate-300">aluguel de câmeras de segurança: como funciona</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que já está incluso no valor por ponto?',
+        content: (
+          <div className="space-y-4">
+            <p>O valor mensal reúne o que, na compra, seria pago em itens separados. A tabela mostra como cada parte entra na conta:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Parte do sistema</th>
+                    <th className="text-left p-3 text-white font-bold">Como entra no valor</th>
+                    <th className="text-left p-3 text-white font-bold">Observação</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Câmera IP e acessórios</td><td className="p-3">Dentro da mensalidade</td><td className="p-3">Tipo definido conforme o ambiente</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Gravador (NVR), HD e switch PoE</td><td className="p-3">Dentro da mensalidade</td><td className="p-3">Não são cobrados à parte</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Instalação</td><td className="p-3">Faz parte da mensalidade</td><td className="p-3">Sem investimento inicial</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Manutenção preventiva e corretiva</td><td className="p-3">Prevista no contrato</td><td className="p-3">Conforme as regras do contrato</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Troca de HD</td><td className="p-3">Prevista no contrato</td><td className="p-3">Substituição quando o disco apresenta defeito</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Acesso pelo celular e pelo computador</td><td className="p-3">Dentro da mensalidade</td><td className="p-3">Depende da internet do local</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Para ver item por item, leia <Link to="/blog/aluguel-de-cameras-o-que-esta-incluso-na-mensalidade/" className="text-white underline hover:text-slate-300">aluguel de câmeras: o que está incluso na mensalidade</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que faz o valor por ponto mudar?',
+        content: (
+          <div className="space-y-4">
+            <p>O valor de partida é uma referência. O número final é definido depois de conhecer o local, porque alguns fatores mudam o projeto:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Fator</th>
+                    <th className="text-left p-3 text-white font-bold">Como pode influenciar o valor</th>
+                    <th className="text-left p-3 text-white font-bold">O que informar na proposta</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Número de pontos</td><td className="p-3">Define o total da mensalidade</td><td className="p-3">Áreas que precisam de câmera</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Tipo de ambiente</td><td className="p-3">Áreas externas, galpões ou locais amplos pedem projetos diferentes</td><td className="p-3">Se o local é interno, externo ou misto</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Infraestrutura</td><td className="p-3">Distâncias, passagem de cabos e condições do local podem alterar o projeto</td><td className="p-3">Tamanho do terreno e dificuldades de acesso</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Projeto comercial ou industrial</td><td className="p-3">Pode custar mais, conforme a infraestrutura do local</td><td className="p-3">Atividade e tamanho do local</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Prazo do contrato</td><td className="p-3">Faz parte da proposta, com opções de 6, 12, 24 e 36 meses</td><td className="p-3">Por quanto tempo você pretende usar o sistema</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Itens sob consulta</td><td className="p-3">Nuvem, câmeras 4G ou solares e outros recursos são tratados à parte</td><td className="p-3">Se há pontos sem internet ou sem energia</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Por isso, evite fechar uma conta só com o valor de partida. Descreva o local e peça o valor por ponto e o total da mensalidade por escrito.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como estimar quantos pontos o seu local precisa?',
+        content: (
+          <div className="space-y-4">
+            <p>Chegar a uma estimativa antes de pedir proposta ajuda a conversar com mais segurança. Siga esta ordem:</p>
+            <ol className="space-y-2 list-decimal list-inside">
+              <li>Liste as áreas que precisam de imagem: entradas, garagem, quintal, caixa, estoque, corredores.</li>
+              <li>Marque quais são prioritárias e quais podem esperar.</li>
+              <li>Defina quantas câmeras cada área precisa para ser vista sem pontos cegos.</li>
+              <li>Some os pontos e anote onde ficaria o gravador e como é a internet do local.</li>
+              <li>Envie essa lista pelo WhatsApp e confirme o número final na visita técnica.</li>
+            </ol>
+            <p>Para ter uma referência por tipo de imóvel, leia <Link to="/blog/quantas-cameras-de-seguranca-preciso-para-minha-casa/" className="text-white underline hover:text-slate-300">quantas câmeras de segurança preciso para minha casa</Link>. Para comércios e empresas, a visita técnica confirma o número final.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como comparar propostas pelo mesmo critério?',
+        content: (
+          <div className="space-y-4">
+            <p>Dois orçamentos com valores diferentes por ponto podem não ser comparáveis. Antes de decidir, coloque as propostas lado a lado com estes critérios:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Critério</th>
+                    <th className="text-left p-3 text-white font-bold">Pergunta para fazer</th>
+                    <th className="text-left p-3 text-white font-bold">Por que importa</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Valor por ponto</td><td className="p-3">É o valor mensal por ponto e qual é o total mensal?</td><td className="p-3">Evita comparar números diferentes</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Equipamentos</td><td className="p-3">Gravador, HD e switch estão inclusos?</td><td className="p-3">Itens à parte aumentam o custo real</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Tipo de câmera</td><td className="p-3">Qual modelo e qual finalidade em cada ponto?</td><td className="p-3">Câmeras diferentes entregam imagens diferentes</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Instalação</td><td className="p-3">Está inclusa ou é cobrada à parte?</td><td className="p-3">Muda o investimento inicial</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Manutenção</td><td className="p-3">Preventiva e corretiva estão previstas?</td><td className="p-3">Define quem paga o conserto</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Prazo e rescisão</td><td className="p-3">Qual é o prazo e como é a multa antecipada?</td><td className="p-3">Afeta o compromisso assumido</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Itens à parte</td><td className="p-3">O que é cobrado além da mensalidade?</td><td className="p-3">Mostra o custo completo</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Se uma proposta tiver valor por ponto muito menor, confira o que ficou de fora. Pode ser que instalação, manutenção ou HD estejam fora do preço.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais custos ficam fora do valor por ponto?',
+        content: (
+          <div className="space-y-4">
+            <p>Alguns itens dependem do projeto e são tratados à parte. Conhecer a lista evita surpresa:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Acesso à nuvem, em plano separado e sob consulta.</li>
+              <li>Câmeras 4G ou solares, indicadas para pontos sem internet ou sem energia.</li>
+              <li>Atendimento emergencial, sujeito à disponibilidade técnica e à taxa.</li>
+              <li>Visita técnica com deslocamento, com taxa de visita sob consulta.</li>
+              <li>Infraestrutura complexa, avaliada na visita e que pode alterar o valor.</li>
+            </ul>
+            <p>O aluguel também não inclui central de monitoramento: você acompanha as imagens pelo celular ou pelo computador, e a central que vigia as câmeras é um serviço de terceiros.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como o prazo do contrato entra na conta?',
+        content: (
+          <div className="space-y-4">
+            <p>O prazo faz parte da proposta e ajuda a definir o tipo de contrato. Veja como costuma ser usado:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Perfil</th>
+                    <th className="text-left p-3 text-white font-bold">Prazo mais comum</th>
+                    <th className="text-left p-3 text-white font-bold">Observação</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Obras e canteiros</td><td className="p-3">6 a 12 meses</td><td className="p-3">Acompanha a duração da obra</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Empresas</td><td className="p-3">24 a 36 meses</td><td className="p-3">Uso contínuo e custo mensal definido</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Residências e outros locais</td><td className="p-3">Analisado caso a caso</td><td className="p-3">Depende do projeto e do tempo de uso</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Os prazos são de 6, 12, 24 e 36 meses. Em caso de rescisão antes do prazo, a multa é proporcional, conforme o contrato. No fim do período, os equipamentos são retirados sem taxa.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O preço por ponto compensa em comparação com a compra?',
+        content: (
+          <div className="space-y-4">
+            <p>Depende do tempo de uso, do tamanho do sistema e da forma como você prefere gastar. Na compra, você paga tudo de uma vez e depois cuida de conserto e troca de peças. No aluguel, o gasto é mensal, e a manutenção está no contrato.</p>
+            <p>Para um estudo completo, leia <Link to="/blog/comprar-ou-alugar-cameras-de-seguranca-comparacao-completa/" className="text-white underline hover:text-slate-300">comprar ou alugar câmeras de segurança: comparação completa</Link> e veja o <Link to="/comparativos/compra-x-aluguel-de-cameras/" className="text-white underline hover:text-slate-300">comparativo entre compra e aluguel de câmeras</Link>. Se a dúvida é sobre começar sem desembolso inicial, leia <Link to="/blog/cameras-de-seguranca-sem-investimento-inicial/" className="text-white underline hover:text-slate-300">câmeras de segurança sem investimento inicial: como fazer</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como o preço por ponto aparece em cada tipo de local?',
+        content: (
+          <div className="space-y-4">
+            <p>O número de pontos e as exigências mudam de um local para outro. Em linhas gerais:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Casas costumam concentrar os pontos em entradas, garagem e quintal.</li>
+              <li>Comércios dão prioridade a caixa, estoque, acessos e áreas de atendimento. Veja as <Link to="/servicos/cameras-de-seguranca/comercial/" className="text-white underline hover:text-slate-300">câmeras de segurança para comércio</Link>.</li>
+              <li>Condomínios trabalham com áreas comuns, portarias e garagens. Veja as <Link to="/servicos/cameras-de-seguranca/condominio/" className="text-white underline hover:text-slate-300">câmeras de segurança para condomínio</Link>.</li>
+              <li>Obras precisam de prazo curto e flexível, e o contrato acompanha a duração da obra.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais perguntas fazer antes de fechar o valor?',
+        content: (
+          <div className="space-y-4">
+            <p>Leve esta lista para a conversa com qualquer empresa e confira se as respostas estão no contrato:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Qual é o valor mensal por ponto e qual é o total mensal do projeto?</li>
+              <li>Quais equipamentos fazem parte da mensalidade?</li>
+              <li>A instalação é cobrada à parte?</li>
+              <li>O que a manutenção preventiva e a corretiva cobrem?</li>
+              <li>Qual é o prazo e como funciona a rescisão antecipada?</li>
+              <li>O que é cobrado além da mensalidade?</li>
+              <li>O que acontece com os equipamentos no fim do contrato?</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais erros evitar ao analisar o preço por ponto?',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Comparar só o valor por ponto, sem olhar o que está incluso.</li>
+              <li>Esquecer que o total depende do número de pontos.</li>
+              <li>Fechar o contrato sem conferir o prazo e a regra de rescisão.</li>
+              <li>Contratar pontos demais sem definir as prioridades.</li>
+              <li>Deixar de perguntar o que é cobrado à parte.</li>
+              <li>Esperar que o valor de partida seja o preço final de qualquer projeto.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como pedir uma proposta com o valor por ponto detalhado?',
+        content: (
+          <div className="space-y-4">
+            <p>Descreva o local pelo WhatsApp e informe quantos pontos imagina, se há internet e por quanto tempo pretende usar o sistema. Você recebe um diagnóstico gratuito pelo WhatsApp e, depois, pode solicitar um orçamento conforme o projeto. Conheça a página de <Link to="/servicos/aluguel-de-cameras-de-seguranca/" className="text-white underline hover:text-slate-300">aluguel de câmeras de segurança</Link>.</p>
+            <p>Peça que a proposta traga o valor mensal por ponto, o total mensal, a lista de equipamentos e serviços, o prazo, a regra de rescisão e os itens cobrados à parte. Para ver como o custo é montado em um caso real, leia <Link to="/blog/quanto-custa-alugar-cameras-de-seguranca-curitiba/" className="text-white underline hover:text-slate-300">quanto custa alugar câmeras de segurança em Curitiba</Link>.</p>
+          </div>
+        ),
+      },
+    ],
+    relatedQuestions: [
+      {
+        question: 'O que é um ponto de câmera?',
+        answer: 'É cada posição do local que recebe uma câmera, com o cabeamento, a configuração e o ajuste necessários para ela funcionar. A mensalidade é calculada pelo número de pontos.',
+      },
+      {
+        question: 'Quanto custa cada ponto de câmera no aluguel?',
+        answer: 'O valor parte de R$ 249 por mês por ponto de câmera IP, com instalação e manutenção inclusas. O valor final depende do projeto e é definido depois de analisar o local.',
+      },
+      {
+        question: 'Gravador, HD e switch são cobrados à parte?',
+        answer: 'Não. O sistema completo, incluindo gravador NVR, HD e switch PoE, faz parte da mensalidade.',
+      },
+      {
+        question: 'A instalação é cobrada à parte?',
+        answer: 'Não. A instalação faz parte da mensalidade, sem investimento inicial. Infraestruturas mais complexas são avaliadas na visita técnica e podem alterar o valor.',
+      },
+      {
+        question: 'O prazo do contrato muda o valor?',
+        answer: 'O prazo faz parte da proposta, com opções de 6, 12, 24 e 36 meses. Peça o valor por ponto e o total mensal para o prazo que você pretende contratar.',
+      },
+      {
+        question: 'Projetos comerciais e industriais têm o mesmo valor por ponto?',
+        answer: 'Esses projetos podem custar mais, conforme a infraestrutura do local. O valor é definido depois da análise do ambiente.',
+      },
+    ],
+    internalLink: {
+      text: 'Quer saber o valor mensal para o seu local? Descreva o ambiente pelo WhatsApp para um diagnóstico gratuito.',
+      url: '/servicos/aluguel-de-cameras-de-seguranca/',
+      linkText: 'Ver aluguel de câmeras de segurança',
+    },
+    whatsappMessage: 'Vim do blog e quero saber o valor por ponto de câmera no aluguel',
+    ctaFinal: {
+      title: 'Quer saber o valor para o seu local?',
+      text: 'Descreva o ambiente pelo WhatsApp e receba um diagnóstico gratuito. Depois, solicite um orçamento.',
+      buttonText: 'Falar no WhatsApp agora',
+    },
+  },
+  {
+    id: 'contrato-de-aluguel-de-cameras-prazos-6-a-36-meses',
+    slug: 'contrato-de-aluguel-de-cameras-prazos-6-a-36-meses',
+    title: 'Contrato de Aluguel de Câmeras: Prazos de 6 a 36 Meses',
+    metaTitle: 'Contrato de Aluguel de Câmeras: Prazos de 6 a 36 Meses',
+    metaDescription: 'Entenda o contrato de aluguel de câmeras: prazos de 6, 12, 24 e 36 meses, rescisão antecipada, fim do contrato e o que conferir antes de assinar.',
+    h1: 'Contrato de aluguel de câmeras: prazos de 6 a 36 meses e o que conferir',
+    category: 'Locação',
+    readTime: '9 min de leitura',
+    publishedDate: '2026-11-28',
+    summary: 'Veja como funciona o contrato de aluguel de câmeras de segurança: os prazos de 6, 12, 24 e 36 meses, como escolher o seu, o que acontece na rescisão antecipada e no fim do contrato e o que conferir antes de assinar.',
+    keywords: [
+      'contrato de aluguel de câmeras',
+      'prazo contrato aluguel de câmeras',
+      'contrato de aluguel de câmeras de segurança',
+      'rescisão contrato aluguel de câmeras',
+      'aluguel de câmeras 12 meses',
+      'aluguel de câmeras 24 meses',
+      'aluguel de câmeras de segurança',
+    ],
+    intro: 'O contrato de aluguel de câmeras de segurança tem prazos de 6, 12, 24 ou 36 meses. Obras costumam usar de 6 a 12 meses, empresas de 24 a 36 meses, e os demais locais são analisados caso a caso. Em caso de rescisão antes do prazo, a multa é proporcional, e os equipamentos são retirados sem taxa no fim do contrato. O projeto começa em até 5 dias após a assinatura. Este guia explica o que o contrato define, como escolher o prazo, o que acontece na rescisão antecipada e no fim do período e o que conferir antes de assinar. Em Curitiba e região, a Intelsecsul apresenta a proposta e o contrato depois de analisar o local.',
+    sections: [
+      {
+        h2: 'Resumo rápido',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Os prazos são de 6, 12, 24 e 36 meses, e a escolha depende do tempo de uso do sistema.</li>
+              <li>A mensalidade parte de R$ 249 por mês por ponto de câmera IP, com instalação e manutenção inclusas.</li>
+              <li>Rescisão antes do prazo tem multa proporcional, conforme o contrato.</li>
+              <li>No fim do prazo, os equipamentos são retirados sem taxa.</li>
+              <li>Leia o contrato inteiro e peça por escrito tudo o que foi combinado de palavra.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que o contrato de aluguel de câmeras define?',
+        content: (
+          <div className="space-y-4">
+            <p>O contrato é o documento que vale na relação entre você e a empresa. Ele reúne as regras do aluguel, e a tabela mostra o que cada parte costuma definir:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Parte do contrato</th>
+                    <th className="text-left p-3 text-white font-bold">O que define</th>
+                    <th className="text-left p-3 text-white font-bold">Por que conferir</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Equipamentos</td><td className="p-3">Lista de câmeras, gravador, HD, switch e o que o projeto precisar</td><td className="p-3">Mostra o que está dentro da mensalidade</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Valor mensal</td><td className="p-3">Valor por ponto e total mensal</td><td className="p-3">Evita diferença entre proposta e contrato</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Prazo</td><td className="p-3">Duração do contrato em meses</td><td className="p-3">Define por quanto tempo você assume o compromisso</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Manutenção</td><td className="p-3">O que a preventiva e a corretiva cobrem</td><td className="p-3">Define quem resolve falhas</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Rescisão antecipada</td><td className="p-3">Multa proporcional</td><td className="p-3">Mostra o custo de encerrar antes</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Fim do contrato</td><td className="p-3">Retirada dos equipamentos sem taxa</td><td className="p-3">Evita dúvida na hora de encerrar</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Itens à parte</td><td className="p-3">Nuvem, câmeras 4G ou solares e atendimento emergencial</td><td className="p-3">Mostra o que não está na mensalidade</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Para entender o passo a passo da contratação, veja <Link to="/blog/aluguel-de-cameras-de-seguranca-como-funciona/" className="text-white underline hover:text-slate-300">aluguel de câmeras de segurança: como funciona</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais prazos de contrato existem?',
+        content: (
+          <div className="space-y-4">
+            <p>Os prazos são de 6, 12, 24 e 36 meses. Cada um atende a um tipo de uso:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Prazo</th>
+                    <th className="text-left p-3 text-white font-bold">Para quem costuma servir</th>
+                    <th className="text-left p-3 text-white font-bold">Observação</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">6 meses</td><td className="p-3">Obras e usos por tempo determinado</td><td className="p-3">Acompanha a duração da obra</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">12 meses</td><td className="p-3">Obras mais longas e projetos com prazo definido</td><td className="p-3">Obras costumam ficar entre 6 e 12 meses</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">24 meses</td><td className="p-3">Empresas com uso contínuo</td><td className="p-3">Empresas costumam contratar entre 24 e 36 meses</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">36 meses</td><td className="p-3">Empresas com uso contínuo e longo</td><td className="p-3">Custo mensal definido por mais tempo</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Residências, condomínios e outros locais são analisados caso a caso, de acordo com o projeto e com o tempo de uso previsto.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como escolher o prazo do contrato?',
+        content: (
+          <div className="space-y-4">
+            <p>Não existe prazo certo para todos. Pense no tempo real de uso e siga esta ordem:</p>
+            <ol className="space-y-2 list-decimal list-inside">
+              <li>Estime por quanto tempo você precisa do sistema: uma obra, um período definido ou uso contínuo.</li>
+              <li>Considere se o local pode mudar de endereço ou de atividade durante o contrato.</li>
+              <li>Compare o valor mensal para os prazos possíveis, pedindo a proposta por escrito.</li>
+              <li>Confira a regra de rescisão antecipada para o prazo escolhido.</li>
+              <li>Escolha o prazo que combina com o seu uso, e não apenas o menor valor mensal.</li>
+            </ol>
+            <p>Para entender como o valor mensal é formado, leia <Link to="/blog/preco-por-ponto-de-camera-como-o-valor-mensal-se-forma/" className="text-white underline hover:text-slate-300">preço por ponto de câmera: como o valor mensal se forma</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Qual prazo faz mais sentido para obras, empresas, condomínios e casas?',
+        content: (
+          <div className="space-y-4">
+            <p>Cada perfil tem necessidades diferentes, e o prazo precisa acompanhar o uso real do sistema:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Obras: prazos de 6 a 12 meses acompanham o cronograma. Combine o que acontece se a obra terminar antes ou atrasar.</li>
+              <li>Empresas: prazos de 24 a 36 meses combinam com uso contínuo e dão estabilidade ao custo mensal.</li>
+              <li>Condomínios: analisados caso a caso, de acordo com as áreas comuns, o número de pontos e o tempo de uso. Veja as <Link to="/servicos/cameras-de-seguranca/condominio/" className="text-white underline hover:text-slate-300">câmeras de segurança para condomínio</Link>.</li>
+              <li>Residências: analisadas caso a caso, conforme o tempo em que você pretende usar o sistema no local.</li>
+            </ul>
+            <p>Se o seu caso não se encaixa em nenhum deles, descreva a situação pelo WhatsApp e o prazo é definido junto com o projeto.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que acontece se eu quiser encerrar antes do prazo?',
+        content: (
+          <div className="space-y-4">
+            <p>A rescisão antecipada é possível, com multa proporcional, conforme o contrato. Como o cálculo depende do prazo contratado e do tempo restante, peça a regra por escrito. A tabela mostra o que perguntar:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Situação</th>
+                    <th className="text-left p-3 text-white font-bold">Como funciona</th>
+                    <th className="text-left p-3 text-white font-bold">O que pedir por escrito</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Encerrar antes do prazo</td><td className="p-3">Multa proporcional, conforme o contrato</td><td className="p-3">Como é calculada e a partir de quando vale</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Mudança de endereço</td><td className="p-3">Depende do que estiver previsto no contrato</td><td className="p-3">O que fazer com o sistema instalado</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Obra que termina antes</td><td className="p-3">Depende do contrato</td><td className="p-3">Regra para o encerramento antecipado</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Fim do prazo</td><td className="p-3">Equipamentos retirados sem taxa</td><td className="p-3">Data e forma da retirada</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Quanto mais claro o contrato, menor a chance de surpresa. Se tiver dúvida sobre o texto, peça esclarecimento antes de assinar ou consulte um advogado de sua confiança.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que acontece no fim do contrato?',
+        content: (
+          <div className="space-y-4">
+            <p>No fim do prazo, os equipamentos são retirados sem taxa. Para o encerramento ocorrer sem problemas, prepare-se com antecedência:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Combine com a empresa a data da retirada.</li>
+              <li>Salve as gravações importantes antes que o gravador seja retirado.</li>
+              <li>Avise quem usa o acesso pelo celular de que ele será encerrado.</li>
+              <li>Se quiser continuar usando o sistema, converse antes do fim do prazo.</li>
+              <li>Confirme por escrito o encerramento do contrato.</li>
+            </ul>
+            <p>Decidir com antecedência se o sistema continua ou não evita correria na data da retirada.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que o contrato precisa trazer sobre equipamentos e manutenção?',
+        content: (
+          <div className="space-y-4">
+            <p>A mensalidade inclui o sistema completo, a instalação, a manutenção preventiva e corretiva e a troca de HD. Confira se o contrato descreve:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Lista de equipamentos por ponto e por local.</li>
+              <li>O que a manutenção preventiva cobre e com que frequência.</li>
+              <li>Como pedir a manutenção corretiva e qual é o prazo de atendimento.</li>
+              <li>Regra para a troca de HD com defeito.</li>
+              <li>Quem cuida da energia e da internet do local.</li>
+              <li>Regra para dano por descarga elétrica, vandalismo ou mau uso.</li>
+            </ul>
+            <p>Para ver item por item o que a mensalidade inclui, leia <Link to="/blog/aluguel-de-cameras-o-que-esta-incluso-na-mensalidade/" className="text-white underline hover:text-slate-300">aluguel de câmeras: o que está incluso na mensalidade</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais etapas vão da proposta à instalação?',
+        content: (
+          <div className="space-y-4">
+            <p>Entender o caminho ajuda a planejar o início do sistema. A tabela resume as etapas:</p>
+            <div className="overflow-x-auto -mx-4 sm:mx-0">
+              <table className="w-full text-sm border-collapse min-w-[640px]">
+                <thead>
+                  <tr className="border-b border-slate-700">
+                    <th className="text-left p-3 text-white font-bold">Etapa</th>
+                    <th className="text-left p-3 text-white font-bold">O que acontece</th>
+                    <th className="text-left p-3 text-white font-bold">O que conferir</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-300">
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Proposta</td><td className="p-3">Você descreve o local e recebe o valor por ponto</td><td className="p-3">Total mensal e itens à parte</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Visita técnica</td><td className="p-3">A equipe avalia o local, quando necessário</td><td className="p-3">Consulte a taxa de visita</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Assinatura</td><td className="p-3">Você assina o contrato do prazo escolhido</td><td className="p-3">Prazo, rescisão e lista de equipamentos</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Início do projeto</td><td className="p-3">Em até 5 dias após a assinatura</td><td className="p-3">Data combinada para a instalação</td></tr>
+                  <tr className="border-b border-slate-800"><td className="p-3 font-semibold text-white">Instalação e testes</td><td className="p-3">A equipe instala e testa com você</td><td className="p-3">Imagem e gravação em cada ponto</td></tr>
+                  <tr><td className="p-3 font-semibold text-white">Acesso</td><td className="p-3">Configuração para o celular e o computador</td><td className="p-3">Quem terá acesso e senhas</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Para o caso de quem quer começar sem desembolso, veja <Link to="/blog/cameras-de-seguranca-sem-investimento-inicial/" className="text-white underline hover:text-slate-300">câmeras de segurança sem investimento inicial: como fazer</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais itens ficam fora da mensalidade?',
+        content: (
+          <div className="space-y-4">
+            <p>Alguns recursos dependem do projeto e são tratados à parte:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Acesso à nuvem, em plano separado e sob consulta.</li>
+              <li>Câmeras 4G ou solares, sob consulta.</li>
+              <li>Atendimento emergencial, sujeito à disponibilidade técnica e à taxa.</li>
+              <li>Visita técnica com deslocamento, com taxa de visita sob consulta.</li>
+              <li>Infraestrutura complexa, avaliada na visita e que pode alterar o valor.</li>
+            </ul>
+            <p>O aluguel também não inclui central de monitoramento: você acompanha as imagens pelo celular ou pelo computador, e a central que vigia as câmeras é um serviço de terceiros.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'Aluguel ou compra: qual contrato combina com você?',
+        content: (
+          <div className="space-y-4">
+            <p>No aluguel, há prazo, mensalidade e manutenção no contrato. Na compra, você paga o sistema de uma vez, é dono do equipamento e cuida do conserto. A escolha depende do tempo de uso e da forma como você prefere gastar.</p>
+            <p>Para comparar com calma, leia <Link to="/blog/comprar-ou-alugar-cameras-de-seguranca-comparacao-completa/" className="text-white underline hover:text-slate-300">comprar ou alugar câmeras de segurança: comparação completa</Link> e consulte o <Link to="/comparativos/compra-x-aluguel-de-cameras/" className="text-white underline hover:text-slate-300">comparativo entre compra e aluguel de câmeras</Link>.</p>
+          </div>
+        ),
+      },
+      {
+        h2: 'O que conferir antes de assinar?',
+        content: (
+          <div className="space-y-4">
+            <p>Leia o contrato inteiro, com calma, e confirme estes pontos:</p>
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Valor mensal por ponto e valor total.</li>
+              <li>Prazo do contrato e data de início.</li>
+              <li>Regra de rescisão antecipada, com o cálculo da multa.</li>
+              <li>Equipamentos listados por ponto e por local.</li>
+              <li>Manutenção preventiva e corretiva, com o que cada uma cobre.</li>
+              <li>Itens cobrados à parte.</li>
+              <li>Retirada dos equipamentos no fim do prazo, sem taxa.</li>
+              <li>Contato para chamados e como pedir atendimento.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Quais erros evitar ao contratar um aluguel de câmeras?',
+        content: (
+          <div className="space-y-4">
+            <ul className="space-y-2 list-disc list-inside">
+              <li>Escolher o prazo pelo valor mensal, sem pensar no tempo de uso.</li>
+              <li>Assinar sem ler a regra de rescisão antecipada.</li>
+              <li>Deixar combinados importantes só de palavra.</li>
+              <li>Não perguntar o que é cobrado à parte.</li>
+              <li>Esquecer de salvar as gravações antes da retirada dos equipamentos.</li>
+              <li>Contratar pontos demais sem definir prioridades.</li>
+            </ul>
+          </div>
+        ),
+      },
+      {
+        h2: 'Como pedir a proposta e o contrato?',
+        content: (
+          <div className="space-y-4">
+            <p>Descreva o local pelo WhatsApp e informe quantos pontos imagina, se há internet e por quanto tempo pretende usar o sistema. Você recebe um diagnóstico gratuito pelo WhatsApp e, depois, pode solicitar um orçamento conforme o projeto. Conheça a página de <Link to="/servicos/aluguel-de-cameras-de-seguranca/" className="text-white underline hover:text-slate-300">aluguel de câmeras de segurança</Link>.</p>
+            <p>Peça a proposta e o contrato para ler antes de decidir. Para empresas e comércios, veja também as <Link to="/servicos/cameras-de-seguranca/comercial/" className="text-white underline hover:text-slate-300">câmeras de segurança para comércio</Link>. Para entender quanto o aluguel custa, leia <Link to="/blog/quanto-custa-alugar-cameras-de-seguranca-curitiba/" className="text-white underline hover:text-slate-300">quanto custa alugar câmeras de segurança em Curitiba</Link>.</p>
+          </div>
+        ),
+      },
+    ],
+    relatedQuestions: [
+      {
+        question: 'Quais são os prazos do contrato de aluguel de câmeras?',
+        answer: 'Os prazos são de 6, 12, 24 e 36 meses. Obras costumam ficar entre 6 e 12 meses, e empresas entre 24 e 36. Os demais locais são analisados caso a caso.',
+      },
+      {
+        question: 'Posso encerrar o contrato antes do prazo?',
+        answer: 'Pode haver rescisão antecipada com multa proporcional, conforme o contrato. Peça a regra por escrito antes de assinar.',
+      },
+      {
+        question: 'O que acontece com os equipamentos no fim do contrato?',
+        answer: 'Os equipamentos são retirados sem taxa ao final do prazo. Salve as gravações importantes antes da retirada.',
+      },
+      {
+        question: 'Em quanto tempo o projeto começa depois da assinatura?',
+        answer: 'O projeto começa em até 5 dias após a assinatura do contrato. Infraestruturas mais complexas são avaliadas na visita técnica.',
+      },
+      {
+        question: 'O contrato inclui manutenção e troca de HD?',
+        answer: 'Sim. A manutenção preventiva e corretiva e a troca de HD fazem parte da mensalidade, conforme as regras do contrato.',
+      },
+      {
+        question: 'Quanto custa o aluguel de câmeras por mês?',
+        answer: 'O valor parte de R$ 249 por mês por ponto de câmera IP, com instalação e manutenção inclusas. O valor final depende do projeto.',
+      },
+    ],
+    internalLink: {
+      text: 'Quer conhecer o contrato de aluguel de câmeras para o seu local? Descreva o ambiente pelo WhatsApp para um diagnóstico gratuito.',
+      url: '/servicos/aluguel-de-cameras-de-seguranca/',
+      linkText: 'Ver aluguel de câmeras de segurança',
+    },
+    whatsappMessage: 'Vim do blog e quero saber os prazos do contrato de aluguel de câmeras',
+    ctaFinal: {
+      title: 'Quer saber qual prazo combina com você?',
+      text: 'Descreva o local pelo WhatsApp e receba um diagnóstico gratuito. Depois, solicite um orçamento.',
+      buttonText: 'Falar no WhatsApp agora',
+    },
+  },
 ];
 
 
